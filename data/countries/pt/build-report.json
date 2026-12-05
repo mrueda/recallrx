@@ -1,8 +1,8 @@
 {
   "reports": [
     {
-      "accepted": 17,
-      "candidates": 26,
+      "accepted": 19,
+      "candidates": 28,
       "country": "pt",
       "discovery": "recent_alerts",
       "fallback_records": 0,
@@ -11,13 +11,13 @@
       "rejected": [
         {
           "reason": "not_human_medicine_recall",
-          "title": "Recolha de lotes do medicamento Entecavir Viatris",
-          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13831913"
+          "title": "Recolha voluntária de lote do medicamento Duloxetina toLife (60mg, cápsula gastrorresistente)",
+          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13906863"
         },
         {
           "reason": "not_human_medicine_recall",
-          "title": "Recolha do medicamento Salofalk, Messalazina 3000 mg, granulado gastrorresistente de libertação prolongada",
-          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13517026"
+          "title": "Recolha voluntária de lotes do medicamento Mynzepli, Aflibercept 40 mg-ml (Solução injetável)",
+          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13881064"
         },
         {
           "reason": "not_human_medicine_recall",
@@ -57,7 +57,7 @@
       ],
       "semantic_retries": 0,
       "source": "pt_infarmed",
-      "stored_after": 106,
+      "stored_after": 107,
       "stored_before": 106,
       "warnings": []
     }
