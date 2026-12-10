@@ -5,32 +5,57 @@
   "country": "ES",
   "date": "2026-01-27",
   "expiry_dates": [
-    "30",
-    "09",
-    "2030"
+    "2030-09-30"
   ],
   "id": "ES_AEMPS_R_08_2026",
   "local_id": "R_08/2026",
   "lots": [
     "0176X011"
   ],
-  "manufacturer": "LABORATORIO ESTEDI, S.L. – C/ Montseny, 41(Barcelona)",
-  "medicine": "TIRODRIL 5mg COMPRIMIDOS , 40 comprimidos (NR: 24700, CN: 700524)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "LABORATORIO ESTEDI S.L. - C/ Leopoldo Alas, 7, Barcelona, 08012, España",
+  "medicine": "TIRODRIL 5mg COMPRIMIDOS",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "24700"
+    },
     {
       "system": "CN",
       "value": "700524"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-01-28",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_08/2026",
+    "date": 1769541749000,
+    "dciDoe": "TIAMAZOL",
+    "defect": "Resultado fuera de especificaciones en el ensayo de control microbiológico",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
+    "manufacturer": "LABORATORIO ESTEDI S.L. - C/ Leopoldo Alas, 7, Barcelona, 08012, España",
+    "marketingAuthorisationHolder": "LABORATORIO ESTEDI, S.L.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "24700",
+        "lots": [
+          {
+            "expiryDate": 1916949600000,
+            "nationalCodePresentation": "700524",
+            "number": "0176X011"
+          }
+        ],
+        "name": "TIRODRIL 5mg COMPRIMIDOS"
+      }
+    ]
   },
   "reason": "Resultado fuera de especificaciones en el ensayo de control microbiológico",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/tirodril-5mg-comprimidos-40-comprimidos-nr-24700-cn-700524/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
   "warnings": []
 }

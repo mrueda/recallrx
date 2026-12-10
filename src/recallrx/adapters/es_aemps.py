@@ -1,10 +1,12 @@
 from __future__ import annotations
 
 import re
+import json
 import time
 import tempfile
 from dataclasses import dataclass, field
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -20,6 +22,7 @@ from recallrx.text import clean_text, fold, parse_spanish_date, unique
 AEMPS_SEARCH_URL = "https://www.aemps.gob.es/wp-json/aemps-search/v1/search"
 AEMPS_POSTS_URL = "https://www.aemps.gob.es/wp-json/wp/v2/posts"
 AEMPS_BASE_URL = "https://www.aemps.gob.es"
+AEMPS_LIST_URL = "https://www.aemps.gob.es/medicamentos-de-uso-humano/alertas-farmaceuticas/"
 BASE_DISCOVERY_QUERIES = [
     "Nº alerta",
     "Formato pdf Nº alerta",
@@ -47,6 +50,55 @@ class AempsSpainAdapter:
     warnings: list[str] = field(default_factory=list)
 
     def build(self) -> tuple[list[RecallRecord], dict]:
+        records = self.parse_official_list(self.http.get_text(AEMPS_LIST_URL))
+        records.sort(key=lambda item: (item.date, item.id), reverse=True)
+        return records, {
+            "source": "es_aemps", "candidates": len(records),
+            "accepted": len(records), "rejected": [], "warnings": [],
+            "mode": self.mode, "discovery_url": AEMPS_LIST_URL,
+        }
+
+    def parse_official_list(self, html: str) -> list[RecallRecord]:
+        match = re.search(r"\bconst\s+normalizedData\s*=\s*", html)
+        if not match:
+            raise ValueError("AEMPS official recall list is missing normalizedData")
+        payload, _ = json.JSONDecoder().raw_decode(html[match.end():])
+        if not isinstance(payload, list) or not payload:
+            raise ValueError("AEMPS official recall list is empty or invalid")
+
+        def date(value):
+            return datetime.fromtimestamp(value / 1000, ZoneInfo("Europe/Madrid")).date().isoformat()
+
+        records = []
+        for item in payload:
+            code = item["code"]
+            if not re.fullmatch(r"R_\d+/\d{4}", code):
+                continue
+            if int(code.rsplit("/", 1)[1]) < min(self.discovery_years()):
+                continue
+            products = item["products"]
+            lots = [lot for product in products for lot in product.get("lots", [])]
+            medicine = "; ".join(unique([clean_text(p["name"]) for p in products]))
+            if not medicine or not item.get("latestDocumentUrl"):
+                raise ValueError(f"Incomplete official AEMPS notice: {code}")
+            codes = unique([clean_text(p.get("cn", "")) for p in products]
+                           + [clean_text(l.get("nationalCodePresentation", "")) for l in lots])
+            records.append(RecallRecord(
+                id="ES_AEMPS_" + code.replace("/", "_"), country="ES", authority="AEMPS",
+                local_id=code, date=date(item["date"]), publication_date=None,
+                recall_class=item.get("defectClassification") or None,
+                product_type=item.get("product"), medicine=medicine,
+                manufacturer=item.get("manufacturer") or item.get("marketingAuthorisationHolder") or None,
+                product_codes=[ProductCode("CN", c) for c in codes if c],
+                lots=unique([clean_text(l["number"]) for l in lots]),
+                expiry_dates=unique([date(l["expiryDate"]) for l in lots if l.get("expiryDate")]),
+                reason=item.get("defect"), actions=item.get("precautionaryMeasures"),
+                source_url=item["latestDocumentUrl"], pdf_url=item["latestDocumentUrl"],
+                confidence=1.0, warnings=[] if any(codes) else ["missing_cn"], raw=item,
+            ))
+        return records
+
+    def build_legacy(self) -> tuple[list[RecallRecord], dict]:
         candidates = self.discover()
         records: list[RecallRecord] = []
         seen_records: set[str] = set()

@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-07-09",
+  "expiry_dates": [
+    "2028-12-31"
+  ],
+  "id": "ES_AEMPS_R_27_2026",
+  "local_id": "R_27/2026",
+  "lots": [
+    "5344684"
+  ],
+  "manufacturer": "BD INFECTION PREVENTION - Erembodegen-Dorp 86, Erembodegem, 9320, Bélgica",
+  "medicine": "CHLORAPREP INCOLORO 20 MG/ML + 0,70 ML/ML SOLUCION CUTANEA",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ea1c0&idFirma=4181589",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "78759"
+    },
+    {
+      "system": "CN",
+      "value": "727708"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_27/2026",
+    "date": 1783599237000,
+    "dciDoe": "CLORHEXIDINA DIGLUCONATO, ISOPROPIL ALCOHOL",
+    "defect": "Riesgo de pérdida de esterilidad por posible sellado defectuoso del aplicador",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ea1c0&idFirma=4181589",
+    "manufacturer": "BD INFECTION PREVENTION - Erembodegen-Dorp 86, Erembodegem, 9320, Bélgica",
+    "marketingAuthorisationHolder": "BECTON DICKINSON FRANCE",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "78759",
+        "lots": [
+          {
+            "expiryDate": 1861830000000,
+            "nationalCodePresentation": "727708",
+            "number": "5344684"
+          }
+        ],
+        "name": "CHLORAPREP INCOLORO 20 MG/ML + 0,70 ML/ML SOLUCION CUTANEA"
+      }
+    ]
+  },
+  "reason": "Riesgo de pérdida de esterilidad por posible sellado defectuoso del aplicador",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ea1c0&idFirma=4181589",
+  "warnings": []
+}

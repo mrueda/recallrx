@@ -5,41 +5,71 @@
   "country": "ES",
   "date": "2026-02-25",
   "expiry_dates": [
-    "Lote: 2956008",
-    "fecha de caducidad 30",
-    "06",
-    "2026 Lote: 313160A",
-    "fecha de caducidad 31",
-    "01",
-    "2027 Lote: 3131908",
-    "12",
-    "2026"
+    "2026-06-30",
+    "2027-01-31",
+    "2026-12-31"
   ],
   "id": "ES_AEMPS_R_10_2026",
   "local_id": "R_10/2026",
   "lots": [
-    "2956008",
-    "fecha de caducidad 30",
-    "06",
-    "2026"
+    "295600B",
+    "313160A",
+    "313190B"
   ],
-  "manufacturer": "MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG S.A. – 1, Avenue de la Gare, Luxemburgo, L-1611, Luxemburgo",
-  "medicine": "IBIS 6 MG/ML COLIRIO EN SOLUCION, 1 frasco de 5 mi (NR: 88177, CN: 758615)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "FAMAR HEALTH CARE SERVICES MADRID S.A.U. - Avda. Leganes, 62, Alcorcon (Madrid), 28923, España",
+  "medicine": "IBIS 6 MG/ML COLIRIO EN SOLUCION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "88177"
+    },
     {
       "system": "CN",
       "value": "758615"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-02-26",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_10/2026",
+    "date": 1772024650000,
+    "dciDoe": "BILASTINA",
+    "defect": "Resultado fuera de especificaciones en partículas subvisibles del principio activo, detectado en estudios de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
+    "manufacturer": "FAMAR HEALTH CARE SERVICES MADRID S.A.U. - Avda. Leganes, 62, Alcorcon (Madrid), 28923, España",
+    "marketingAuthorisationHolder": "MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "88177",
+        "lots": [
+          {
+            "expiryDate": 1782770400000,
+            "nationalCodePresentation": "758615",
+            "number": "295600B"
+          },
+          {
+            "expiryDate": 1801350000000,
+            "nationalCodePresentation": "758615",
+            "number": "313160A"
+          },
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "758615",
+            "number": "313190B"
+          }
+        ],
+        "name": "IBIS 6 MG/ML COLIRIO EN SOLUCION"
+      }
+    ]
   },
   "reason": "Resultado fuera de especificaciones en partículas subvisibles del principio activo, detectado en estudios de estabilidad",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/ibis-6-mg-ml-colirio-en-solucion-1-frasco-de-5-ml-nr-88177-cn-758615/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
   "warnings": []
 }

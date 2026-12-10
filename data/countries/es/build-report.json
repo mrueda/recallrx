@@ -1,27 +1,14 @@
 {
   "reports": [
     {
-      "accepted": 21,
-      "candidates": 21,
+      "accepted": 43,
+      "candidates": 43,
       "country": "es",
-      "discovery_queries": [
-        "Nº alerta",
-        "Formato pdf Nº alerta",
-        "Marca comercial Lote",
-        "Producto Medicamento Lote",
-        "Retirada medicamento lote",
-        "Retirada del mercado medicamento",
-        "defecto calidad medicamento",
-        "Marca comercial presentación código nacional",
-        "Medidas cautelares adoptadas",
-        "Nº alerta medicamento 2026",
-        "retirada medicamento lote 2026",
-        "defecto calidad medicamento 2026"
-      ],
+      "discovery_url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/alertas-farmaceuticas/",
       "mode": "incremental",
       "rejected": [],
       "source": "es_aemps",
-      "stored_after": 157,
+      "stored_after": 179,
       "stored_before": 157,
       "warnings": []
     }

@@ -5,32 +5,57 @@
   "country": "ES",
   "date": "2026-03-18",
   "expiry_dates": [
-    "31",
-    "07",
-    "2026"
+    "2026-07-31"
   ],
   "id": "ES_AEMPS_R_13_2026",
   "local_id": "R_13/2026",
   "lots": [
     "1211842"
   ],
-  "manufacturer": "CHIESI ESPAÑA, S.A.U. – Plaça d`Europa, 41-43 – Planta 10 (L`Hospitalet de Llobregat)",
-  "medicine": "CUROSURF 240, 1 vial de 3 ml (NR: 59600, CN: 778191)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "CHIESI FARMACEUTICI S.P.A. - Via Palermo 26/A, Parma, 43122, Italia",
+  "medicine": "CUROSURF 240",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8185fb55&idFirma=4056881",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "59600"
+    },
     {
       "system": "CN",
       "value": "778191"
     }
   ],
-  "product_type": "Medicamento de uso hospitalario",
-  "publication_date": "2026-03-19",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_13/2026",
+    "date": 1773845889000,
+    "dciDoe": "TENSIOACTIVO PULMONAR PORCINO",
+    "defect": "Riesgo de contaminación microbiológica",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8185fb55&idFirma=4056881",
+    "manufacturer": "CHIESI FARMACEUTICI S.P.A. - Via Palermo 26/A, Parma, 43122, Italia",
+    "marketingAuthorisationHolder": "CHIESI ESPAÑA, S.A.U.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "59600",
+        "lots": [
+          {
+            "expiryDate": 1785448800000,
+            "nationalCodePresentation": "778191",
+            "number": "1211842"
+          }
+        ],
+        "name": "CUROSURF 240"
+      }
+    ]
   },
   "reason": "Riesgo de contaminación microbiológica",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/curosurf-240-1-vial-de-3-ml-nr-59600-cn-778191/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8185fb55&idFirma=4056881",
   "warnings": []
 }

@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-07-30",
+  "expiry_dates": [
+    "2030-12-31"
+  ],
+  "id": "ES_AEMPS_R_29_2026",
+  "local_id": "R_29/2026",
+  "lots": [
+    "C7A28"
+  ],
+  "manufacturer": "KERN PHARMA S.L. - Venus, 72. Poligono Industrial Colon II., Terrassa, Barcelona, 08228, España",
+  "medicine": "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "78556"
+    },
+    {
+      "system": "CN",
+      "value": "764645"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_29/2026",
+    "date": 1785418075000,
+    "dciDoe": "METOCLOPRAMIDA HIDROCLORURO",
+    "defect": "Posible presencia de ampollas que contienen otro medicamento, pero etiquetadas como Metoclopramida Kern Pharma 10 mg/2 ml solución inyectable EFG. Estas ampollas son de menor tamaño y presentan un anillo blanco en lugar de rojo",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
+    "manufacturer": "KERN PHARMA S.L. - Venus, 72. Poligono Industrial Colon II., Terrassa, Barcelona, 08228, España",
+    "marketingAuthorisationHolder": "KERN PHARMA, S.L.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "78556",
+        "lots": [
+          {
+            "expiryDate": 1924902000000,
+            "nationalCodePresentation": "764645",
+            "number": "C7A28"
+          }
+        ],
+        "name": "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG"
+      }
+    ]
+  },
+  "reason": "Posible presencia de ampollas que contienen otro medicamento, pero etiquetadas como Metoclopramida Kern Pharma 10 mg/2 ml solución inyectable EFG. Estas ampollas son de menor tamaño y presentan un anillo blanco en lugar de rojo",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
+  "warnings": []
+}

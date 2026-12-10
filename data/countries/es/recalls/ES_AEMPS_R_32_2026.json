@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-09-11",
+  "expiry_dates": [
+    "2028-03-31"
+  ],
+  "id": "ES_AEMPS_R_32_2026",
+  "local_id": "R_32/2026",
+  "lots": [
+    "G04L046701"
+  ],
+  "manufacturer": "INSTITUTO GRIFOLS S.A. - Can Guasch, 2. Pol. Ind. Levante, Parets del Valles (Barcelona), 08150, España",
+  "medicine": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c18&idFirma=4245569",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "07404004"
+    },
+    {
+      "system": "CN",
+      "value": "665770"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_32/2026",
+    "date": 1789112730000,
+    "dciDoe": "INMUNOGLOBULINA HUMANA NORMAL",
+    "defect": "Aumento de la notificación de reacciones adversas de hipersensibilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c18&idFirma=4245569",
+    "manufacturer": "INSTITUTO GRIFOLS S.A. - Can Guasch, 2. Pol. Ind. Levante, Parets del Valles (Barcelona), 08150, España",
+    "marketingAuthorisationHolder": "INSTITUTO GRIFOLS, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "07404004",
+        "lots": [
+          {
+            "expiryDate": 1838066400000,
+            "nationalCodePresentation": "665770",
+            "number": "G04L046701"
+          }
+        ],
+        "name": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION"
+      }
+    ]
+  },
+  "reason": "Aumento de la notificación de reacciones adversas de hipersensibilidad",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c18&idFirma=4245569",
+  "warnings": []
+}

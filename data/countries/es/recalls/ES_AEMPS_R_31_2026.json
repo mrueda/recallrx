@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-08-10",
+  "expiry_dates": [
+    "2028-07-31"
+  ],
+  "id": "ES_AEMPS_R_31_2026",
+  "local_id": "R_31/2026",
+  "lots": [
+    "472608"
+  ],
+  "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+  "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "61494"
+    },
+    {
+      "system": "CN",
+      "value": "672287"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_31/2026",
+    "date": 1786357292000,
+    "dciDoe": "CLORURO DE POTASIO, MACROGOL 3350, SODIO BICARBONATO, SODIO CLORURO",
+    "defect": "Potencial contaminación con material residual procedente de un lote de granel rechazado",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
+    "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+    "marketingAuthorisationHolder": "NORGINE HEALTHCARE B.V.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "61494",
+        "lots": [
+          {
+            "expiryDate": 1848607200000,
+            "nationalCodePresentation": "672287",
+            "number": "472608"
+          }
+        ],
+        "name": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE"
+      }
+    ]
+  },
+  "reason": "Potencial contaminación con material residual procedente de un lote de granel rechazado",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
+  "warnings": []
+}

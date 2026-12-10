@@ -1,0 +1,54 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución a la oficina de farmacia por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-10-19",
+  "expiry_dates": [
+    "2027-09-03"
+  ],
+  "id": "ES_AEMPS_R_35_2026",
+  "local_id": "R_35/2026",
+  "lots": [
+    "963328"
+  ],
+  "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+  "medicine": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194e870&idFirma=4289352",
+  "product_codes": [],
+  "product_type": "Fórmula magistral",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_35/2026",
+    "date": 1792423383000,
+    "dciDoe": "",
+    "defect": "Posible contaminación microbiológica",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194e870&idFirma=4289352",
+    "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución a la oficina de farmacia por los cauces habituales",
+    "product": "Fórmula magistral",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1819922400000,
+            "nationalCodePresentation": "",
+            "number": "963328"
+          }
+        ],
+        "name": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable"
+      }
+    ]
+  },
+  "reason": "Posible contaminación microbiológica",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194e870&idFirma=4289352",
+  "warnings": [
+    "missing_cn"
+  ]
+}

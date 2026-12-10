@@ -1,0 +1,52 @@
+{
+  "actions": "Retirada del mercado de todas las unidades de los medicamentos estériles y devolución a la oficina de farmacia elaboradora por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-11-30",
+  "expiry_dates": [],
+  "id": "ES_AEMPS_R_41_2026",
+  "local_id": "R_41/2026",
+  "lots": [
+    "Todas las unidades elaboradas"
+  ],
+  "manufacturer": "OFICINA DE FARMACIA LUIS CORBÍ, C/ de Russafa, 48, LEixample, 46006 Valencia",
+  "medicine": "Fórmulas magistrales estériles en todas sus formas farmacéuticas (soluciones inyectables, en ampollas o en viales, suspensiones inyectables, pomadas oftálmicas, geles oftálmicos y colirios, entre otras)",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+  "product_codes": [],
+  "product_type": "Fórmula magistral",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_41/2026",
+    "date": 1796049342000,
+    "dciDoe": "",
+    "defect": "Las deficiencias detectadas en una visita de inspección realizada a la citada oficina de farmacia por parte de la Sección de Inspección y Ordenación Sanitaria de la Dirección Territorial de Valencia, en coordinación con inspectores de la AEMPS, no permiten garantizar la calidad y esterilidad de los medicamentos elaborados en sus instalaciones. En consecuencia, la Dirección Territorial de Valencia ha suspendido cautelarmente la actividad de elaboración de todas las fórmulas magistrales estériles en esta oficina de farmacia (ver nota informativa)",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales y clínicas",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+    "manufacturer": "OFICINA DE FARMACIA LUIS CORBÍ, C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades de los medicamentos estériles y devolución a la oficina de farmacia elaboradora por los cauces habituales",
+    "product": "Fórmula magistral",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": null,
+            "nationalCodePresentation": "",
+            "number": "Todas las unidades elaboradas"
+          }
+        ],
+        "name": "Fórmulas magistrales estériles en todas sus formas farmacéuticas (soluciones inyectables, en ampollas o en viales, suspensiones inyectables, pomadas oftálmicas,  geles oftálmicos y colirios, entre otras)"
+      }
+    ]
+  },
+  "reason": "Las deficiencias detectadas en una visita de inspección realizada a la citada oficina de farmacia por parte de la Sección de Inspección y Ordenación Sanitaria de la Dirección Territorial de Valencia, en coordinación con inspectores de la AEMPS, no permiten garantizar la calidad y esterilidad de los medicamentos elaborados en sus instalaciones. En consecuencia, la Dirección Territorial de Valencia ha suspendido cautelarmente la actividad de elaboración de todas las fórmulas magistrales estériles en esta oficina de farmacia (ver nota informativa)",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+  "warnings": [
+    "missing_cn"
+  ]
+}

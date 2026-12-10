@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-09-11",
+  "expiry_dates": [
+    "2029-02-28"
+  ],
+  "id": "ES_AEMPS_R_33_2026",
+  "local_id": "R_33/2026",
+  "lots": [
+    "RD8232"
+  ],
+  "manufacturer": "NOVARTIS PHARMACEUTICALS S.R.L. - Strada Livezeni Nr. 7a, Targu Mures, Mures, 540472, Rumanía",
+  "medicine": "TYVERB 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c33&idFirma=4245571",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "07440005"
+    },
+    {
+      "system": "CN",
+      "value": "665955"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_33/2026",
+    "date": 1789112807000,
+    "dciDoe": "LAPATINIB",
+    "defect": "Resultados fuera de especificación en el parámetro de disolución",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c33&idFirma=4245571",
+    "manufacturer": "NOVARTIS PHARMACEUTICALS S.R.L. - Strada Livezeni Nr. 7a, Targu Mures, Mures, 540472, Rumanía",
+    "marketingAuthorisationHolder": "NOVARTIS EUROPHARM LIMITED",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "07440005",
+        "lots": [
+          {
+            "expiryDate": 1866927600000,
+            "nationalCodePresentation": "665955",
+            "number": "RD8232"
+          }
+        ],
+        "name": "TYVERB 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA"
+      }
+    ]
+  },
+  "reason": "Resultados fuera de especificación en el parámetro de disolución",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c33&idFirma=4245571",
+  "warnings": []
+}

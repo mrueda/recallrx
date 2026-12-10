@@ -5,83 +5,210 @@
   "country": "ES",
   "date": "2026-05-06",
   "expiry_dates": [
-    "EMULIQUEN LAXANTE 478",
-    "26 mg",
-    "ml + 0",
-    "3 mg",
-    "ml EMULSION ORAL",
-    "1 frasco de 230 ml (NR: 16678",
-    "CN: 744011) Lote: 1129",
-    "fecha de caducidad 30",
-    "04",
-    "2027 Lote: 1130",
-    "202 Lote: 1131",
-    "2027 Lote: 1132",
-    "fecha de caducidad 31",
-    "05",
-    "2027 Lote: 1133",
-    "2027 Lote: 1134",
-    "2027 Lote: 1138",
-    "06",
-    "2027 Lote: 1139",
-    "2027 Lote: 1140",
-    "2027 Lote: 1141",
-    "2027 Lote: 1142",
-    "2027 Lote: 1143",
-    "2027 Lote: 1144",
-    "07",
-    "2027 Lote: 1145",
-    "2027 Lote: 1146",
-    "2027 Lote: 1147",
-    "2027 Lote: 1148",
-    "2027 Lote: 1149",
-    "2027 EMULIQUEN LAXANTE 7.173",
-    "9 mg",
-    "4",
-    "5 mg EMULSION ORAL EN SOBRES",
-    "10 sobres (NR: 64258",
-    "CN: 821249) Lote: 1135",
-    "11",
-    "2026 Lote: 1136",
-    "2026 Lote: 1137",
-    "2026 EMULIQUEN LAXANTE 7.173",
-    "200 sobres (NR: 64258",
-    "CN: 603035 Lote: 1135",
-    "2026"
+    "2027-04-30",
+    "2027-05-31",
+    "2027-06-30",
+    "2027-07-31",
+    "2026-11-30"
   ],
   "id": "ES_AEMPS_R_18_2026",
   "local_id": "R_18/2026",
   "lots": [
     "1129",
-    "fecha de caducidad 30",
-    "04",
-    "2027"
+    "1130",
+    "1131",
+    "1132",
+    "1133",
+    "1134",
+    "1138",
+    "1139",
+    "1140",
+    "1141",
+    "1142",
+    "1143",
+    "1144",
+    "1145",
+    "1146",
+    "1147",
+    "1148",
+    "1149",
+    "1135",
+    "1136",
+    "1137"
   ],
-  "manufacturer": "LAINCO, S.A. – Avenida Bizet, 8-12, Pol. Ind. Can. Jardi(Rubí)",
-  "medicine": "EMULIQUEN LAXANTE 478,26 mg/ml + 0,3 mg/ml EMULSION ORAL, 1 frasco de 230 ml (NR: 16678, CN: 744011) EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES, 10 sobres (NR: 64258, CN: 821249) EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES, 200 sobres (NR: 64258, CN: 603035)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+  "medicine": "EMULIQUEN LAXANTE 478,26 mg/ml + 0,3 mg/ml EMULSION ORAL; EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8189b957&idFirma=4109888",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "16678"
+    },
+    {
+      "system": "CN",
+      "value": "64258"
+    },
     {
       "system": "CN",
       "value": "744011"
     },
     {
       "system": "CN",
-      "value": "821249"
+      "value": "603035"
     },
     {
       "system": "CN",
-      "value": "603035"
+      "value": "821249"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-05-06",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_18/2026",
+    "date": 1778076004000,
+    "dciDoe": "PARAFINA LIQUIDA, PICOSULFATO SODIO",
+    "defect": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8189b957&idFirma=4109888",
+    "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+    "marketingAuthorisationHolder": "LAINCO, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "16678",
+        "lots": [
+          {
+            "expiryDate": 1809036000000,
+            "nationalCodePresentation": "744011",
+            "number": "1129"
+          },
+          {
+            "expiryDate": 1809036000000,
+            "nationalCodePresentation": "744011",
+            "number": "1130"
+          },
+          {
+            "expiryDate": 1809036000000,
+            "nationalCodePresentation": "744011",
+            "number": "1131"
+          },
+          {
+            "expiryDate": 1811714400000,
+            "nationalCodePresentation": "744011",
+            "number": "1132"
+          },
+          {
+            "expiryDate": 1811714400000,
+            "nationalCodePresentation": "744011",
+            "number": "1133"
+          },
+          {
+            "expiryDate": 1811714400000,
+            "nationalCodePresentation": "744011",
+            "number": "1134"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1138"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1139"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1140"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1141"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1142"
+          },
+          {
+            "expiryDate": 1814306400000,
+            "nationalCodePresentation": "744011",
+            "number": "1143"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1144"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1145"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1146"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1147"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1148"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "744011",
+            "number": "1149"
+          }
+        ],
+        "name": "EMULIQUEN LAXANTE 478,26 mg/ml + 0,3 mg/ml EMULSION ORAL"
+      },
+      {
+        "cn": "64258",
+        "lots": [
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "603035",
+            "number": "1135"
+          }
+        ],
+        "name": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES"
+      },
+      {
+        "cn": "64258",
+        "lots": [
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "821249",
+            "number": "1135"
+          },
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "821249",
+            "number": "1136"
+          },
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "821249",
+            "number": "1137"
+          }
+        ],
+        "name": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES"
+      }
+    ]
   },
   "reason": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/emuliquen-laxante-varias-presentaciones/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8189b957&idFirma=4109888",
   "warnings": []
 }

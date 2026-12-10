@@ -10,7 +10,7 @@
       "product_code_systems": [
         "CN"
       ],
-      "records": 157,
+      "records": 179,
       "status": "active"
     },
     {
@@ -49,16 +49,14 @@
     }
   ],
   "default_country": "es",
-  "generated_at": "2026-12-05T13:23:05+00:00",
-  "record_count": 570,
+  "generated_at": "2026-12-10T17:12:09+00:00",
+  "record_count": 592,
   "sources": [
     "es_aemps",
     "pt_infarmed",
     "fr_ansm"
   ],
   "sources_updated": [
-    "es_aemps",
-    "pt_infarmed",
-    "fr_ansm"
+    "es_aemps"
   ]
 }

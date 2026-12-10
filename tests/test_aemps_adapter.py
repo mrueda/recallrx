@@ -1,4 +1,5 @@
 from pathlib import Path
+import pytest
 
 from recallrx.adapters.es_aemps import AempsSpainAdapter
 
@@ -16,6 +17,27 @@ class DummyHttp:
 
 def fixture(name):
     return Path("tests/fixtures").joinpath(name).read_text(encoding="utf-8")
+
+
+def test_official_list_covers_december_gap():
+    adapter = AempsSpainAdapter(http=DummyHttp(), mode="full", start_year=2026)
+    records = adapter.parse_official_list("<script>const normalizedData = " + fixture("aemps_official_list.json") + ";</script>")
+    assert {r.local_id for r in records} == {f"R_{n}/2026" for n in range(40, 44)}
+    assert len({r.source_url for r in records}) == 4
+    by_id = {r.local_id: r for r in records}
+    assert "958588" in by_id["R_40/2026"].lots
+    assert by_id["R_41/2026"].lots == ["Todas las unidades elaboradas"]
+    assert by_id["R_43/2026"].recall_class == "1"
+    assert by_id["R_43/2026"].date == "2026-12-03"
+
+
+@pytest.mark.parametrize("html", ["", "const normalizedData = [];", "const normalizedData = broken;"])
+def test_official_list_failure_stops_build(html):
+    class ListHttp(DummyHttp):
+        def get_text(self, url):
+            return html
+    with pytest.raises(ValueError):
+        AempsSpainAdapter(http=ListHttp()).build()
 
 
 def test_parse_human_medicine_recall():

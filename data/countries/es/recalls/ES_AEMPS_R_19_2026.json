@@ -1,35 +1,314 @@
 {
   "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
   "authority": "AEMPS",
-  "confidence": 0.92,
+  "confidence": 1.0,
   "country": "ES",
   "date": "2026-06-01",
   "expiry_dates": [
-    "Solución cardiopléjica hemática (HM)"
+    "2026-06-20",
+    "2026-06-21",
+    "2026-06-26"
   ],
   "id": "ES_AEMPS_R_19_2026",
   "local_id": "R_19/2026",
   "lots": [
+    "2621340258",
     "2621340259",
-    "fecha de caducidad 20",
-    "06",
-    "2026"
+    "2621340260",
+    "2621340261",
+    "2621340250",
+    "2621340251",
+    "2621340252",
+    "2621340253",
+    "2621340255",
+    "2621340256",
+    "2621340257",
+    "2621340414",
+    "2621440229",
+    "2621440230",
+    "2621440231",
+    "2621440232",
+    "2621440233",
+    "2621440234",
+    "2621440235",
+    "2621440236",
+    "2621440237",
+    "2621440287",
+    "2621440288",
+    "2621440289",
+    "2621440290",
+    "2621440291",
+    "2621440292",
+    "2621440293",
+    "2621440294",
+    "2621440295",
+    "2622240318",
+    "2622240319",
+    "2622240320",
+    "2622240321",
+    "2622240322",
+    "2622240323",
+    "2622240324",
+    "2622240325",
+    "2622240326",
+    "2622240327",
+    "2622240328",
+    "2622240329"
   ],
   "manufacturer": "B. Braun Medical, S.A. Carretera de Terrassa, 121, 08191 Rubí (Barcelona)",
-  "medicine": "Solución cardiopléjica hemática (HM) con potasio Solución cardiopléjica hemática (HM) sin potasio Solución cardiopléjica IB",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "medicine": "Solución cardiopléjica hemática (HM) con potasio; Solución cardiopléjica hemática (HM) sin potasio; Solución cardiopléjica IB",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818beacc&idFirma=4139065",
   "product_codes": [],
   "product_type": "Fórmula magistral",
-  "publication_date": "2026-06-01",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_19/2026",
+    "date": 1780308464000,
+    "dciDoe": "ACETATO SODIO, BICARBONATO SÓDICO, CALCIO CLORURO, GLUCONATO SODIO, MAGNESIO CLORURO HEXAHIDRATO, POTASIO CLORURO ANHIDRO, SODIO CLORURO, CLORURO DE POTASIO, MAGNESIO SULFATO",
+    "defect": "Se ha detectado la falta de incorporación del cloruro cálcico indicado en la composición de la solución",
+    "defectClassification": "1",
+    "distributionInformation": "Hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818beacc&idFirma=4139065",
+    "manufacturer": "B. Braun Medical, S.A. Carretera de Terrassa, 121, 08191 Rubí (Barcelona)",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Fórmula magistral",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340258"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340259"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340260"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340261"
+          }
+        ],
+        "name": "Solución cardiopléjica hemática (HM) con potasio"
+      },
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340250"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340251"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340252"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340253"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340255"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340256"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340257"
+          },
+          {
+            "expiryDate": 1781906400000,
+            "nationalCodePresentation": "",
+            "number": "2621340414"
+          }
+        ],
+        "name": "Solución cardiopléjica hemática (HM) sin potasio"
+      },
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440229"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440230"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440231"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440232"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440233"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440234"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440235"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440236"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440237"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440287"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440288"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440289"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440290"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440291"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440292"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440293"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440294"
+          },
+          {
+            "expiryDate": 1781992800000,
+            "nationalCodePresentation": "",
+            "number": "2621440295"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240318"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240319"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240320"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240321"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240322"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240323"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240324"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240325"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240326"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240327"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240328"
+          },
+          {
+            "expiryDate": 1782424800000,
+            "nationalCodePresentation": "",
+            "number": "2622240329"
+          }
+        ],
+        "name": "Solución cardiopléjica IB"
+      }
+    ]
   },
   "reason": "Se ha detectado la falta de incorporación del cloruro cálcico indicado en la composición de la solución",
   "recall_class": "1",
-  "source_url": "https://www.aemps.gob.es/informa/solucion-cardioplejica-varias-presentaciones/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818beacc&idFirma=4139065",
   "warnings": [
-    "missing_cn",
-    "pdf_fallback_checked"
+    "missing_cn"
   ]
 }

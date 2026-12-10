@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-10-20",
+  "expiry_dates": [
+    "2029-02-28"
+  ],
+  "id": "ES_AEMPS_R_37_2026",
+  "local_id": "R_37/2026",
+  "lots": [
+    "Y1676"
+  ],
+  "manufacturer": "MERCK SANTE - 2 Rue Du Pressoir Vert, Semoy, 45400, Francia",
+  "medicine": "CAMPRAL 333 mg COMPRIMIDOS RECUBIERTOS",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "61201"
+    },
+    {
+      "system": "CN",
+      "value": "677732"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_37/2026",
+    "date": 1792498604000,
+    "dciDoe": "ACAMPROSATO",
+    "defect": "Resultado fuera de especificación en el ensayo de disolución, detectado durante el estudio de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
+    "manufacturer": "MERCK SANTE - 2 Rue Du Pressoir Vert, Semoy, 45400, Francia",
+    "marketingAuthorisationHolder": "MERCK SANTE",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "61201",
+        "lots": [
+          {
+            "expiryDate": 1866927600000,
+            "nationalCodePresentation": "677732",
+            "number": "Y1676"
+          }
+        ],
+        "name": "CAMPRAL 333 mg COMPRIMIDOS RECUBIERTOS"
+      }
+    ]
+  },
+  "reason": "Resultado fuera de especificación en el ensayo de disolución, detectado durante el estudio de estabilidad",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
+  "warnings": []
+}

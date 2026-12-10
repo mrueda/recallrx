@@ -1,0 +1,66 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-12-03",
+  "expiry_dates": [
+    "2027-11-30"
+  ],
+  "id": "ES_AEMPS_R_43_2026",
+  "local_id": "R_43/2026",
+  "lots": [
+    "261023P016 (N REF A1027743C2)",
+    "261023P023 (N REF A1041300C1)",
+    "261024P015 (N REF A1039898C1)"
+  ],
+  "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+  "medicine": "ITAI POLIMERIZADO PLUS VIALES 3-3 DERMATOPHAGOIDES FARINAE 50% + DERMATOPHAGOIDES PTERONYSSINUS 50%",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+  "product_codes": [],
+  "product_type": "Otro caso",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_43/2026",
+    "date": 1796301724000,
+    "dciDoe": "",
+    "defect": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "defectClassification": "1",
+    "distributionInformation": "ITAI PHARMA, S.L. ha contactado con las tres farmacias afectadas para la recuperación de unidades",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Otro caso",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": "",
+            "number": "261023P016 (N REF A1027743C2)"
+          },
+          {
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": "",
+            "number": "261023P023 (N REF A1041300C1)"
+          },
+          {
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": "",
+            "number": "261024P015 (N REF A1039898C1)"
+          }
+        ],
+        "name": "ITAI POLIMERIZADO PLUS VIALES 3-3 DERMATOPHAGOIDES FARINAE 50% + DERMATOPHAGOIDES PTERONYSSINUS 50%"
+      }
+    ]
+  },
+  "reason": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+  "warnings": [
+    "missing_cn"
+  ]
+}

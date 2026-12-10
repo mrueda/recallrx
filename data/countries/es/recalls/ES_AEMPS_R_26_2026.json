@@ -1,0 +1,82 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-07-02",
+  "expiry_dates": [
+    "2026-09-30",
+    "2028-01-31",
+    "2028-12-31",
+    "2029-02-28"
+  ],
+  "id": "ES_AEMPS_R_26_2026",
+  "local_id": "R_26/2026",
+  "lots": [
+    "21003",
+    "23001",
+    "23005",
+    "24001"
+  ],
+  "manufacturer": "LABORATORIOS MENARINI S.A. - Alfonso XII, 587, Badalona (Barcelona), 08918, España",
+  "medicine": "ALERLISIN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818e2143&idFirma=4173985",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "58499"
+    },
+    {
+      "system": "CN",
+      "value": "991885"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_26/2026",
+    "date": 1782995889000,
+    "dciDoe": "CETIRIZINA DIHIDROCLORURO",
+    "defect": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818e2143&idFirma=4173985",
+    "manufacturer": "LABORATORIOS MENARINI S.A. - Alfonso XII, 587, Badalona (Barcelona), 08918, España",
+    "marketingAuthorisationHolder": "RETRAIN, S.A.U.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "58499",
+        "lots": [
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "991885",
+            "number": "21003"
+          },
+          {
+            "expiryDate": 1832886000000,
+            "nationalCodePresentation": "991885",
+            "number": "23001"
+          },
+          {
+            "expiryDate": 1861830000000,
+            "nationalCodePresentation": "991885",
+            "number": "23005"
+          },
+          {
+            "expiryDate": 1866927600000,
+            "nationalCodePresentation": "991885",
+            "number": "24001"
+          }
+        ],
+        "name": "ALERLISIN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA"
+      }
+    ]
+  },
+  "reason": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818e2143&idFirma=4173985",
+  "warnings": []
+}

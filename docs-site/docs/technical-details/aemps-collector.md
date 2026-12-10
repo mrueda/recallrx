@@ -1,5 +1,24 @@
 # Spain (AEMPS) Collector
 
+## Current Official List
+
+The collector now reads the structured `normalizedData` array embedded in
+AEMPS's official pharmaceutical recall list. This includes notices that are
+absent from the older WordPress posts endpoint. Incremental builds select the
+current year's notices and retain previously collected history.
+
+Each record links to its own official document. Product names, CN codes, lots,
+expiry dates, recall class, and withdrawal instructions come from the list.
+Dates are interpreted in the Europe/Madrid time zone. Missing or malformed
+list data stops the build, preventing publication of a fresh update timestamp
+after a source failure.
+
+Regression fixtures include the official R_40/2026 through R_43/2026 notices.
+The WordPress discovery and HTML parser below remain as legacy utilities;
+they are no longer the production build's source.
+
+## Legacy WordPress Collector
+
 The Spain collector first asks the public AEMPS search service for pages that
 might be medicine recalls. These possible matches are called candidates. It
 then opens each candidate and rejects pages that are not relevant.

@@ -1,13 +1,11 @@
 {
   "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
   "authority": "AEMPS",
-  "confidence": 0.92,
+  "confidence": 1.0,
   "country": "ES",
   "date": "2026-04-17",
   "expiry_dates": [
-    "30",
-    "09",
-    "2026"
+    "2026-09-30"
   ],
   "id": "ES_AEMPS_R_17_2026",
   "local_id": "R_17/2026",
@@ -15,20 +13,42 @@
     "G2311031-03"
   ],
   "manufacturer": "Allergopharma GmbH&Co. KG",
-  "medicine": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "medicine": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml).",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81883e0a&idFirma=4088998",
   "product_codes": [],
-  "product_type": "Medicamento",
-  "publication_date": "2026-04-17",
+  "product_type": "Otro caso",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_17/2026",
+    "date": 1776420205000,
+    "dciDoe": "Parietaria officinalis",
+    "defect": "Resultado fuera de especificaciones en el parámetro de actividad residual alergénica detectado en estudios de\r\nestabilidad. Es una ampliación de la alerta farmacéutica R_22/2025",
+    "defectClassification": "2",
+    "distributionInformation": "MIBE PHARMA ESPAÑA, SLU contactará con los profesionales sanitarios afectados para la recuperación de unidades",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81883e0a&idFirma=4088998",
+    "manufacturer": "Allergopharma GmbH&Co. KG",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Otro caso",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "",
+            "number": "G2311031-03"
+          }
+        ],
+        "name": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml)."
+      }
+    ]
   },
-  "reason": "Resultado fuera de especificaciones en el parámetro de actividad residual alergénica detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_22/2025",
+  "reason": "Resultado fuera de especificaciones en el parámetro de actividad residual alergénica detectado en estudios de\r\nestabilidad. Es una ampliación de la alerta farmacéutica R_22/2025",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/allergovit-123-parietaria-100-suspension-inyectable-en-su-formato-de-mantenimiento-de-2-viales-concentracion-b-10-000-ut-ml/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81883e0a&idFirma=4088998",
   "warnings": [
-    "missing_cn",
-    "pdf_fallback_checked"
+    "missing_cn"
   ]
 }

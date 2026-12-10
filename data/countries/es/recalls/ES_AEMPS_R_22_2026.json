@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-06-08",
+  "expiry_dates": [
+    "2027-01-31"
+  ],
+  "id": "ES_AEMPS_R_22_2026",
+  "local_id": "R_22/2026",
+  "lots": [
+    "G2500768"
+  ],
+  "manufacturer": "CATALENT INDIANA LLC - 1300 South Patterson Drive, Bloomington, IN, 47403-4828, Estados Unidos",
+  "medicine": "IMULDOSA 130 MG CONCENTRADO PARA SOLUCION PARA PERFUSION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c64e7&idFirma=4146653",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "1241872003"
+    },
+    {
+      "system": "CN",
+      "value": "766570"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_22/2026",
+    "date": 1780916311000,
+    "dciDoe": "USTEKINUMAB",
+    "defect": "Posibles deficiencias relacionadas con la fabricación del medicamento",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c64e7&idFirma=4146653",
+    "manufacturer": "CATALENT INDIANA LLC - 1300 South Patterson Drive, Bloomington, IN, 47403-4828, Estados Unidos",
+    "marketingAuthorisationHolder": "ACCORD HEALTHCARE, S.L.U",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "1241872003",
+        "lots": [
+          {
+            "expiryDate": 1801350000000,
+            "nationalCodePresentation": "766570",
+            "number": "G2500768"
+          }
+        ],
+        "name": "IMULDOSA 130 MG CONCENTRADO PARA SOLUCION PARA PERFUSION"
+      }
+    ]
+  },
+  "reason": "Posibles deficiencias relacionadas con la fabricación del medicamento",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c64e7&idFirma=4146653",
+  "warnings": []
+}

@@ -5,25 +5,76 @@
   "country": "ES",
   "date": "2026-01-20",
   "expiry_dates": [
-    "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
-    "1 jeringa precargada + 2 agujas (NR: 86755",
-    "CN: 733736) Lote: 4301969 Lote: 4301980 Lote: 4400671 Lote: 4401262 Lote: 4401362 Lote: 4500278 Lote: 4500286R4 Lote: 4500677 Lote: 4500823 Lote: 4501299 PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
-    "1 jeringa precargada + 2 agujas (NR: 86754",
-    "CN: 733735) Lote: 4400380 Lote: 4401472 Lote: 4401545 Lote: 4500511 Lote: 4500926 Lote: 4501374 PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
-    "1 jeringa precargada + 2 agujas (NR: 86753",
-    "CN: 733734) Lote: 4400378 Lote: 4400379 Lote: 4401270 Lote: 4401429 Lote: 4401474 PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
-    "1 jeringa precargada + 2 agujas (NR: 86756",
-    "CN: 733737) Lote: 4400716 Lote: 4401438 Lote: 4500175"
+    "2026-09-30",
+    "2026-06-30",
+    "2027-04-02",
+    "2027-06-04",
+    "2027-07-01",
+    "2028-02-21",
+    "2028-02-26",
+    "2028-06-30",
+    "2028-05-31",
+    "2028-09-05",
+    "2027-01-16",
+    "2027-07-25",
+    "2027-07-31",
+    "2028-04-24",
+    "2028-07-03",
+    "2028-09-12",
+    "2027-06-07",
+    "2027-07-17",
+    "2027-03-26",
+    "2027-07-11",
+    "2028-02-28"
   ],
   "id": "ES_AEMPS_R_03_2026",
   "local_id": "R_03/2026",
   "lots": [
-    "4301969"
+    "4301969",
+    "4301980",
+    "4400671",
+    "4401262",
+    "4401362",
+    "4500278",
+    "4500286R4",
+    "4500677",
+    "4500823",
+    "4501299",
+    "4400380",
+    "4401472",
+    "4401545",
+    "4500511",
+    "4500926",
+    "4501374",
+    "4400378",
+    "4400379",
+    "4401270",
+    "4401429",
+    "4401474",
+    "4400716",
+    "4401438",
+    "4500175"
   ],
-  "manufacturer": "AMDIPHARM LIMITED – Temple Chambers. 3 Burlington Road, Dublin 4, D04 RD68, Irlanda",
-  "medicine": "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86755, CN: 733736) PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86754, CN: 733735) PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86753, CN: 733734) PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86756, CN: 733737)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+  "medicine": "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180b54e&idFirma=3983973",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "86755"
+    },
+    {
+      "system": "CN",
+      "value": "86754"
+    },
+    {
+      "system": "CN",
+      "value": "86753"
+    },
+    {
+      "system": "CN",
+      "value": "86756"
+    },
     {
       "system": "CN",
       "value": "733736"
@@ -41,14 +92,170 @@
       "value": "733737"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-01-20",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_03/2026",
+    "date": 1768910483000,
+    "dciDoe": "PALIPERIDONA PALMITATO",
+    "defect": "Deficiencias detectadas en la inspección de normas de correcta fabricación del fabricante de los medicamentos",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180b54e&idFirma=3983973",
+    "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+    "marketingAuthorisationHolder": "AMDIPHARM LIMITED",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "86755",
+        "lots": [
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "733736",
+            "number": "4301969"
+          },
+          {
+            "expiryDate": 1782770400000,
+            "nationalCodePresentation": "733736",
+            "number": "4301980"
+          },
+          {
+            "expiryDate": 1806616800000,
+            "nationalCodePresentation": "733736",
+            "number": "4400671"
+          },
+          {
+            "expiryDate": 1812060000000,
+            "nationalCodePresentation": "733736",
+            "number": "4401262"
+          },
+          {
+            "expiryDate": 1814392800000,
+            "nationalCodePresentation": "733736",
+            "number": "4401362"
+          },
+          {
+            "expiryDate": 1834700400000,
+            "nationalCodePresentation": "733736",
+            "number": "4500278"
+          },
+          {
+            "expiryDate": 1835132400000,
+            "nationalCodePresentation": "733736",
+            "number": "4500286R4"
+          },
+          {
+            "expiryDate": 1845928800000,
+            "nationalCodePresentation": "733736",
+            "number": "4500677"
+          },
+          {
+            "expiryDate": 1843336800000,
+            "nationalCodePresentation": "733736",
+            "number": "4500823"
+          },
+          {
+            "expiryDate": 1851717600000,
+            "nationalCodePresentation": "733736",
+            "number": "4501299"
+          }
+        ],
+        "name": "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG"
+      },
+      {
+        "cn": "86754",
+        "lots": [
+          {
+            "expiryDate": 1800054000000,
+            "nationalCodePresentation": "733735",
+            "number": "4400380"
+          },
+          {
+            "expiryDate": 1816466400000,
+            "nationalCodePresentation": "733735",
+            "number": "4401472"
+          },
+          {
+            "expiryDate": 1816984800000,
+            "nationalCodePresentation": "733735",
+            "number": "4401545"
+          },
+          {
+            "expiryDate": 1840140000000,
+            "nationalCodePresentation": "733735",
+            "number": "4500511"
+          },
+          {
+            "expiryDate": 1846188000000,
+            "nationalCodePresentation": "733735",
+            "number": "4500926"
+          },
+          {
+            "expiryDate": 1852322400000,
+            "nationalCodePresentation": "733735",
+            "number": "4501374"
+          }
+        ],
+        "name": "PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG"
+      },
+      {
+        "cn": "86753",
+        "lots": [
+          {
+            "expiryDate": 1782770400000,
+            "nationalCodePresentation": "733734",
+            "number": "4400378"
+          },
+          {
+            "expiryDate": 1800054000000,
+            "nationalCodePresentation": "733734",
+            "number": "4400379"
+          },
+          {
+            "expiryDate": 1812319200000,
+            "nationalCodePresentation": "733734",
+            "number": "4401270"
+          },
+          {
+            "expiryDate": 1815775200000,
+            "nationalCodePresentation": "733734",
+            "number": "4401429"
+          },
+          {
+            "expiryDate": 1816466400000,
+            "nationalCodePresentation": "733734",
+            "number": "4401474"
+          }
+        ],
+        "name": "PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG"
+      },
+      {
+        "cn": "86756",
+        "lots": [
+          {
+            "expiryDate": 1806015600000,
+            "nationalCodePresentation": "733737",
+            "number": "4400716"
+          },
+          {
+            "expiryDate": 1815256800000,
+            "nationalCodePresentation": "733737",
+            "number": "4401438"
+          },
+          {
+            "expiryDate": 1835305200000,
+            "nationalCodePresentation": "733737",
+            "number": "4500175"
+          }
+        ],
+        "name": "PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG"
+      }
+    ]
   },
   "reason": "Deficiencias detectadas en la inspección de normas de correcta fabricación del fabricante de los medicamentos",
   "recall_class": "1",
-  "source_url": "https://www.aemps.gob.es/informa/palmeux-suspension-inyectable-de-liberacion-prolongada-en-jeringa-precargada-efg-varias-presentaciones/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180b54e&idFirma=3983973",
   "warnings": []
 }

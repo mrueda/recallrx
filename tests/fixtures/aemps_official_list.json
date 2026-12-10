@@ -1,0 +1,310 @@
+[
+  {
+    "code": "R_43/2026",
+    "date": 1796301724000,
+    "product": "Otro caso",
+    "dciDoe": "",
+    "marketingAuthorisationHolder": "",
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "defect": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "distributionInformation": "ITAI PHARMA, S.L. ha contactado con las tres farmacias afectadas para la recuperación de unidades",
+    "defectClassification": "1",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+    "products": [
+      {
+        "name": "ITAI POLIMERIZADO PLUS VIALES 3-3 DERMATOPHAGOIDES FARINAE 50% + DERMATOPHAGOIDES PTERONYSSINUS 50%",
+        "cn": "",
+        "lots": [
+          {
+            "number": "261023P016 (N REF A1027743C2)",
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "261023P023 (N REF A1041300C1)",
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "261024P015 (N REF A1039898C1)",
+            "expiryDate": 1827529200000,
+            "nationalCodePresentation": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "R_42/2026",
+    "date": 1796301655000,
+    "product": "Otro caso",
+    "dciDoe": "",
+    "marketingAuthorisationHolder": "",
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "defect": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "distributionInformation": "KENKO BIOTECH S. L. contactará con los clientes afectados para la recuperación de unidades",
+    "defectClassification": "1",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+    "products": [
+      {
+        "name": "Vacunas individualizadas de alergia",
+        "cn": "",
+        "lots": [
+          {
+            "number": "00027161/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027165/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027180/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027186/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027195/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027208/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027209/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027215/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027218/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027221/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027222/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027225/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027227/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027230/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027234/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027238/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027242/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027248/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027252/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027257/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027266/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027269/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027277/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027278/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027285/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027293/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027294/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027313/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027326/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027336/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027337/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00029272/p",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "00027245/k",
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "R_41/2026",
+    "date": 1796049342000,
+    "product": "Fórmula magistral",
+    "dciDoe": "",
+    "marketingAuthorisationHolder": "",
+    "manufacturer": "OFICINA DE FARMACIA LUIS CORBÍ, C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "defect": "Las deficiencias detectadas en una visita de inspección realizada a la citada oficina de farmacia por parte de la Sección de Inspección y Ordenación Sanitaria de la Dirección Territorial de Valencia, en coordinación con inspectores de la AEMPS, no permiten garantizar la calidad y esterilidad de los medicamentos elaborados en sus instalaciones. En consecuencia, la Dirección Territorial de Valencia ha suspendido cautelarmente la actividad de elaboración de todas las fórmulas magistrales estériles en esta oficina de farmacia (ver nota informativa)",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales y clínicas",
+    "defectClassification": "1",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades de los medicamentos estériles y devolución a la oficina de farmacia elaboradora por los cauces habituales",
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+    "products": [
+      {
+        "name": "Fórmulas magistrales estériles en todas sus formas farmacéuticas (soluciones inyectables, en ampollas o en viales, suspensiones inyectables, pomadas oftálmicas,  geles oftálmicos y colirios, entre otras)",
+        "cn": "",
+        "lots": [
+          {
+            "number": "Todas las unidades elaboradas",
+            "expiryDate": null,
+            "nationalCodePresentation": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "R_40/2026",
+    "date": 1795705317000,
+    "product": "Fórmula magistral",
+    "dciDoe": "",
+    "marketingAuthorisationHolder": "",
+    "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "defect": "Posible contaminaciòn microbiológica",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "defectClassification": "1",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución a la oficina de farmacia por los cauces habituales",
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8197d4f5&idFirma=4344629",
+    "products": [
+      {
+        "name": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable",
+        "cn": "",
+        "lots": [
+          {
+            "number": "958588",
+            "expiryDate": 1811887200000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "959083",
+            "expiryDate": 1812578400000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "959623",
+            "expiryDate": 1813269600000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "959885",
+            "expiryDate": 1813874400000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "961741",
+            "expiryDate": 1816207200000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "962575",
+            "expiryDate": 1817503200000,
+            "nationalCodePresentation": ""
+          },
+          {
+            "number": "962731",
+            "expiryDate": 1817935200000,
+            "nationalCodePresentation": ""
+          }
+        ]
+      }
+    ]
+  }
+]

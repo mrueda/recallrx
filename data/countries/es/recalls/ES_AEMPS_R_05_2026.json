@@ -5,41 +5,76 @@
   "country": "ES",
   "date": "2026-01-16",
   "expiry_dates": [
-    "Lote: 1500031",
-    "fecha de caducidad 30",
-    "11",
-    "2026 Lote: 1500032",
-    "2026 Lote: 1500850",
-    "fecha de caducidad 31",
-    "12",
-    "2026 Lote: 1500851",
-    "2026"
+    "2026-11-30",
+    "2026-12-31"
   ],
   "id": "ES_AEMPS_R_05_2026",
   "local_id": "R_05/2026",
   "lots": [
     "1500031",
-    "fecha de caducidad 30",
-    "11",
-    "2026"
+    "1500032",
+    "1500850",
+    "1500851"
   ],
-  "manufacturer": "GLENMARK ARZNEIMITTEL GMBH – Industriestr. 31, Gröbenzell, 82194, Alemania",
-  "medicine": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG 28 capsulas (NR: 85860, CN: 730608)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+  "medicine": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81807bb4&idFirma=3980882",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "85860"
+    },
     {
       "system": "CN",
       "value": "730608"
     }
   ],
-  "product_type": "Medicamento de uso hospitalario",
-  "publication_date": "2026-01-19",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_05/2026",
+    "date": 1768563721000,
+    "dciDoe": "FINGOLIMOD HIDROCLORURO",
+    "defect": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81807bb4&idFirma=3980882",
+    "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+    "marketingAuthorisationHolder": "GLENMARK ARZNEIMITTEL GMBH",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "85860",
+        "lots": [
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "730608",
+            "number": "1500031"
+          },
+          {
+            "expiryDate": 1795993200000,
+            "nationalCodePresentation": "730608",
+            "number": "1500032"
+          },
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "730608",
+            "number": "1500850"
+          },
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "730608",
+            "number": "1500851"
+          }
+        ],
+        "name": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG"
+      }
+    ]
   },
   "reason": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/fingolimod-glenmark-05-mg-capsulas-duras-efg-28-capsulas-nr-85860-cn-730608-2/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81807bb4&idFirma=3980882",
   "warnings": []
 }

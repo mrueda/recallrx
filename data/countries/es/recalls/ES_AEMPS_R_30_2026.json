@@ -1,0 +1,68 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-07-31",
+  "expiry_dates": [
+    "2028-08-31",
+    "2028-09-30"
+  ],
+  "id": "ES_AEMPS_R_30_2026",
+  "local_id": "R_30/2026",
+  "lots": [
+    "474985",
+    "477646"
+  ],
+  "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+  "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81901a92&idFirma=4205871",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "61494"
+    },
+    {
+      "system": "CN",
+      "value": "677291"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_30/2026",
+    "date": 1785493625000,
+    "dciDoe": "CLORURO DE POTASIO, MACROGOL 3350, SODIO BICARBONATO, SODIO CLORURO",
+    "defect": "Posible ausencia o reducción de la dosis de electrolitos en algunas unidades",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81901a92&idFirma=4205871",
+    "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+    "marketingAuthorisationHolder": "NORGINE HEALTHCARE B.V.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "61494",
+        "lots": [
+          {
+            "expiryDate": 1851285600000,
+            "nationalCodePresentation": "677291",
+            "number": "474985"
+          },
+          {
+            "expiryDate": 1853877600000,
+            "nationalCodePresentation": "677291",
+            "number": "477646"
+          }
+        ],
+        "name": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE"
+      }
+    ]
+  },
+  "reason": "Posible ausencia o reducción de la dosis de electrolitos en algunas unidades",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81901a92&idFirma=4205871",
+  "warnings": []
+}

@@ -1,0 +1,73 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-10-20",
+  "expiry_dates": [
+    "2026-12-31"
+  ],
+  "id": "ES_AEMPS_R_36_2026",
+  "local_id": "R_36/2026",
+  "lots": [
+    "456336",
+    "467504",
+    "490184"
+  ],
+  "manufacturer": "Berkshire Sterile Manufacturing; 480 Pleasant Street \r\nLee, MA 01238, USA.",
+  "medicine": "PEDMARQSI 80 MG/ML SOLUCION PARA PERFUSION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "1231734001"
+    },
+    {
+      "system": "CN",
+      "value": "765890"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_36/2026",
+    "date": 1792498474000,
+    "dciDoe": "TIOSULFATO SODIO",
+    "defect": "Presencia de partículas (ver nota informativa ICM (CONT), 09/2026)",
+    "defectClassification": "1",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
+    "manufacturer": "Berkshire Sterile Manufacturing; 480 Pleasant Street \r\nLee, MA 01238, USA.",
+    "marketingAuthorisationHolder": "NORGINE B.V.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "1231734001",
+        "lots": [
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "765890",
+            "number": "456336"
+          },
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "765890",
+            "number": "467504"
+          },
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "765890",
+            "number": "490184"
+          }
+        ],
+        "name": "PEDMARQSI 80 MG/ML SOLUCION PARA PERFUSION"
+      }
+    ]
+  },
+  "reason": "Presencia de partículas (ver nota informativa ICM (CONT), 09/2026)",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
+  "warnings": []
+}

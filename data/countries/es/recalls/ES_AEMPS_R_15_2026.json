@@ -5,49 +5,42 @@
   "country": "ES",
   "date": "2026-03-23",
   "expiry_dates": [
-    "UROGRAFIN 370 MG IODO",
-    "ML SOLUCION INYECTABLE",
-    "PARA PERFUSION",
-    "1 frasco de 50 ml (NR: 23817",
-    "CN: 914614) Lote: MA04K8T",
-    "fecha de caducidad 30",
-    "04",
-    "2029 Lote: MA04PP9",
-    "06",
-    "2029 Lote: MA04TK8",
-    "2030 Lote: MA04270",
-    "fecha de caducidad 31",
-    "07",
-    "2026 UROGRAFIN 370 MG IODO",
-    "1 frasco de 100 ml (NR: 23817",
-    "CN: 909846) Lote: MA04H8R",
-    "01",
-    "2029 Lote: MA04TM2",
-    "03",
-    "2030 Lote: MA047J3",
-    "1 ampolla de 20 ml (NR: 23817",
-    "CN: 910067) Lote: MA04EEN",
-    "09",
-    "2026 Lote: MA04MPU",
-    "2026 Lote: MA04S9T",
-    "2026 Lote: MA04XL6",
-    "2030"
+    "2029-01-31",
+    "2030-03-31",
+    "2026-06-30",
+    "2026-09-30",
+    "2030-06-30",
+    "2029-04-30",
+    "2029-06-30",
+    "2030-04-30",
+    "2026-07-31"
   ],
   "id": "ES_AEMPS_R_15_2026",
   "local_id": "R_15/2026",
   "lots": [
+    "MA04H8R",
+    "MA04TM2",
+    "MA047J3",
+    "MA04EEN",
+    "MA04MPU",
+    "MA04S9T",
+    "MA04XL6",
     "MA04K8T",
-    "fecha de caducidad 30",
-    "04",
-    "2029"
+    "MA04PP9",
+    "MA04TK8",
+    "MA04270"
   ],
-  "manufacturer": "BAYER HISPANIA, S.L. – Avda. Baix Llobregat, 3 y 5(Sant Joan Despi)",
-  "medicine": "UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 frasco de 50 ml (NR: 23817, CN: 914614) UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 ampolla de 20 ml (NR: 23817, CN: 910067) UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 frasco de 100 ml (NR: 23817, CN: 909846)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "BERLIMED S.A. - C/ Francisco Alonso, 7 - Poligono Industrial Sta. Rosa., Alcalá de Henares (Madrid), 28806, España",
+  "medicine": "UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81864a67&idFirma=4060785",
   "product_codes": [
     {
       "system": "CN",
-      "value": "914614"
+      "value": "23817"
+    },
+    {
+      "system": "CN",
+      "value": "909846"
     },
     {
       "system": "CN",
@@ -55,17 +48,90 @@
     },
     {
       "system": "CN",
-      "value": "909846"
+      "value": "914614"
     }
   ],
-  "product_type": "Medicamento de uso hospitalario",
-  "publication_date": "2026-03-23",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_15/2026",
+    "date": 1774263066000,
+    "dciDoe": "AMIDOTRIZOATO MEGLUMINA, AMIDOTRIZOATO SODIO",
+    "defect": "Detección de una impureza por encima de su límite establecido",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81864a67&idFirma=4060785",
+    "manufacturer": "BERLIMED S.A. - C/ Francisco Alonso, 7 - Poligono Industrial Sta. Rosa., Alcalá de Henares (Madrid), 28806, España",
+    "marketingAuthorisationHolder": "BAYER HISPANIA, S.L.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "23817",
+        "lots": [
+          {
+            "expiryDate": 1864508400000,
+            "nationalCodePresentation": "909846",
+            "number": "MA04H8R"
+          },
+          {
+            "expiryDate": 1901142000000,
+            "nationalCodePresentation": "909846",
+            "number": "MA04TM2"
+          },
+          {
+            "expiryDate": 1782770400000,
+            "nationalCodePresentation": "909846",
+            "number": "MA047J3"
+          },
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "910067",
+            "number": "MA04EEN"
+          },
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "910067",
+            "number": "MA04MPU"
+          },
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "910067",
+            "number": "MA04S9T"
+          },
+          {
+            "expiryDate": 1909000800000,
+            "nationalCodePresentation": "910067",
+            "number": "MA04XL6"
+          },
+          {
+            "expiryDate": 1872194400000,
+            "nationalCodePresentation": "914614",
+            "number": "MA04K8T"
+          },
+          {
+            "expiryDate": 1877464800000,
+            "nationalCodePresentation": "914614",
+            "number": "MA04PP9"
+          },
+          {
+            "expiryDate": 1903730400000,
+            "nationalCodePresentation": "914614",
+            "number": "MA04TK8"
+          },
+          {
+            "expiryDate": 1785448800000,
+            "nationalCodePresentation": "914614",
+            "number": "MA04270"
+          }
+        ],
+        "name": "UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION"
+      }
+    ]
   },
   "reason": "Detección de una impureza por encima de su límite establecido",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/urografin-370-mg-iodo-ml-solucion-inyectable-y-para-perfusion-varias-presentaciones/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81864a67&idFirma=4060785",
   "warnings": []
 }

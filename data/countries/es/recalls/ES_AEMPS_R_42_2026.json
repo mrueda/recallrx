@@ -1,0 +1,246 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-12-03",
+  "expiry_dates": [
+    "2027-11-01"
+  ],
+  "id": "ES_AEMPS_R_42_2026",
+  "local_id": "R_42/2026",
+  "lots": [
+    "00027161/k",
+    "00027165/k",
+    "00027180/k",
+    "00027186/k",
+    "00027195/k",
+    "00027208/k",
+    "00027209/k",
+    "00027215/k",
+    "00027218/k",
+    "00027221/k",
+    "00027222/k",
+    "00027225/k",
+    "00027227/k",
+    "00027230/k",
+    "00027234/k",
+    "00027238/k",
+    "00027242/k",
+    "00027248/k",
+    "00027252/k",
+    "00027257/k",
+    "00027266/k",
+    "00027269/k",
+    "00027277/k",
+    "00027278/k",
+    "00027285/k",
+    "00027293/k",
+    "00027294/k",
+    "00027313/k",
+    "00027326/k",
+    "00027336/k",
+    "00027337/k",
+    "00029272/p",
+    "00027245/k"
+  ],
+  "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+  "medicine": "Vacunas individualizadas de alergia",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+  "product_codes": [],
+  "product_type": "Otro caso",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_42/2026",
+    "date": 1796301655000,
+    "dciDoe": "",
+    "defect": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "defectClassification": "1",
+    "distributionInformation": "KENKO BIOTECH S. L. contactará con los clientes afectados para la recuperación de unidades",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "marketingAuthorisationHolder": "",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Otro caso",
+    "products": [
+      {
+        "cn": "",
+        "lots": [
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027161/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027165/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027180/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027186/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027195/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027208/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027209/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027215/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027218/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027221/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027222/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027225/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027227/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027230/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027234/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027238/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027242/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027248/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027252/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027257/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027266/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027269/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027277/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027278/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027285/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027293/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027294/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027313/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027326/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027336/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027337/k"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00029272/p"
+          },
+          {
+            "expiryDate": 1825023600000,
+            "nationalCodePresentation": "",
+            "number": "00027245/k"
+          }
+        ],
+        "name": "Vacunas individualizadas de alergia"
+      }
+    ]
+  },
+  "reason": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+  "recall_class": "1",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+  "warnings": [
+    "missing_cn"
+  ]
+}

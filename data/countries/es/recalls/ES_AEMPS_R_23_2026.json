@@ -1,0 +1,67 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-06-09",
+  "expiry_dates": [
+    "2031-03-31"
+  ],
+  "id": "ES_AEMPS_R_23_2026",
+  "local_id": "R_23/2026",
+  "lots": [
+    "A7",
+    "A8"
+  ],
+  "manufacturer": "LABORATORIOS ERN S.A. - Polígono Industrial Can Salvatella. Calle Gorchs Lladó 188, Barberá del Vallés (Barcelona), 08210, España",
+  "medicine": "CITORSAL POLVO PARA SOLUCIÓN ORAL EN SOBRE",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "25093"
+    },
+    {
+      "system": "CN",
+      "value": "700550"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_23/2026",
+    "date": 1780994939000,
+    "dciDoe": "CITRATO SODIO, CITRICO ACIDO ANHIDRO, GLUCOSA MONOHIDRATO, LACTATO CALCIO, MAGNESIO SULFATO, POTASIO CLORURO ANHIDRO, SODIO CLORURO, SODIO FOSFATO",
+    "defect": "Posible presencia de partículas metálicas",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
+    "manufacturer": "LABORATORIOS ERN S.A. - Polígono Industrial Can Salvatella. Calle Gorchs Lladó 188, Barberá del Vallés (Barcelona), 08210, España",
+    "marketingAuthorisationHolder": "LABORATORIOS ERN, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "25093",
+        "lots": [
+          {
+            "expiryDate": 1932674400000,
+            "nationalCodePresentation": "700550",
+            "number": "A7"
+          },
+          {
+            "expiryDate": 1932674400000,
+            "nationalCodePresentation": "700550",
+            "number": "A8"
+          }
+        ],
+        "name": "CITORSAL POLVO PARA SOLUCIÓN ORAL EN SOBRE"
+      }
+    ]
+  },
+  "reason": "Posible presencia de partículas metálicas",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
+  "warnings": []
+}

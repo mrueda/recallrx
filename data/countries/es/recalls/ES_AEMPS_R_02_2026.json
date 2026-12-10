@@ -1,36 +1,61 @@
 {
-  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales.",
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
   "authority": "AEMPS",
   "confidence": 1.0,
   "country": "ES",
   "date": "2026-01-14",
   "expiry_dates": [
-    "31",
-    "03",
-    "2026"
+    "2026-03-31"
   ],
   "id": "ES_AEMPS_R_02_2026",
   "local_id": "R_02/2026",
   "lots": [
     "1218778"
   ],
-  "manufacturer": "CHIESI FARMACEUTICI S.P.A. – Via Palermo 26/A, Parma, 43122, Italia.",
-  "medicine": "LAMZEDE 10 MG POLVO PARA SOLUCION PARA PERFUSION, 5 viales (NR: 1171258002, CN: 722449)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "Patheon, a Thermo Fisher Scientific company, Via Morolense 5, 03013 Ferentino, Italia",
+  "medicine": "LAMZEDE 10 MG POLVO PARA SOLUCION PARA PERFUSION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81804771&idFirma=3978026",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "1171258002"
+    },
     {
       "system": "CN",
       "value": "722449"
     }
   ],
-  "product_type": "Medicamento de uso hospitalario",
-  "publication_date": "2026-01-14",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_02/2026",
+    "date": 1768393600000,
+    "dciDoe": "VELMANASA ALFA",
+    "defect": "Resultado fuera de especificaciones en el test de agregados detectado en estudios de estabilidad",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81804771&idFirma=3978026",
+    "manufacturer": "Patheon, a Thermo Fisher Scientific company, Via Morolense 5, 03013 Ferentino, Italia",
+    "marketingAuthorisationHolder": "CHIESI FARMACEUTICI S.P.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "1171258002",
+        "lots": [
+          {
+            "expiryDate": 1774908000000,
+            "nationalCodePresentation": "722449",
+            "number": "1218778"
+          }
+        ],
+        "name": "LAMZEDE 10 MG POLVO PARA SOLUCION PARA PERFUSION"
+      }
+    ]
   },
-  "reason": "Resultado fuera de especificaciones en el test de agregados detectado en estudios de estabilidad.",
+  "reason": "Resultado fuera de especificaciones en el test de agregados detectado en estudios de estabilidad",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/lamzede-10-mg-polvo-para-solucion-para-perfusion-5-viales-nr-1171258002-cn-722449/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81804771&idFirma=3978026",
   "warnings": []
 }

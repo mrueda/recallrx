@@ -1,0 +1,82 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-06-15",
+  "expiry_dates": [
+    "2026-10-31"
+  ],
+  "id": "ES_AEMPS_R_25_2026",
+  "local_id": "R_25/2026",
+  "lots": [
+    "1128",
+    "1126",
+    "1127"
+  ],
+  "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+  "medicine": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "64258"
+    },
+    {
+      "system": "CN",
+      "value": "603035"
+    },
+    {
+      "system": "CN",
+      "value": "821249"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_25/2026",
+    "date": 1781526431000,
+    "dciDoe": "PARAFINA LIQUIDA, PICOSULFATO SODIO",
+    "defect": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_18/2026",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
+    "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+    "marketingAuthorisationHolder": "LAINCO, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "64258",
+        "lots": [
+          {
+            "expiryDate": 1793401200000,
+            "nationalCodePresentation": "603035",
+            "number": "1128"
+          },
+          {
+            "expiryDate": 1793401200000,
+            "nationalCodePresentation": "821249",
+            "number": "1126"
+          },
+          {
+            "expiryDate": 1793401200000,
+            "nationalCodePresentation": "821249",
+            "number": "1127"
+          },
+          {
+            "expiryDate": 1793401200000,
+            "nationalCodePresentation": "821249",
+            "number": "1128"
+          }
+        ],
+        "name": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES"
+      }
+    ]
+  },
+  "reason": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_18/2026",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
+  "warnings": []
+}

@@ -1,0 +1,101 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-07-27",
+  "expiry_dates": [
+    "2029-05-31"
+  ],
+  "id": "ES_AEMPS_R_28_2026",
+  "local_id": "R_28/2026",
+  "lots": [
+    "26272453",
+    "26253453",
+    "26253454"
+  ],
+  "manufacturer": "B BRAUN MEDICAL S.A. - Ctra. de Terrassa, 121., Rubi (Barcelona), 08191, España",
+  "medicine": "FISIOLOGICO B. BRAUN 0,9% SOLUCION PARA PERFUSION; GLUCOSADO BRAUN 10% SOLUCION PARA PERFUSION; GLUCOSALINO ISOTONICO BRAUN",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "39005"
+    },
+    {
+      "system": "CN",
+      "value": "41755"
+    },
+    {
+      "system": "CN",
+      "value": "39858"
+    },
+    {
+      "system": "CN",
+      "value": "622415"
+    },
+    {
+      "system": "CN",
+      "value": "622332"
+    },
+    {
+      "system": "CN",
+      "value": "622951"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_28/2026",
+    "date": 1785154527000,
+    "dciDoe": "SODIO CLORURO, GLUCOSA ANHIDRA, GLUCOSA MONOHIDRATO",
+    "defect": "Posible contaminación por endotoxinas",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
+    "manufacturer": "B BRAUN MEDICAL S.A. - Ctra. de Terrassa, 121., Rubi (Barcelona), 08191, España",
+    "marketingAuthorisationHolder": "B. BRAUN MEDICAL, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "39005",
+        "lots": [
+          {
+            "expiryDate": 1874872800000,
+            "nationalCodePresentation": "622415",
+            "number": "26272453"
+          }
+        ],
+        "name": "FISIOLOGICO B. BRAUN 0,9% SOLUCION PARA PERFUSION"
+      },
+      {
+        "cn": "41755",
+        "lots": [
+          {
+            "expiryDate": 1874872800000,
+            "nationalCodePresentation": "622332",
+            "number": "26253453"
+          }
+        ],
+        "name": "GLUCOSADO BRAUN 10% SOLUCION PARA PERFUSION"
+      },
+      {
+        "cn": "39858",
+        "lots": [
+          {
+            "expiryDate": 1874872800000,
+            "nationalCodePresentation": "622951",
+            "number": "26253454"
+          }
+        ],
+        "name": "GLUCOSALINO ISOTONICO BRAUN"
+      }
+    ]
+  },
+  "reason": "Posible contaminación por endotoxinas",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
+  "warnings": []
+}

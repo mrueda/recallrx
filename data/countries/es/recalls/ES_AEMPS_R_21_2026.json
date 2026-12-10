@@ -5,32 +5,57 @@
   "country": "ES",
   "date": "2026-06-03",
   "expiry_dates": [
-    "30",
-    "09",
-    "2026"
+    "2026-09-30"
   ],
   "id": "ES_AEMPS_R_21_2026",
   "local_id": "R_21/2026",
   "lots": [
     "3V27"
   ],
-  "manufacturer": "ALCON HEALTHCARE, S.A. – World Trade Center Almeda Park Edificio 6 Planta 3 Plaça de la Pau s/n(Cornellà de Llobregat)",
-  "medicine": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION , 1 frasco de 10 ml (NR: 61982, CN: 755215)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+  "medicine": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c227c&idFirma=4142725",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "61982"
+    },
     {
       "system": "CN",
       "value": "755215"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-06-04",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_21/2026",
+    "date": 1780489847000,
+    "dciDoe": "POVIDONA",
+    "defect": "Posibles deficiencias relacionadas con la fabricación del medicamento",
+    "defectClassification": "3",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c227c&idFirma=4142725",
+    "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+    "marketingAuthorisationHolder": "ALCON HEALTHCARE, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "61982",
+        "lots": [
+          {
+            "expiryDate": 1790719200000,
+            "nationalCodePresentation": "755215",
+            "number": "3V27"
+          }
+        ],
+        "name": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION"
+      }
+    ]
   },
   "reason": "Posibles deficiencias relacionadas con la fabricación del medicamento",
   "recall_class": "3",
-  "source_url": "https://www.aemps.gob.es/informa/oculotect-50-mg-ml-colirio-en-solucion-1-frasco-de-10-ml-nr-61982-cn-755215/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c227c&idFirma=4142725",
   "warnings": []
 }

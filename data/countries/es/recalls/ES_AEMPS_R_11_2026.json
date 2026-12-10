@@ -5,32 +5,29 @@
   "country": "ES",
   "date": "2026-02-25",
   "expiry_dates": [
-    "• DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
-    "28 cápsulas (Blister PVC",
-    "PVDC-ALUMINIO) (NR: 79370",
-    "CN: 704749) Lote: 231522",
-    "fecha de caducidad 31",
-    "07",
-    "2026 DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
-    "PVDC-ALUMINIO) (NR: 79371",
-    "CN: 704751) Lote: 231131",
-    "05",
-    "2026 Lote: 232088",
-    "10",
-    "2026"
+    "2026-07-31",
+    "2026-05-31",
+    "2026-10-31"
   ],
   "id": "ES_AEMPS_R_11_2026",
   "local_id": "R_11/2026",
   "lots": [
+    "231522",
     "231131",
-    "fecha de caducidad 31",
-    "05",
-    "2026"
+    "232088"
   ],
-  "manufacturer": "TOWA PHARMACEUTICAL, S.A. – Carrer de Sant Martí números 75-97(Martorelles)",
-  "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG , 28 cápsulas (Blister PVC/PVDC-ALUMINIO) (NR: 79370, CN: 704749) DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG , 28 cápsulas (Blister PVC/PVDC-ALUMINIO) (NR: 79371, CN: 704751)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "TOWA PHARMACEUTICAL EUROPE S.L. - Calle de Sant Marti, 75-97, Martorelles (Barcelona), 08107, España",
+  "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG; DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "79370"
+    },
+    {
+      "system": "CN",
+      "value": "79371"
+    },
     {
       "system": "CN",
       "value": "704749"
@@ -40,14 +37,53 @@
       "value": "704751"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-02-26",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_11/2026",
+    "date": 1772024870000,
+    "dciDoe": "DULOXETINA HIDROCLORURO",
+    "defect": "Detección de una impureza por encima de su límite establecido",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
+    "manufacturer": "TOWA PHARMACEUTICAL EUROPE S.L. - Calle de Sant Marti, 75-97, Martorelles (Barcelona), 08107, España",
+    "marketingAuthorisationHolder": "TOWA PHARMACEUTICAL, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "79370",
+        "lots": [
+          {
+            "expiryDate": 1785448800000,
+            "nationalCodePresentation": "704749",
+            "number": "231522"
+          }
+        ],
+        "name": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG"
+      },
+      {
+        "cn": "79371",
+        "lots": [
+          {
+            "expiryDate": 1780178400000,
+            "nationalCodePresentation": "704751",
+            "number": "231131"
+          },
+          {
+            "expiryDate": 1793401200000,
+            "nationalCodePresentation": "704751",
+            "number": "232088"
+          }
+        ],
+        "name": "DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG"
+      }
+    ]
   },
   "reason": "Detección de una impureza por encima de su límite establecido",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/duloxetina-pensa-pharma-capsulas-duras-gastrorresistentes-efg-varias-presentaciones-2/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
   "warnings": []
 }

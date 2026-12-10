@@ -1,36 +1,61 @@
 {
-  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituale",
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
   "authority": "AEMPS",
   "confidence": 1.0,
   "country": "ES",
   "date": "2026-03-05",
   "expiry_dates": [
-    "31",
-    "12",
-    "2026"
+    "2026-12-31"
   ],
   "id": "ES_AEMPS_R_12_2026",
   "local_id": "R_12/2026",
   "lots": [
     "4T92E"
   ],
-  "manufacturer": "SANTEN OY – Niittyhaankatu 20, Tampere, FIN-33720, Finlandia",
-  "medicine": "IKERVIS 1 mg/ml colirio en emulsion 30 envases unidosis de 0,3 ml (NR: 115990001, CN: 707966)",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+  "medicine": "IKERVIS 1 mg/ml colirio en emulsion",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "115990001"
+    },
     {
       "system": "CN",
       "value": "707966"
     }
   ],
-  "product_type": "Medicamento",
-  "publication_date": "2026-03-06",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_12/2026",
+    "date": 1772718857000,
+    "dciDoe": "CICLOSPORINA",
+    "defect": "Resultado fuera de especificaciones en el ensayo de contenido de principio activo",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
+    "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+    "marketingAuthorisationHolder": "SANTEN OY",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "115990001",
+        "lots": [
+          {
+            "expiryDate": 1798671600000,
+            "nationalCodePresentation": "707966",
+            "number": "4T92E"
+          }
+        ],
+        "name": "IKERVIS 1 mg/ml colirio en emulsion"
+      }
+    ]
   },
   "reason": "Resultado fuera de especificaciones en el ensayo de contenido de principio activo",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/ikervis-1-mg-ml-colirio-en-emulsion-30-envases-unidosis-de-03-ml-nr-115990001-cn-707966/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
   "warnings": []
 }

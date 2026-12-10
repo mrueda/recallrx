@@ -1,36 +1,61 @@
 {
-  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales.",
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
   "authority": "AEMPS",
   "confidence": 1.0,
   "country": "ES",
   "date": "2026-01-09",
   "expiry_dates": [
-    "31",
-    "07",
-    "2026"
+    "2026-07-31"
   ],
   "id": "ES_AEMPS_R_01_2026",
   "local_id": "R_01/2026",
   "lots": [
     "M2408140"
   ],
-  "manufacturer": "ACCORD HEALTHCARE, S.L.U – World Trade Center, Moll de Barcelona s/n, Edifici Est, 6ª Planta(Barcelona).",
-  "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial de 100 mg + vial de 3 ml de disolvente (NR: 87890, CN: 756925).",
-  "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+  "manufacturer": "INTAS PHARMACEUTICALS LIMITED - Plot No 457 458 Matoda Plot No 191 218 P Chacharwadi, Sarkhej Bavla Highway, Taluka-Sanand, Ahmedabad, Gujarat, 382 210, India",
+  "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
   "product_codes": [
+    {
+      "system": "CN",
+      "value": "87890"
+    },
     {
       "system": "CN",
       "value": "756925"
     }
   ],
-  "product_type": "Medicamento de uso hospitalario",
-  "publication_date": "2026-01-09",
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
   "raw": {
-    "parser": "aemps_html",
-    "title": ""
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_01/2026",
+    "date": 1767956117000,
+    "dciDoe": "CARMUSTINA",
+    "defect": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
+    "manufacturer": "INTAS PHARMACEUTICALS LIMITED - Plot No 457 458 Matoda Plot No 191 218 P Chacharwadi, Sarkhej Bavla Highway, Taluka-Sanand, Ahmedabad, Gujarat, 382 210, India",
+    "marketingAuthorisationHolder": "ACCORD HEALTHCARE, S.L.U",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "87890",
+        "lots": [
+          {
+            "expiryDate": 1785448800000,
+            "nationalCodePresentation": "756925",
+            "number": "M2408140"
+          }
+        ],
+        "name": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG"
+      }
+    ]
   },
-  "reason": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente.",
+  "reason": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente",
   "recall_class": "2",
-  "source_url": "https://www.aemps.gob.es/informa/carmustina-accord-100-mg-polvo-y-disolvente-para-solucion-para-perfusion-efg-1-vial-de-100-mg-vial-de-3-ml-de-disolvente-nr-87890-cn-756925/",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
   "warnings": []
 }

@@ -1,0 +1,75 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-06-11",
+  "expiry_dates": [
+    "2027-03-31",
+    "2027-04-30",
+    "2026-07-31"
+  ],
+  "id": "ES_AEMPS_R_24_2026",
+  "local_id": "R_24/2026",
+  "lots": [
+    "MA00039A",
+    "MA00766A",
+    "M411293"
+  ],
+  "manufacturer": "ZYDUS LIFESCIENCES LIMITED - Sarkhej - Bavla National Highway No. 8 A,Village - Moraiya, Taluka - Sanand, Dist. Ahmedabad - Gujarat State, 382 210, India",
+  "medicine": "CLOPIDOGREL PHARMA COMBIX 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818cb4a6&idFirma=4151459",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "76928"
+    },
+    {
+      "system": "CN",
+      "value": "696134"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_24/2026",
+    "date": 1781180184000,
+    "dciDoe": "CLOPIDOGREL",
+    "defect": "Defecto en el sellado de algunos blíster que afecta al cumplimiento de las especificaciones",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818cb4a6&idFirma=4151459",
+    "manufacturer": "ZYDUS LIFESCIENCES LIMITED - Sarkhej - Bavla National Highway No. 8 A,Village - Moraiya, Taluka - Sanand, Dist. Ahmedabad - Gujarat State, 382 210, India",
+    "marketingAuthorisationHolder": "LABORATORIOS COMBIX, S.L.U.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "76928",
+        "lots": [
+          {
+            "expiryDate": 1806444000000,
+            "nationalCodePresentation": "696134",
+            "number": "MA00039A"
+          },
+          {
+            "expiryDate": 1809036000000,
+            "nationalCodePresentation": "696134",
+            "number": "MA00766A"
+          },
+          {
+            "expiryDate": 1785448800000,
+            "nationalCodePresentation": "696134",
+            "number": "M411293"
+          }
+        ],
+        "name": "CLOPIDOGREL PHARMA COMBIX 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG"
+      }
+    ]
+  },
+  "reason": "Defecto en el sellado de algunos blíster que afecta al cumplimiento de las especificaciones",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818cb4a6&idFirma=4151459",
+  "warnings": []
+}

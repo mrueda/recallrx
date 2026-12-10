@@ -1,0 +1,61 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-10-26",
+  "expiry_dates": [
+    "2027-09-30"
+  ],
+  "id": "ES_AEMPS_R_38_2026",
+  "local_id": "R_38/2026",
+  "lots": [
+    "2461580"
+  ],
+  "manufacturer": "ALVOTECH HF. - Saemundargata 15-19, 102, Islandia",
+  "medicine": "MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81956ed9&idFirma=4298036",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "1251964002"
+    },
+    {
+      "system": "CN",
+      "value": "768370"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_38/2026",
+    "date": 1793027866000,
+    "dciDoe": "AFLIBERCEPT",
+    "defect": "Se ha detectado una desviación en el componente de la jeringa que sirve para apoyo de los dedos, que podría provocar que se afloje o se desprenda durante la administración del medicamento",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación/hospitales",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81956ed9&idFirma=4298036",
+    "manufacturer": "ALVOTECH HF. - Saemundargata 15-19, 102, Islandia",
+    "marketingAuthorisationHolder": "ADVANZ PHARMA LIMITED",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas del lote afectado y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "1251964002",
+        "lots": [
+          {
+            "expiryDate": 1822255200000,
+            "nationalCodePresentation": "768370",
+            "number": "2461580"
+          }
+        ],
+        "name": "MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA"
+      }
+    ]
+  },
+  "reason": "Se ha detectado una desviación en el componente de la jeringa que sirve para apoyo de los dedos, que podría provocar que se afloje o se desprenda durante la administración del medicamento",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81956ed9&idFirma=4298036",
+  "warnings": []
+}

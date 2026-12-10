@@ -3,25 +3,703 @@
     "authority": "AEMPS",
     "confidence": 1.0,
     "country": "ES",
+    "date": "2026-12-03",
+    "id": "ES_AEMPS_R_43_2026",
+    "local_id": "R_43/2026",
+    "lots": [
+      "261023P016 (N REF A1027743C2)",
+      "261023P023 (N REF A1041300C1)",
+      "261024P015 (N REF A1039898C1)"
+    ],
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "medicine": "ITAI POLIMERIZADO PLUS VIALES 3-3 DERMATOPHAGOIDES FARINAE 50% + DERMATOPHAGOIDES PTERONYSSINUS 50%",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c3b&idFirma=4354957",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-12-03",
+    "id": "ES_AEMPS_R_42_2026",
+    "local_id": "R_42/2026",
+    "lots": [
+      "00027161/k",
+      "00027165/k",
+      "00027180/k",
+      "00027186/k",
+      "00027195/k",
+      "00027208/k",
+      "00027209/k",
+      "00027215/k",
+      "00027218/k",
+      "00027221/k",
+      "00027222/k",
+      "00027225/k",
+      "00027227/k",
+      "00027230/k",
+      "00027234/k",
+      "00027238/k",
+      "00027242/k",
+      "00027248/k",
+      "00027252/k",
+      "00027257/k",
+      "00027266/k",
+      "00027269/k",
+      "00027277/k",
+      "00027278/k",
+      "00027285/k",
+      "00027293/k",
+      "00027294/k",
+      "00027313/k",
+      "00027326/k",
+      "00027336/k",
+      "00027337/k",
+      "00029272/p",
+      "00027245/k"
+    ],
+    "manufacturer": "Laboratorios Diater - Avenida Gregorio Peces Barba 2, 28919 Leganés Madrid",
+    "medicine": "Vacunas individualizadas de alergia",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Posible riesgo de contaminación microbiológica debido a resultados de monitorización ambiental fuera de especificaciones durante la fabricación",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81985c1e&idFirma=4354945",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-11-30",
+    "id": "ES_AEMPS_R_41_2026",
+    "local_id": "R_41/2026",
+    "lots": [
+      "Todas las unidades elaboradas"
+    ],
+    "manufacturer": "OFICINA DE FARMACIA LUIS CORBÍ, C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "medicine": "Fórmulas magistrales estériles en todas sus formas farmacéuticas (soluciones inyectables, en ampollas o en viales, suspensiones inyectables, pomadas oftálmicas, geles oftálmicos y colirios, entre otras)",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Las deficiencias detectadas en una visita de inspección realizada a la citada oficina de farmacia por parte de la Sección de Inspección y Ordenación Sanitaria de la Dirección Territorial de Valencia, en coordinación con inspectores de la AEMPS, no permiten garantizar la calidad y esterilidad de los medicamentos elaborados en sus instalaciones. En consecuencia, la Dirección Territorial de Valencia ha suspendido cautelarmente la actividad de elaboración de todas las fórmulas magistrales estériles en esta oficina de farmacia (ver nota informativa)",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8198096d&idFirma=4348636",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-11-26",
+    "id": "ES_AEMPS_R_40_2026",
+    "local_id": "R_40/2026",
+    "lots": [
+      "958588",
+      "959083",
+      "959623",
+      "959885",
+      "961741",
+      "962575",
+      "962731"
+    ],
+    "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "medicine": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8197d4f5&idFirma=4344629",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Posible contaminaciòn microbiológica",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8197d4f5&idFirma=4344629",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-11-18",
+    "id": "ES_AEMPS_R_39_2026",
+    "local_id": "R_39/2026",
+    "lots": [
+      "959348"
+    ],
+    "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "medicine": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8197211f&idFirma=4330057",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Contaminación microbiológica",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8197211f&idFirma=4330057",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-10-26",
+    "id": "ES_AEMPS_R_38_2026",
+    "local_id": "R_38/2026",
+    "lots": [
+      "2461580"
+    ],
+    "manufacturer": "ALVOTECH HF. - Saemundargata 15-19, 102, Islandia",
+    "medicine": "MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81956ed9&idFirma=4298036",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "1251964002"
+      },
+      {
+        "system": "CN",
+        "value": "768370"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Se ha detectado una desviación en el componente de la jeringa que sirve para apoyo de los dedos, que podría provocar que se afloje o se desprenda durante la administración del medicamento",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81956ed9&idFirma=4298036",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-10-20",
+    "id": "ES_AEMPS_R_37_2026",
+    "local_id": "R_37/2026",
+    "lots": [
+      "Y1676"
+    ],
+    "manufacturer": "MERCK SANTE - 2 Rue Du Pressoir Vert, Semoy, 45400, Francia",
+    "medicine": "CAMPRAL 333 mg COMPRIMIDOS RECUBIERTOS",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "61201"
+      },
+      {
+        "system": "CN",
+        "value": "677732"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Resultado fuera de especificación en el ensayo de disolución, detectado durante el estudio de estabilidad",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-10-20",
+    "id": "ES_AEMPS_R_36_2026",
+    "local_id": "R_36/2026",
+    "lots": [
+      "456336",
+      "467504",
+      "490184"
+    ],
+    "manufacturer": "Berkshire Sterile Manufacturing; 480 Pleasant Street \r\nLee, MA 01238, USA.",
+    "medicine": "PEDMARQSI 80 MG/ML SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "1231734001"
+      },
+      {
+        "system": "CN",
+        "value": "765890"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Presencia de partículas (ver nota informativa ICM (CONT), 09/2026)",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-10-19",
+    "id": "ES_AEMPS_R_35_2026",
+    "local_id": "R_35/2026",
+    "lots": [
+      "963328"
+    ],
+    "manufacturer": "Oficina de Farmacia Luis Corbí  C/ de Russafa, 48, LEixample, 46006 Valencia",
+    "medicine": "Fórmula Magistral Betametasona 11,4/2 ml Suspensión Inyectable",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194e870&idFirma=4289352",
+    "product_codes": [],
+    "publication_date": null,
+    "reason": "Posible contaminación microbiológica",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194e870&idFirma=4289352",
+    "warnings": [
+      "missing_cn"
+    ]
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-09-18",
+    "id": "ES_AEMPS_R_34_2026",
+    "local_id": "R_34/2026",
+    "lots": [
+      "241103",
+      "250129"
+    ],
+    "manufacturer": "TOWA PHARMACEUTICAL EUROPE S.L. - Calle de Sant Marti, 75-97, Martorelles (Barcelona), 08107, España",
+    "medicine": "DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8192d8db&idFirma=4253632",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "79371"
+      },
+      {
+        "system": "CN",
+        "value": "704751"
+      },
+      {
+        "system": "CN",
+        "value": "706553"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Detección de una impureza por encima de su límite establecido",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8192d8db&idFirma=4253632",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-09-11",
+    "id": "ES_AEMPS_R_33_2026",
+    "local_id": "R_33/2026",
+    "lots": [
+      "RD8232"
+    ],
+    "manufacturer": "NOVARTIS PHARMACEUTICALS S.R.L. - Strada Livezeni Nr. 7a, Targu Mures, Mures, 540472, Rumanía",
+    "medicine": "TYVERB 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c33&idFirma=4245571",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "07440005"
+      },
+      {
+        "system": "CN",
+        "value": "665955"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Resultados fuera de especificación en el parámetro de disolución",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c33&idFirma=4245571",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-09-11",
+    "id": "ES_AEMPS_R_32_2026",
+    "local_id": "R_32/2026",
+    "lots": [
+      "G04L046701"
+    ],
+    "manufacturer": "INSTITUTO GRIFOLS S.A. - Can Guasch, 2. Pol. Ind. Levante, Parets del Valles (Barcelona), 08150, España",
+    "medicine": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c18&idFirma=4245569",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "07404004"
+      },
+      {
+        "system": "CN",
+        "value": "665770"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Aumento de la notificación de reacciones adversas de hipersensibilidad",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81925c18&idFirma=4245569",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-08-10",
+    "id": "ES_AEMPS_R_31_2026",
+    "local_id": "R_31/2026",
+    "lots": [
+      "472608"
+    ],
+    "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+    "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "61494"
+      },
+      {
+        "system": "CN",
+        "value": "672287"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Potencial contaminación con material residual procedente de un lote de granel rechazado",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-07-31",
+    "id": "ES_AEMPS_R_30_2026",
+    "local_id": "R_30/2026",
+    "lots": [
+      "474985",
+      "477646"
+    ],
+    "manufacturer": "NORGINE LIMITED - New Road, Tir-Y-Berth Hengoed, Mid Glamorgan, CF82 8SJ, Reino Unido",
+    "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81901a92&idFirma=4205871",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "61494"
+      },
+      {
+        "system": "CN",
+        "value": "677291"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Posible ausencia o reducción de la dosis de electrolitos en algunas unidades",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81901a92&idFirma=4205871",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-07-30",
+    "id": "ES_AEMPS_R_29_2026",
+    "local_id": "R_29/2026",
+    "lots": [
+      "C7A28"
+    ],
+    "manufacturer": "KERN PHARMA S.L. - Venus, 72. Poligono Industrial Colon II., Terrassa, Barcelona, 08228, España",
+    "medicine": "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "78556"
+      },
+      {
+        "system": "CN",
+        "value": "764645"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Posible presencia de ampollas que contienen otro medicamento, pero etiquetadas como Metoclopramida Kern Pharma 10 mg/2 ml solución inyectable EFG. Estas ampollas son de menor tamaño y presentan un anillo blanco en lugar de rojo",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-07-27",
+    "id": "ES_AEMPS_R_28_2026",
+    "local_id": "R_28/2026",
+    "lots": [
+      "26272453",
+      "26253453",
+      "26253454"
+    ],
+    "manufacturer": "B BRAUN MEDICAL S.A. - Ctra. de Terrassa, 121., Rubi (Barcelona), 08191, España",
+    "medicine": "FISIOLOGICO B. BRAUN 0,9% SOLUCION PARA PERFUSION; GLUCOSADO BRAUN 10% SOLUCION PARA PERFUSION; GLUCOSALINO ISOTONICO BRAUN",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "39005"
+      },
+      {
+        "system": "CN",
+        "value": "41755"
+      },
+      {
+        "system": "CN",
+        "value": "39858"
+      },
+      {
+        "system": "CN",
+        "value": "622415"
+      },
+      {
+        "system": "CN",
+        "value": "622332"
+      },
+      {
+        "system": "CN",
+        "value": "622951"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Posible contaminación por endotoxinas",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-07-09",
+    "id": "ES_AEMPS_R_27_2026",
+    "local_id": "R_27/2026",
+    "lots": [
+      "5344684"
+    ],
+    "manufacturer": "BD INFECTION PREVENTION - Erembodegen-Dorp 86, Erembodegem, 9320, Bélgica",
+    "medicine": "CHLORAPREP INCOLORO 20 MG/ML + 0,70 ML/ML SOLUCION CUTANEA",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ea1c0&idFirma=4181589",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "78759"
+      },
+      {
+        "system": "CN",
+        "value": "727708"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Riesgo de pérdida de esterilidad por posible sellado defectuoso del aplicador",
+    "recall_class": "1",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ea1c0&idFirma=4181589",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-07-02",
+    "id": "ES_AEMPS_R_26_2026",
+    "local_id": "R_26/2026",
+    "lots": [
+      "21003",
+      "23001",
+      "23005",
+      "24001"
+    ],
+    "manufacturer": "LABORATORIOS MENARINI S.A. - Alfonso XII, 587, Badalona (Barcelona), 08918, España",
+    "medicine": "ALERLISIN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818e2143&idFirma=4173985",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "58499"
+      },
+      {
+        "system": "CN",
+        "value": "991885"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818e2143&idFirma=4173985",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-06-15",
+    "id": "ES_AEMPS_R_25_2026",
+    "local_id": "R_25/2026",
+    "lots": [
+      "1128",
+      "1126",
+      "1127"
+    ],
+    "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+    "medicine": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "64258"
+      },
+      {
+        "system": "CN",
+        "value": "603035"
+      },
+      {
+        "system": "CN",
+        "value": "821249"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_18/2026",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-06-11",
+    "id": "ES_AEMPS_R_24_2026",
+    "local_id": "R_24/2026",
+    "lots": [
+      "MA00039A",
+      "MA00766A",
+      "M411293"
+    ],
+    "manufacturer": "ZYDUS LIFESCIENCES LIMITED - Sarkhej - Bavla National Highway No. 8 A,Village - Moraiya, Taluka - Sanand, Dist. Ahmedabad - Gujarat State, 382 210, India",
+    "medicine": "CLOPIDOGREL PHARMA COMBIX 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818cb4a6&idFirma=4151459",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "76928"
+      },
+      {
+        "system": "CN",
+        "value": "696134"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Defecto en el sellado de algunos blíster que afecta al cumplimiento de las especificaciones",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818cb4a6&idFirma=4151459",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-06-09",
+    "id": "ES_AEMPS_R_23_2026",
+    "local_id": "R_23/2026",
+    "lots": [
+      "A7",
+      "A8"
+    ],
+    "manufacturer": "LABORATORIOS ERN S.A. - Polígono Industrial Can Salvatella. Calle Gorchs Lladó 188, Barberá del Vallés (Barcelona), 08210, España",
+    "medicine": "CITORSAL POLVO PARA SOLUCIÓN ORAL EN SOBRE",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "25093"
+      },
+      {
+        "system": "CN",
+        "value": "700550"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Posible presencia de partículas metálicas",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-06-08",
+    "id": "ES_AEMPS_R_22_2026",
+    "local_id": "R_22/2026",
+    "lots": [
+      "G2500768"
+    ],
+    "manufacturer": "CATALENT INDIANA LLC - 1300 South Patterson Drive, Bloomington, IN, 47403-4828, Estados Unidos",
+    "medicine": "IMULDOSA 130 MG CONCENTRADO PARA SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c64e7&idFirma=4146653",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "1241872003"
+      },
+      {
+        "system": "CN",
+        "value": "766570"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Posibles deficiencias relacionadas con la fabricación del medicamento",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c64e7&idFirma=4146653",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
     "date": "2026-06-03",
     "id": "ES_AEMPS_R_21_2026",
     "local_id": "R_21/2026",
     "lots": [
       "3V27"
     ],
-    "manufacturer": "ALCON HEALTHCARE, S.A. – World Trade Center Almeda Park Edificio 6 Planta 3 Plaça de la Pau s/n(Cornellà de Llobregat)",
-    "medicine": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION , 1 frasco de 10 ml (NR: 61982, CN: 755215)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+    "medicine": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c227c&idFirma=4142725",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "61982"
+      },
       {
         "system": "CN",
         "value": "755215"
       }
     ],
-    "publication_date": "2026-06-04",
+    "publication_date": null,
     "reason": "Posibles deficiencias relacionadas con la fabricación del medicamento",
     "recall_class": "3",
-    "source_url": "https://www.aemps.gob.es/informa/oculotect-50-mg-ml-colirio-en-solucion-1-frasco-de-10-ml-nr-61982-cn-755215/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c227c&idFirma=4142725",
     "warnings": []
   },
   {
@@ -34,45 +712,86 @@
     "lots": [
       "24008101"
     ],
-    "manufacturer": "L. MOLTENI & C. DEI FRATELLI ALITTI SOCIETA DI ESERCIZIO S.P.A. – Strada Statale 67 Fraz. Granatieri, Scandicci (Firenze), I-50018, Italia",
-    "medicine": "ORAMORPH 2 MG/ML SOLUCION ORAL , 1 frasco de 100 ml (NR: 62039, CN: 821934)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "L. MOLTENI & C. DEI FRATELLI ALITTI SOCIETA DI ESERCIZIO S.P.A. - Strada Statale 67 Fraz. Granatieri, Scandicci (Firenze), I-50018, Italia",
+    "medicine": "ORAMORPH 2 MG/ML SOLUCION ORAL",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818bf0f8&idFirma=4139432",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "62039"
+      },
       {
         "system": "CN",
         "value": "821934"
       }
     ],
-    "publication_date": "2026-06-01",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en impurezas totales detectado en estudios de estabilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/oramorph-2-mg-ml-solucion-oral-1-frasco-de-100-ml-nr-62039-cn-821934/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818bf0f8&idFirma=4139432",
     "warnings": []
   },
   {
     "authority": "AEMPS",
-    "confidence": 0.92,
+    "confidence": 1.0,
     "country": "ES",
     "date": "2026-06-01",
     "id": "ES_AEMPS_R_19_2026",
     "local_id": "R_19/2026",
     "lots": [
+      "2621340258",
       "2621340259",
-      "fecha de caducidad 20",
-      "06",
-      "2026"
+      "2621340260",
+      "2621340261",
+      "2621340250",
+      "2621340251",
+      "2621340252",
+      "2621340253",
+      "2621340255",
+      "2621340256",
+      "2621340257",
+      "2621340414",
+      "2621440229",
+      "2621440230",
+      "2621440231",
+      "2621440232",
+      "2621440233",
+      "2621440234",
+      "2621440235",
+      "2621440236",
+      "2621440237",
+      "2621440287",
+      "2621440288",
+      "2621440289",
+      "2621440290",
+      "2621440291",
+      "2621440292",
+      "2621440293",
+      "2621440294",
+      "2621440295",
+      "2622240318",
+      "2622240319",
+      "2622240320",
+      "2622240321",
+      "2622240322",
+      "2622240323",
+      "2622240324",
+      "2622240325",
+      "2622240326",
+      "2622240327",
+      "2622240328",
+      "2622240329"
     ],
     "manufacturer": "B. Braun Medical, S.A. Carretera de Terrassa, 121, 08191 Rubí (Barcelona)",
-    "medicine": "Solución cardiopléjica hemática (HM) con potasio Solución cardiopléjica hemática (HM) sin potasio Solución cardiopléjica IB",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "medicine": "Solución cardiopléjica hemática (HM) con potasio; Solución cardiopléjica hemática (HM) sin potasio; Solución cardiopléjica IB",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818beacc&idFirma=4139065",
     "product_codes": [],
-    "publication_date": "2026-06-01",
+    "publication_date": null,
     "reason": "Se ha detectado la falta de incorporación del cloruro cálcico indicado en la composición de la solución",
     "recall_class": "1",
-    "source_url": "https://www.aemps.gob.es/informa/solucion-cardioplejica-varias-presentaciones/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818beacc&idFirma=4139065",
     "warnings": [
-      "missing_cn",
-      "pdf_fallback_checked"
+      "missing_cn"
     ]
   },
   {
@@ -84,36 +803,61 @@
     "local_id": "R_18/2026",
     "lots": [
       "1129",
-      "fecha de caducidad 30",
-      "04",
-      "2027"
+      "1130",
+      "1131",
+      "1132",
+      "1133",
+      "1134",
+      "1138",
+      "1139",
+      "1140",
+      "1141",
+      "1142",
+      "1143",
+      "1144",
+      "1145",
+      "1146",
+      "1147",
+      "1148",
+      "1149",
+      "1135",
+      "1136",
+      "1137"
     ],
-    "manufacturer": "LAINCO, S.A. – Avenida Bizet, 8-12, Pol. Ind. Can. Jardi(Rubí)",
-    "medicine": "EMULIQUEN LAXANTE 478,26 mg/ml + 0,3 mg/ml EMULSION ORAL, 1 frasco de 230 ml (NR: 16678, CN: 744011) EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES, 10 sobres (NR: 64258, CN: 821249) EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES, 200 sobres (NR: 64258, CN: 603035)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "LAINCO S.A. - Avda. Bizet, 8-12., Rubí (Barcelona), 08191, España",
+    "medicine": "EMULIQUEN LAXANTE 478,26 mg/ml + 0,3 mg/ml EMULSION ORAL; EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8189b957&idFirma=4109888",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "16678"
+      },
+      {
+        "system": "CN",
+        "value": "64258"
+      },
       {
         "system": "CN",
         "value": "744011"
       },
       {
         "system": "CN",
-        "value": "821249"
+        "value": "603035"
       },
       {
         "system": "CN",
-        "value": "603035"
+        "value": "821249"
       }
     ],
-    "publication_date": "2026-05-06",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones del contenido en una impureza, detectado en estudios de estabilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/emuliquen-laxante-varias-presentaciones/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8189b957&idFirma=4109888",
     "warnings": []
   },
   {
     "authority": "AEMPS",
-    "confidence": 0.92,
+    "confidence": 1.0,
     "country": "ES",
     "date": "2026-04-17",
     "id": "ES_AEMPS_R_17_2026",
@@ -122,16 +866,15 @@
       "G2311031-03"
     ],
     "manufacturer": "Allergopharma GmbH&Co. KG",
-    "medicine": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "medicine": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml).",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81883e0a&idFirma=4088998",
     "product_codes": [],
-    "publication_date": "2026-04-17",
-    "reason": "Resultado fuera de especificaciones en el parámetro de actividad residual alergénica detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_22/2025",
+    "publication_date": null,
+    "reason": "Resultado fuera de especificaciones en el parámetro de actividad residual alergénica detectado en estudios de\r\nestabilidad. Es una ampliación de la alerta farmacéutica R_22/2025",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/allergovit-123-parietaria-100-suspension-inyectable-en-su-formato-de-mantenimiento-de-2-viales-concentracion-b-10-000-ut-ml/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81883e0a&idFirma=4088998",
     "warnings": [
-      "missing_cn",
-      "pdf_fallback_checked"
+      "missing_cn"
     ]
   },
   {
@@ -142,15 +885,30 @@
     "id": "ES_AEMPS_R_16_2026",
     "local_id": "R_16/2026",
     "lots": [
+      "17353261",
       "17277208",
-      "fecha de caducidad 31",
-      "07",
-      "2028"
+      "17327354",
+      "17340558",
+      "17244652",
+      "17303308",
+      "17312888"
     ],
-    "manufacturer": "GE HEALTHCARE BIO-SCIENCES, S.A. – C/ Gobelas, 35-37 – La Florida(Madrid)",
-    "medicine": "OMNIPAQUE 300 mg Iodo /ml SOLUCION INYECTABLE, 10 frascos de 100 ml (NR: 62018, CN: 607582) OMNIPAQUE 350 mg Iodo /ml SOLUCION INYECTABLE, 10 frascos de 100 ml (NR: 62019, CN: 607586) VISIPAQUE 320 mg /ml SOLUCION INYECTABLE, 10 frascos de 100 ml (NR: 60637, CN: 607595)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "GE HEALTHCARE IRELAND LIMITED - IDA Business Park, Carrigtohill. Co. Cork, Desconocid, Irlanda",
+    "medicine": "OMNIPAQUE 300 mg Iodo /ml SOLUCION INYECTABLE; OMNIPAQUE 350 mg Iodo /ml SOLUCION INYECTABLE; VISIPAQUE 320 mg /ml SOLUCION INYECTABLE",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8186881a&idFirma=4064384",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "62018"
+      },
+      {
+        "system": "CN",
+        "value": "62019"
+      },
+      {
+        "system": "CN",
+        "value": "60637"
+      },
       {
         "system": "CN",
         "value": "607582"
@@ -164,10 +922,48 @@
         "value": "607595"
       }
     ],
-    "publication_date": "2026-03-26",
+    "publication_date": null,
     "reason": "Posible presencia de partículas de origen metálico",
     "recall_class": "1",
-    "source_url": "https://www.aemps.gob.es/informa/omnipaque-300-mg-omnipaque-350-mg-iodo-ml-solucion-inyectable-y-visipaque-320-mg-ml-solucion-inyectable/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8186881a&idFirma=4064384",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
+    "date": "2026-03-25",
+    "id": "ES_AEMPS_R_14_2026",
+    "local_id": "R_14/2026",
+    "lots": [
+      "MA04JJB",
+      "MA04K7U",
+      "MA04M6U",
+      "MA04NDN",
+      "MA04NK3",
+      "MA04P3N",
+      "MA04REH",
+      "MA04SVF",
+      "MA04TDB",
+      "MA04TDC"
+    ],
+    "manufacturer": "BERLIMED S.A. - C/ Francisco Alonso, 7 - Poligono Industrial Sta. Rosa., Alcalá de Henares (Madrid), 28806, España",
+    "medicine": "GASTROGRAFIN 370 MG IODO/ML SOLUCIÓN ORAL Y RECTAL",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8186920e&idFirma=4064873",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "36270"
+      },
+      {
+        "system": "CN",
+        "value": "909622"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Detección de una impureza por encima de su límite establecido",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8186920e&idFirma=4064873",
     "warnings": []
   },
   {
@@ -178,18 +974,29 @@
     "id": "ES_AEMPS_R_15_2026",
     "local_id": "R_15/2026",
     "lots": [
+      "MA04H8R",
+      "MA04TM2",
+      "MA047J3",
+      "MA04EEN",
+      "MA04MPU",
+      "MA04S9T",
+      "MA04XL6",
       "MA04K8T",
-      "fecha de caducidad 30",
-      "04",
-      "2029"
+      "MA04PP9",
+      "MA04TK8",
+      "MA04270"
     ],
-    "manufacturer": "BAYER HISPANIA, S.L. – Avda. Baix Llobregat, 3 y 5(Sant Joan Despi)",
-    "medicine": "UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 frasco de 50 ml (NR: 23817, CN: 914614) UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 ampolla de 20 ml (NR: 23817, CN: 910067) UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION, 1 frasco de 100 ml (NR: 23817, CN: 909846)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "BERLIMED S.A. - C/ Francisco Alonso, 7 - Poligono Industrial Sta. Rosa., Alcalá de Henares (Madrid), 28806, España",
+    "medicine": "UROGRAFIN 370 MG IODO/ML SOLUCION INYECTABLE Y PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81864a67&idFirma=4060785",
     "product_codes": [
       {
         "system": "CN",
-        "value": "914614"
+        "value": "23817"
+      },
+      {
+        "system": "CN",
+        "value": "909846"
       },
       {
         "system": "CN",
@@ -197,41 +1004,13 @@
       },
       {
         "system": "CN",
-        "value": "909846"
+        "value": "914614"
       }
     ],
-    "publication_date": "2026-03-23",
+    "publication_date": null,
     "reason": "Detección de una impureza por encima de su límite establecido",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/urografin-370-mg-iodo-ml-solucion-inyectable-y-para-perfusion-varias-presentaciones/",
-    "warnings": []
-  },
-  {
-    "authority": "AEMPS",
-    "confidence": 1.0,
-    "country": "ES",
-    "date": "2026-03-23",
-    "id": "ES_AEMPS_R_14_2026",
-    "local_id": "R_14/2026",
-    "lots": [
-      "MA04JJB",
-      "fecha de caducidad 30",
-      "04",
-      "2028"
-    ],
-    "manufacturer": "BAYER HISPANIA, S.L. -Avda. Baix Llobregat, 3 y 5(Sant Joan Despi)",
-    "medicine": "GASTROGRAFIN 370 MG IODO/ML SOLUCIÓN ORAL Y RECTAL , 1 frasco de 100 mi (NR: 36270, CN: 909622)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
-    "product_codes": [
-      {
-        "system": "CN",
-        "value": "909622"
-      }
-    ],
-    "publication_date": "2026-03-23",
-    "reason": "Detección de una impureza por encima de su límite establecido",
-    "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/gastrografin-370-mg-iodo-ml-solucion-oral-y-rectal-1-frasco-de-100-mi-nr-36270-cn-909622/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81864a67&idFirma=4060785",
     "warnings": []
   },
   {
@@ -244,19 +1023,23 @@
     "lots": [
       "1211842"
     ],
-    "manufacturer": "CHIESI ESPAÑA, S.A.U. – Plaça d`Europa, 41-43 – Planta 10 (L`Hospitalet de Llobregat)",
-    "medicine": "CUROSURF 240, 1 vial de 3 ml (NR: 59600, CN: 778191)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "CHIESI FARMACEUTICI S.P.A. - Via Palermo 26/A, Parma, 43122, Italia",
+    "medicine": "CUROSURF 240",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8185fb55&idFirma=4056881",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "59600"
+      },
       {
         "system": "CN",
         "value": "778191"
       }
     ],
-    "publication_date": "2026-03-19",
+    "publication_date": null,
     "reason": "Riesgo de contaminación microbiológica",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/curosurf-240-1-vial-de-3-ml-nr-59600-cn-778191/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8185fb55&idFirma=4056881",
     "warnings": []
   },
   {
@@ -269,19 +1052,23 @@
     "lots": [
       "4T92E"
     ],
-    "manufacturer": "SANTEN OY – Niittyhaankatu 20, Tampere, FIN-33720, Finlandia",
-    "medicine": "IKERVIS 1 mg/ml colirio en emulsion 30 envases unidosis de 0,3 ml (NR: 115990001, CN: 707966)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "EXCELVISION - 27 st. La Lombardière, ZI La Lombardìere, Annonay, 07100, Francia",
+    "medicine": "IKERVIS 1 mg/ml colirio en emulsion",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "115990001"
+      },
       {
         "system": "CN",
         "value": "707966"
       }
     ],
-    "publication_date": "2026-03-06",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en el ensayo de contenido de principio activo",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/ikervis-1-mg-ml-colirio-en-emulsion-30-envases-unidosis-de-03-ml-nr-115990001-cn-707966/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
     "warnings": []
   },
   {
@@ -292,15 +1079,22 @@
     "id": "ES_AEMPS_R_11_2026",
     "local_id": "R_11/2026",
     "lots": [
+      "231522",
       "231131",
-      "fecha de caducidad 31",
-      "05",
-      "2026"
+      "232088"
     ],
-    "manufacturer": "TOWA PHARMACEUTICAL, S.A. – Carrer de Sant Martí números 75-97(Martorelles)",
-    "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG , 28 cápsulas (Blister PVC/PVDC-ALUMINIO) (NR: 79370, CN: 704749) DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG , 28 cápsulas (Blister PVC/PVDC-ALUMINIO) (NR: 79371, CN: 704751)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "TOWA PHARMACEUTICAL EUROPE S.L. - Calle de Sant Marti, 75-97, Martorelles (Barcelona), 08107, España",
+    "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG; DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "79370"
+      },
+      {
+        "system": "CN",
+        "value": "79371"
+      },
       {
         "system": "CN",
         "value": "704749"
@@ -310,10 +1104,10 @@
         "value": "704751"
       }
     ],
-    "publication_date": "2026-02-26",
+    "publication_date": null,
     "reason": "Detección de una impureza por encima de su límite establecido",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/duloxetina-pensa-pharma-capsulas-duras-gastrorresistentes-efg-varias-presentaciones-2/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
     "warnings": []
   },
   {
@@ -324,24 +1118,27 @@
     "id": "ES_AEMPS_R_10_2026",
     "local_id": "R_10/2026",
     "lots": [
-      "2956008",
-      "fecha de caducidad 30",
-      "06",
-      "2026"
+      "295600B",
+      "313160A",
+      "313190B"
     ],
-    "manufacturer": "MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG S.A. – 1, Avenue de la Gare, Luxemburgo, L-1611, Luxemburgo",
-    "medicine": "IBIS 6 MG/ML COLIRIO EN SOLUCION, 1 frasco de 5 mi (NR: 88177, CN: 758615)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "FAMAR HEALTH CARE SERVICES MADRID S.A.U. - Avda. Leganes, 62, Alcorcon (Madrid), 28923, España",
+    "medicine": "IBIS 6 MG/ML COLIRIO EN SOLUCION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "88177"
+      },
       {
         "system": "CN",
         "value": "758615"
       }
     ],
-    "publication_date": "2026-02-26",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en partículas subvisibles del principio activo, detectado en estudios de estabilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/ibis-6-mg-ml-colirio-en-solucion-1-frasco-de-5-ml-nr-88177-cn-758615/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
     "warnings": []
   },
   {
@@ -353,23 +1150,37 @@
     "local_id": "R_09/2026",
     "lots": [
       "284720A",
-      "fecha de caducidad 31",
-      "03",
-      "2026"
+      "284720B",
+      "286360A",
+      "286370A",
+      "286400A",
+      "295610B",
+      "312530A",
+      "312540A",
+      "313190A",
+      "322210A",
+      "322320A",
+      "342600B",
+      "342601B",
+      "342910A"
     ],
-    "manufacturer": "FAES FARMA, S.A. – Autonomia Etorbidea, 10 (Leioa)",
-    "medicine": "BILAXTEN 6 MG/ML COLIRIO EN SOLUCION, 1 frasco de 5 ml (NR: 88089, CN: 758305)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "FAMAR HEALTH CARE SERVICES MADRID S.A.U. - Avda. Leganes, 62, Alcorcon (Madrid), 28923, España",
+    "medicine": "BILAXTEN 6 MG/ML COLIRIO EN SOLUCION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183b9e4&idFirma=4026054",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "88089"
+      },
       {
         "system": "CN",
         "value": "758305"
       }
     ],
-    "publication_date": "2026-02-23",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en partículas subvisibles del principio activo, detectado en estudios de estabilidad. Es una ampliación de la alerta farmacéutica R_16/2025",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/bilaxten-6-mg-ml-colirio-en-solucion-1-frasco-de-5-ml-nr-88089-cn-758305-2/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183b9e4&idFirma=4026054",
     "warnings": []
   },
   {
@@ -382,19 +1193,23 @@
     "lots": [
       "0176X011"
     ],
-    "manufacturer": "LABORATORIO ESTEDI, S.L. – C/ Montseny, 41(Barcelona)",
-    "medicine": "TIRODRIL 5mg COMPRIMIDOS , 40 comprimidos (NR: 24700, CN: 700524)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "LABORATORIO ESTEDI S.L. - C/ Leopoldo Alas, 7, Barcelona, 08012, España",
+    "medicine": "TIRODRIL 5mg COMPRIMIDOS",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "24700"
+      },
       {
         "system": "CN",
         "value": "700524"
       }
     ],
-    "publication_date": "2026-01-28",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en el ensayo de control microbiológico",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/tirodril-5mg-comprimidos-40-comprimidos-nr-24700-cn-700524/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
     "warnings": []
   },
   {
@@ -405,15 +1220,21 @@
     "id": "ES_AEMPS_R_07_2026",
     "local_id": "R_07/2026",
     "lots": [
-      "240477",
-      "fecha de caducidad 31",
-      "01",
-      "2027"
+      "240408",
+      "240477"
     ],
-    "manufacturer": "TOWA PHARMACEUTICAL, S.A. – Carrer de Sant Martí números 75-97(Martorelles)",
-    "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG, 28 cápsulas (Blister PVC/PVDC-ALUMINIO) (NR: 79370, CN: 704749) DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG, 56 cápsulas (PVC/PVDC-Aluminio) (NR: 79371, CN: 706553)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "TOWA PHARMACEUTICAL EUROPE S.L. - Calle de Sant Marti, 75-97, Martorelles (Barcelona), 08107, España",
+    "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG; DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180de44&idFirma=3986455",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "79370"
+      },
+      {
+        "system": "CN",
+        "value": "79371"
+      },
       {
         "system": "CN",
         "value": "704749"
@@ -423,10 +1244,10 @@
         "value": "706553"
       }
     ],
-    "publication_date": "2026-01-21",
+    "publication_date": null,
     "reason": "Detección de una impureza por encima de su límite establecido",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/duloxetina-pensa-pharma-30-mg-y-60-mg-capsulas-duras-gastrorresistentes-efg/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180de44&idFirma=3986455",
     "warnings": []
   },
   {
@@ -437,15 +1258,21 @@
     "id": "ES_AEMPS_R_06_2026",
     "local_id": "R_06/2026",
     "lots": [
-      "M2407867",
-      "fecha de caducidad 31",
-      "07",
-      "2026"
+      "M2505139",
+      "M2407867"
     ],
-    "manufacturer": "ACCORD HEALTHCARE, S.L.U – World Trade Center, Moll de Barcelona s/n, Edifici Est, 6ª Planta(Barcelona)",
-    "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial de 100 mg + vial de 3 ml de disolvente (NR: 87890, CN: 756925) CARMUSTINA ACCORDPHARMA 300 MG POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial polvo + 1 vial de disolvente de 9 ml (NR: 88025, CN: 758135)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "INTAS PHARMACEUTICALS LIMITED - Plot No 457 458 Matoda Plot No 191 218 P Chacharwadi, Sarkhej Bavla Highway, Taluka-Sanand, Ahmedabad, Gujarat, 382 210, India",
+    "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG; CARMUSTINA ACCORDPHARMA 300 MG POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180c595&idFirma=3984995",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "87890"
+      },
+      {
+        "system": "CN",
+        "value": "88025"
+      },
       {
         "system": "CN",
         "value": "756925"
@@ -455,10 +1282,10 @@
         "value": "758135"
       }
     ],
-    "publication_date": "2026-01-21",
+    "publication_date": null,
     "reason": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente. Es una ampliación de la alerta farmacéutica R_01/2026",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/carmustina-accord-100-mg-polvo-y-disolvente-y-carmustina-accordpharma-300-mg-polvo-y-disolvente/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180c595&idFirma=3984995",
     "warnings": []
   },
   {
@@ -469,12 +1296,51 @@
     "id": "ES_AEMPS_R_03_2026",
     "local_id": "R_03/2026",
     "lots": [
-      "4301969"
+      "4301969",
+      "4301980",
+      "4400671",
+      "4401262",
+      "4401362",
+      "4500278",
+      "4500286R4",
+      "4500677",
+      "4500823",
+      "4501299",
+      "4400380",
+      "4401472",
+      "4401545",
+      "4500511",
+      "4500926",
+      "4501374",
+      "4400378",
+      "4400379",
+      "4401270",
+      "4401429",
+      "4401474",
+      "4400716",
+      "4401438",
+      "4500175"
     ],
-    "manufacturer": "AMDIPHARM LIMITED – Temple Chambers. 3 Burlington Road, Dublin 4, D04 RD68, Irlanda",
-    "medicine": "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86755, CN: 733736) PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86754, CN: 733735) PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86753, CN: 733734) PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG, 1 jeringa precargada + 2 agujas (NR: 86756, CN: 733737)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+    "medicine": "PALMEUX 100 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 150 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 50 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG; PALMEUX 75 MG SUSPENSION INYECTABLE DE LIBERACION PROLONGADA EN JERINGA PRECARGADA EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180b54e&idFirma=3983973",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "86755"
+      },
+      {
+        "system": "CN",
+        "value": "86754"
+      },
+      {
+        "system": "CN",
+        "value": "86753"
+      },
+      {
+        "system": "CN",
+        "value": "86756"
+      },
       {
         "system": "CN",
         "value": "733736"
@@ -492,10 +1358,10 @@
         "value": "733737"
       }
     ],
-    "publication_date": "2026-01-20",
+    "publication_date": null,
     "reason": "Deficiencias detectadas en la inspección de normas de correcta fabricación del fabricante de los medicamentos",
     "recall_class": "1",
-    "source_url": "https://www.aemps.gob.es/informa/palmeux-suspension-inyectable-de-liberacion-prolongada-en-jeringa-precargada-efg-varias-presentaciones/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180b54e&idFirma=3983973",
     "warnings": []
   },
   {
@@ -507,23 +1373,27 @@
     "local_id": "R_05/2026",
     "lots": [
       "1500031",
-      "fecha de caducidad 30",
-      "11",
-      "2026"
+      "1500032",
+      "1500850",
+      "1500851"
     ],
-    "manufacturer": "GLENMARK ARZNEIMITTEL GMBH – Industriestr. 31, Gröbenzell, 82194, Alemania",
-    "medicine": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG 28 capsulas (NR: 85860, CN: 730608)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "PHARMATHEN INTERNATIONAL S.A. - Block 5 , Sapes Rodopi Prefecture, Industrial Park, Sapes - Rodopi, 69300, Grecia",
+    "medicine": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81807bb4&idFirma=3980882",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "85860"
+      },
       {
         "system": "CN",
         "value": "730608"
       }
     ],
-    "publication_date": "2026-01-19",
+    "publication_date": null,
     "reason": "Resultados fuera de especificación en el parámetro de disolución detectados en estudios de estabilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/fingolimod-glenmark-05-mg-capsulas-duras-efg-28-capsulas-nr-85860-cn-730608-2/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81807bb4&idFirma=3980882",
     "warnings": []
   },
   {
@@ -536,19 +1406,23 @@
     "lots": [
       "G04K101851"
     ],
-    "manufacturer": "INSTITUTO GRIFOLS, S.A. – C/ Can Guasc, 2. Pol. Ind. Levante(Parets del Vallés)",
-    "medicine": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION, 1 vial de 200 ml (NR: 07404004, CN: 665770)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "INSTITUTO GRIFOLS S.A. - Can Guasch, 2. Pol. Ind. Levante, Parets del Valles (Barcelona), 08150, España",
+    "medicine": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818078b1&idFirma=3980697",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "07404004"
+      },
       {
         "system": "CN",
         "value": "665770"
       }
     ],
-    "publication_date": "2026-01-19",
+    "publication_date": null,
     "reason": "Aumento de la notificación de reacciones adversas de hipersensibilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/flebogamma-dif-50-mg-ml-solucion-para-perfusion-1-vial-de-200-ml-nr-07404004-cn-665770-2/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818078b1&idFirma=3980697",
     "warnings": []
   },
   {
@@ -561,19 +1435,23 @@
     "lots": [
       "1218778"
     ],
-    "manufacturer": "CHIESI FARMACEUTICI S.P.A. – Via Palermo 26/A, Parma, 43122, Italia.",
-    "medicine": "LAMZEDE 10 MG POLVO PARA SOLUCION PARA PERFUSION, 5 viales (NR: 1171258002, CN: 722449)",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "Patheon, a Thermo Fisher Scientific company, Via Morolense 5, 03013 Ferentino, Italia",
+    "medicine": "LAMZEDE 10 MG POLVO PARA SOLUCION PARA PERFUSION",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81804771&idFirma=3978026",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "1171258002"
+      },
       {
         "system": "CN",
         "value": "722449"
       }
     ],
-    "publication_date": "2026-01-14",
-    "reason": "Resultado fuera de especificaciones en el test de agregados detectado en estudios de estabilidad.",
+    "publication_date": null,
+    "reason": "Resultado fuera de especificaciones en el test de agregados detectado en estudios de estabilidad",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/lamzede-10-mg-polvo-para-solucion-para-perfusion-5-viales-nr-1171258002-cn-722449/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81804771&idFirma=3978026",
     "warnings": []
   },
   {
@@ -586,19 +1464,23 @@
     "lots": [
       "M2408140"
     ],
-    "manufacturer": "ACCORD HEALTHCARE, S.L.U – World Trade Center, Moll de Barcelona s/n, Edifici Est, 6ª Planta(Barcelona).",
-    "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial de 100 mg + vial de 3 ml de disolvente (NR: 87890, CN: 756925).",
-    "pdf_url": "https://www.aemps.gob.es/medicamentosUsoHumano/medSituacionesEspeciales/docs/puntos-contacto-med-extranjera-CCAA.pdf",
+    "manufacturer": "INTAS PHARMACEUTICALS LIMITED - Plot No 457 458 Matoda Plot No 191 218 P Chacharwadi, Sarkhej Bavla Highway, Taluka-Sanand, Ahmedabad, Gujarat, 382 210, India",
+    "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
     "product_codes": [
+      {
+        "system": "CN",
+        "value": "87890"
+      },
       {
         "system": "CN",
         "value": "756925"
       }
     ],
-    "publication_date": "2026-01-09",
-    "reason": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente.",
+    "publication_date": null,
+    "reason": "Resultado fuera de especificaciones en el límite de residuos no volátiles en disolvente",
     "recall_class": "2",
-    "source_url": "https://www.aemps.gob.es/informa/carmustina-accord-100-mg-polvo-y-disolvente-para-solucion-para-perfusion-efg-1-vial-de-100-mg-vial-de-3-ml-de-disolvente-nr-87890-cn-756925/",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
     "warnings": []
   },
   {
