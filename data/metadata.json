@@ -34,7 +34,7 @@
       "product_code_systems": [
         "CIP"
       ],
-      "records": 306,
+      "records": 307,
       "status": "active"
     },
     {
@@ -49,14 +49,16 @@
     }
   ],
   "default_country": "es",
-  "generated_at": "2026-12-10T17:12:09+00:00",
-  "record_count": 592,
+  "generated_at": "2026-12-11T20:56:21+00:00",
+  "record_count": 593,
   "sources": [
     "es_aemps",
     "pt_infarmed",
     "fr_ansm"
   ],
   "sources_updated": [
-    "es_aemps"
+    "es_aemps",
+    "pt_infarmed",
+    "fr_ansm"
   ]
 }
