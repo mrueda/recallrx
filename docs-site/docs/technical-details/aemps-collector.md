@@ -7,6 +7,11 @@ AEMPS's official pharmaceutical recall list. This includes notices that are
 absent from the older WordPress posts endpoint. Incremental builds select the
 current year's notices and retain previously collected history.
 
+The product field `raw.products[].cn` holds the registration number (NR).
+Only `lots[].nationalCodePresentation` supplies the Código Nacional (CN)
+used in search. For example, R_12/2026 has NR 115990001 and CN 707966.
+If no presentation code is available, the record carries a `missing_cn` warning.
+
 Each record links to its own official document. Product names, CN codes, lots,
 expiry dates, recall class, and withdrawal instructions come from the list.
 Dates are interpreted in the Europe/Madrid time zone. Missing or malformed

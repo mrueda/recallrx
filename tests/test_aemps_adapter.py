@@ -1,7 +1,10 @@
+import json
 from pathlib import Path
+
 import pytest
 
 from recallrx.adapters.es_aemps import AempsSpainAdapter
+from recallrx.build import write_country
 
 
 class DummyHttp:
@@ -17,6 +20,25 @@ class DummyHttp:
 
 def fixture(name):
     return Path("tests/fixtures").joinpath(name).read_text(encoding="utf-8")
+
+
+def test_presentation_cn_is_separate_from_registration_number(tmp_path):
+    detail = Path("data/countries/es/recalls/ES_AEMPS_R_12_2026.json")
+    notice = json.loads(detail.read_text(encoding="utf-8"))["raw"]
+    adapter = AempsSpainAdapter(http=DummyHttp(), mode="full", start_year=2026)
+    records = adapter.parse_official_list("const normalizedData = " + json.dumps([notice]))
+    write_country(tmp_path, "es", records, [])
+    base = tmp_path / "countries/es"
+    [summary] = json.loads((base / "recalls-summary.json").read_text())
+    assert summary["product_codes"] == [{"system": "CN", "value": "707966"}]
+    assert json.loads((base / "by-code/cn-707966.json").read_text()) == ["ES_AEMPS_R_12_2026"]
+    assert not (base / "by-code/cn-115990001.json").exists()
+    assert records[0].raw["products"][0]["cn"] == "115990001"
+
+    del notice["products"][0]["lots"][0]["nationalCodePresentation"]
+    [record] = adapter.parse_official_list("const normalizedData = " + json.dumps([notice]))
+    assert record.product_codes == []
+    assert "missing_cn" in record.warnings
 
 
 def test_official_list_covers_december_gap():

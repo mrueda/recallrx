@@ -165,10 +165,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "1251964002"
-      },
-      {
-        "system": "CN",
         "value": "768370"
       }
     ],
@@ -192,10 +188,6 @@
     "medicine": "CAMPRAL 333 mg COMPRIMIDOS RECUBIERTOS",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fddd&idFirma=4290942",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "61201"
-      },
       {
         "system": "CN",
         "value": "677732"
@@ -223,10 +215,6 @@
     "medicine": "PEDMARQSI 80 MG/ML SOLUCION PARA PERFUSION",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8194fdf0&idFirma=4290928",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "1231734001"
-      },
       {
         "system": "CN",
         "value": "765890"
@@ -277,10 +265,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "79371"
-      },
-      {
-        "system": "CN",
         "value": "704751"
       },
       {
@@ -310,10 +294,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "07440005"
-      },
-      {
-        "system": "CN",
         "value": "665955"
       }
     ],
@@ -339,10 +319,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "07404004"
-      },
-      {
-        "system": "CN",
         "value": "665770"
       }
     ],
@@ -366,10 +342,6 @@
     "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81909e54&idFirma=4214852",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "61494"
-      },
       {
         "system": "CN",
         "value": "672287"
@@ -398,10 +370,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "61494"
-      },
-      {
-        "system": "CN",
         "value": "677291"
       }
     ],
@@ -425,10 +393,6 @@
     "medicine": "METOCLOPRAMIDA KERN PHARMA 5 MG/ML SOLUCION INYECTABLE EFG",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81900a2c&idFirma=4204783",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "78556"
-      },
       {
         "system": "CN",
         "value": "764645"
@@ -456,18 +420,6 @@
     "medicine": "FISIOLOGICO B. BRAUN 0,9% SOLUCION PARA PERFUSION; GLUCOSADO BRAUN 10% SOLUCION PARA PERFUSION; GLUCOSALINO ISOTONICO BRAUN",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818fc1b2&idFirma=4200008",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "39005"
-      },
-      {
-        "system": "CN",
-        "value": "41755"
-      },
-      {
-        "system": "CN",
-        "value": "39858"
-      },
       {
         "system": "CN",
         "value": "622415"
@@ -503,10 +455,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "78759"
-      },
-      {
-        "system": "CN",
         "value": "727708"
       }
     ],
@@ -535,10 +483,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "58499"
-      },
-      {
-        "system": "CN",
         "value": "991885"
       }
     ],
@@ -564,10 +508,6 @@
     "medicine": "EMULIQUEN LAXANTE 7.173,9 mg/4,5 mg EMULSION ORAL EN SOBRES",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818ce3a4&idFirma=4154240",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "64258"
-      },
       {
         "system": "CN",
         "value": "603035"
@@ -601,10 +541,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "76928"
-      },
-      {
-        "system": "CN",
         "value": "696134"
       }
     ],
@@ -629,10 +565,6 @@
     "medicine": "CITORSAL POLVO PARA SOLUCIÓN ORAL EN SOBRE",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818c77b7&idFirma=4147867",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "25093"
-      },
       {
         "system": "CN",
         "value": "700550"
@@ -660,10 +592,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "1241872003"
-      },
-      {
-        "system": "CN",
         "value": "766570"
       }
     ],
@@ -689,10 +617,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "61982"
-      },
-      {
-        "system": "CN",
         "value": "755215"
       }
     ],
@@ -716,10 +640,6 @@
     "medicine": "ORAMORPH 2 MG/ML SOLUCION ORAL",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818bf0f8&idFirma=4139432",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "62039"
-      },
       {
         "system": "CN",
         "value": "821934"
@@ -830,14 +750,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "16678"
-      },
-      {
-        "system": "CN",
-        "value": "64258"
-      },
-      {
-        "system": "CN",
         "value": "744011"
       },
       {
@@ -899,18 +811,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "62018"
-      },
-      {
-        "system": "CN",
-        "value": "62019"
-      },
-      {
-        "system": "CN",
-        "value": "60637"
-      },
-      {
-        "system": "CN",
         "value": "607582"
       },
       {
@@ -953,10 +853,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "36270"
-      },
-      {
-        "system": "CN",
         "value": "909622"
       }
     ],
@@ -992,10 +888,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "23817"
-      },
-      {
-        "system": "CN",
         "value": "909846"
       },
       {
@@ -1029,10 +921,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "59600"
-      },
-      {
-        "system": "CN",
         "value": "778191"
       }
     ],
@@ -1056,10 +944,6 @@
     "medicine": "IKERVIS 1 mg/ml colirio en emulsion",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8184c45a&idFirma=4040141",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "115990001"
-      },
       {
         "system": "CN",
         "value": "707966"
@@ -1087,14 +971,6 @@
     "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG; DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f824&idFirma=4029113",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "79370"
-      },
-      {
-        "system": "CN",
-        "value": "79371"
-      },
       {
         "system": "CN",
         "value": "704749"
@@ -1126,10 +1002,6 @@
     "medicine": "IBIS 6 MG/ML COLIRIO EN SOLUCION",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8183f7a8&idFirma=4029105",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "88177"
-      },
       {
         "system": "CN",
         "value": "758615"
@@ -1170,10 +1042,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "88089"
-      },
-      {
-        "system": "CN",
         "value": "758305"
       }
     ],
@@ -1197,10 +1065,6 @@
     "medicine": "TIRODRIL 5mg COMPRIMIDOS",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8181655b&idFirma=3993436",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "24700"
-      },
       {
         "system": "CN",
         "value": "700524"
@@ -1227,14 +1091,6 @@
     "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG; DULOXETINA PENSA PHARMA 60 MG CAPSULAS DURAS GASTRORRESISTENTES EFG",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180de44&idFirma=3986455",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "79370"
-      },
-      {
-        "system": "CN",
-        "value": "79371"
-      },
       {
         "system": "CN",
         "value": "704749"
@@ -1265,14 +1121,6 @@
     "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG; CARMUSTINA ACCORDPHARMA 300 MG POLVO Y DISOLVENTE PARA CONCENTRADO PARA SOLUCION PARA PERFUSION",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f8180c595&idFirma=3984995",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "87890"
-      },
-      {
-        "system": "CN",
-        "value": "88025"
-      },
       {
         "system": "CN",
         "value": "756925"
@@ -1327,22 +1175,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "86755"
-      },
-      {
-        "system": "CN",
-        "value": "86754"
-      },
-      {
-        "system": "CN",
-        "value": "86753"
-      },
-      {
-        "system": "CN",
-        "value": "86756"
-      },
-      {
-        "system": "CN",
         "value": "733736"
       },
       {
@@ -1383,10 +1215,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "85860"
-      },
-      {
-        "system": "CN",
         "value": "730608"
       }
     ],
@@ -1410,10 +1238,6 @@
     "medicine": "FLEBOGAMMA DIF 50 mg/ml SOLUCION PARA PERFUSION",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f818078b1&idFirma=3980697",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "07404004"
-      },
       {
         "system": "CN",
         "value": "665770"
@@ -1441,10 +1265,6 @@
     "product_codes": [
       {
         "system": "CN",
-        "value": "1171258002"
-      },
-      {
-        "system": "CN",
         "value": "722449"
       }
     ],
@@ -1468,10 +1288,6 @@
     "medicine": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG",
     "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f817fe718&idFirma=3972952",
     "product_codes": [
-      {
-        "system": "CN",
-        "value": "87890"
-      },
       {
         "system": "CN",
         "value": "756925"

@@ -81,20 +81,21 @@ class AempsSpainAdapter:
             medicine = "; ".join(unique([clean_text(p["name"]) for p in products]))
             if not medicine or not item.get("latestDocumentUrl"):
                 raise ValueError(f"Incomplete official AEMPS notice: {code}")
-            codes = unique([clean_text(p.get("cn", "")) for p in products]
-                           + [clean_text(l.get("nationalCodePresentation", "")) for l in lots])
+            # AEMPS stores the registration number (NR) in products[].cn.
+            # Keep it in raw, even when no presentation CN is available.
+            codes = unique([lot.get("nationalCodePresentation", "") for lot in lots])
             records.append(RecallRecord(
                 id="ES_AEMPS_" + code.replace("/", "_"), country="ES", authority="AEMPS",
                 local_id=code, date=date(item["date"]), publication_date=None,
                 recall_class=item.get("defectClassification") or None,
                 product_type=item.get("product"), medicine=medicine,
                 manufacturer=item.get("manufacturer") or item.get("marketingAuthorisationHolder") or None,
-                product_codes=[ProductCode("CN", c) for c in codes if c],
+                product_codes=[ProductCode("CN", c) for c in codes],
                 lots=unique([clean_text(l["number"]) for l in lots]),
                 expiry_dates=unique([date(l["expiryDate"]) for l in lots if l.get("expiryDate")]),
                 reason=item.get("defect"), actions=item.get("precautionaryMeasures"),
                 source_url=item["latestDocumentUrl"], pdf_url=item["latestDocumentUrl"],
-                confidence=1.0, warnings=[] if any(codes) else ["missing_cn"], raw=item,
+                confidence=1.0, warnings=[] if codes else ["missing_cn"], raw=item,
             ))
         return records
 
