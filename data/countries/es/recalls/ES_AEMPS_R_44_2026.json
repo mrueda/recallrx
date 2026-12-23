@@ -1,0 +1,70 @@
+{
+  "actions": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+  "authority": "AEMPS",
+  "confidence": 1.0,
+  "country": "ES",
+  "date": "2026-12-22",
+  "expiry_dates": [
+    "2028-05-31",
+    "2028-08-31"
+  ],
+  "id": "ES_AEMPS_R_44_2026",
+  "local_id": "R_44/2026",
+  "lots": [
+    "A019",
+    "A027",
+    "A028"
+  ],
+  "manufacturer": "LABORATORIOS CINFA S.A. - Ctra. Olaz-Chipi, 10. Poligono Industrial Areta, Huarte-Navarra, 31620, España",
+  "medicine": "MAGNESIA CINFA 2,4 g SUSPENSION ORAL",
+  "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81999e49&idFirma=4378888",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "650605"
+    }
+  ],
+  "product_type": "Medicamento registrado",
+  "publication_date": null,
+  "raw": {
+    "actionsAutonomousCommunities": "Seguimiento de la retirada",
+    "code": "R_44/2026",
+    "date": 1797940531000,
+    "dciDoe": "MAGNESIO HIDROXIDO",
+    "defect": "Detección de sobres hinchados con salida a presión del contenido al abrirlos",
+    "defectClassification": "2",
+    "distributionInformation": "Cadena de distribución y dispensación",
+    "latestDocumentUrl": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81999e49&idFirma=4378888",
+    "manufacturer": "LABORATORIOS CINFA S.A. - Ctra. Olaz-Chipi, 10. Poligono Industrial Areta, Huarte-Navarra, 31620, España",
+    "marketingAuthorisationHolder": "LABORATORIOS CINFA, S.A.",
+    "precautionaryMeasures": "Retirada del mercado de todas las unidades distribuidas de los lotes afectados y devolución al laboratorio por los cauces habituales",
+    "product": "Medicamento registrado",
+    "products": [
+      {
+        "cn": "66540",
+        "lots": [
+          {
+            "expiryDate": 1843336800000,
+            "nationalCodePresentation": "650605",
+            "number": "A019"
+          },
+          {
+            "expiryDate": 1851285600000,
+            "nationalCodePresentation": "650605",
+            "number": "A027"
+          },
+          {
+            "expiryDate": 1851285600000,
+            "nationalCodePresentation": "650605",
+            "number": "A028"
+          }
+        ],
+        "name": "MAGNESIA CINFA 2,4 g SUSPENSION ORAL"
+      }
+    ]
+  },
+  "reason": "Detección de sobres hinchados con salida a presión del contenido al abrirlos",
+  "recall_class": "2",
+  "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81999e49&idFirma=4378888",
+  "warnings": []
+}

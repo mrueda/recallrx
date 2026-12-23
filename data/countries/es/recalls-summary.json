@@ -3,6 +3,33 @@
     "authority": "AEMPS",
     "confidence": 1.0,
     "country": "ES",
+    "date": "2026-12-22",
+    "id": "ES_AEMPS_R_44_2026",
+    "local_id": "R_44/2026",
+    "lots": [
+      "A019",
+      "A027",
+      "A028"
+    ],
+    "manufacturer": "LABORATORIOS CINFA S.A. - Ctra. Olaz-Chipi, 10. Poligono Industrial Areta, Huarte-Navarra, 31620, España",
+    "medicine": "MAGNESIA CINFA 2,4 g SUSPENSION ORAL",
+    "pdf_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81999e49&idFirma=4378888",
+    "product_codes": [
+      {
+        "system": "CN",
+        "value": "650605"
+      }
+    ],
+    "publication_date": null,
+    "reason": "Detección de sobres hinchados con salida a presión del contenido al abrirlos",
+    "recall_class": "2",
+    "source_url": "https://localizador.aemps.es/localizador/localizador.do?metodo=detalleDocumento&idDoc=0900e77f81999e49&idFirma=4378888",
+    "warnings": []
+  },
+  {
+    "authority": "AEMPS",
+    "confidence": 1.0,
+    "country": "ES",
     "date": "2026-12-03",
     "id": "ES_AEMPS_R_43_2026",
     "local_id": "R_43/2026",

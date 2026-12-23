@@ -1,14 +1,14 @@
 {
   "reports": [
     {
-      "accepted": 43,
-      "candidates": 43,
+      "accepted": 44,
+      "candidates": 44,
       "country": "es",
       "discovery_url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/alertas-farmaceuticas/",
       "mode": "incremental",
       "rejected": [],
       "source": "es_aemps",
-      "stored_after": 179,
+      "stored_after": 180,
       "stored_before": 179,
       "warnings": []
     }
