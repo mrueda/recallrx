@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-06-18",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19180",
+  "local_id": "ARS/2025/19180",
+  "lots": [],
+  "manufacturer": "desconegut",
+  "medicine": "NECTAR DEL AMOR",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519180.ARS-202519180_MEDICAMENT_IL%B7LEGAL_NECTOR_AMOR.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-06-18",
+  "raw": {
+    "document_reference": "ARS/2025/19180",
+    "title": "Retirada medicament il·legal"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu sildenafil, que restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). La presència d’aquest principi actiu li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquesta substància no es declara en la seva etiqueta, que indica enganyosament vitamines i minerals, ocultant al consumidor la seva veritable composició.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519180.ARS-202519180_MEDICAMENT_IL%B7LEGAL_NECTOR_AMOR.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

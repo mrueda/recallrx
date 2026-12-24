@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-06-20",
+  "expiry_dates": [
+    "11/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18727",
+  "local_id": "ARS/2024/18727",
+  "lots": [
+    "24000264005",
+    "24000264004"
+  ],
+  "manufacturer": "Laboratoire Inresa",
+  "medicine": "Chloral hydrate 100g (referència Inresa : 55981-100G) Chloral hydrate 250g (référence Inresa : 55981-250) (Matèries primeres)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418727.ARS202418727_CHLORAR_HYDRATE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-06-20",
+  "raw": {
+    "document_reference": "ARS/2024/18727",
+    "title": "Retirada lots chlorar hydrate inresa"
+  },
+  "reason": "Resultat fora d’especificacions pel que fa als paràmetres “aspecte” i “aspecte de la solució”.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418727.ARS202418727_CHLORAR_HYDRATE.pdf",
+  "warnings": []
+}

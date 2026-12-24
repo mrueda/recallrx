@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-10-22",
+  "expiry_dates": [
+    "30/06/2023",
+    "31/05/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17222",
+  "local_id": "ARS/2020/17222",
+  "lots": [
+    "20G1382",
+    "20F1182"
+  ],
+  "manufacturer": "Guerbet France",
+  "medicine": "Retirada lots optiray ultraject injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017222.1_ARS202017222_OPTIRAY.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "660555"
+    },
+    {
+      "system": "CN",
+      "value": "650085"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-22",
+  "raw": {
+    "document_reference": "ARS/2020/17222",
+    "title": "Retirada lots optiray ultraject injectable"
+  },
+  "reason": "Dificultat per connectar l’adaptador Luer a l’injector automàtic de la xeringa i al tub del catèter",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017222.1_ARS202017222_OPTIRAY.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

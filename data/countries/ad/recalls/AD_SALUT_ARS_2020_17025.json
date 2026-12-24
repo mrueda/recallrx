@@ -1,0 +1,47 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-04-30",
+  "expiry_dates": [
+    "31/10/2020",
+    "31/07/2020",
+    "31/08/2020"
+  ],
+  "id": "AD_SALUT_ARS_2020_17025",
+  "local_id": "ARS/2020/17025",
+  "lots": [
+    "S0470218",
+    "S0050618",
+    "S0140118",
+    "S0110518",
+    "S0120518",
+    "S0130518"
+  ],
+  "manufacturer": "PFIZER, S.L.",
+  "medicine": "Retirada lots docetaxel hospira",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017025.1_ARS202017025_docetaxel.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "667211"
+    },
+    {
+      "system": "CN",
+      "value": "667213"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-04-30",
+  "raw": {
+    "document_reference": "ARS/2020/17025",
+    "title": "Retirada lots docetaxel hospira"
+  },
+  "reason": "S’ha detectat resultats fora de les especificacions pel que fa als estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017025.1_ARS202017025_docetaxel.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-05-21",
+  "expiry_dates": [
+    "11/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19147",
+  "local_id": "ARS/2025/19147",
+  "lots": [
+    "30798L1"
+  ],
+  "manufacturer": "TOWA PHARMACEUTICAL, S.A.",
+  "medicine": "BISOPROLOL PENSA 2,5 MG COMPRIMIDOS EFG, 28 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519147.ARS202519147_BISOPROLOL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "713616"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-05-21",
+  "raw": {
+    "document_reference": "ARS/2025/19147",
+    "title": "Retirada lot bisoprolol"
+  },
+  "reason": "Detecció d’una impuresa per sobre dels límits establerts.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519147.ARS202519147_BISOPROLOL.pdf",
+  "warnings": []
+}

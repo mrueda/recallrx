@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-01-23",
+  "expiry_dates": [
+    "05/2025",
+    "06/2025",
+    "04/2025"
+  ],
+  "id": "AD_SALUT_ARS_2025_19001",
+  "local_id": "ARS/2025/19001",
+  "lots": [
+    "3R11V",
+    "3R1PJ",
+    "3R14C",
+    "3R879"
+  ],
+  "manufacturer": "SANOFI WINTHROP INDUSTRIE",
+  "medicine": "Retirada lots l-thyroxin henning 50 i 75 micr",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519001.ARS202519001_THYROXIN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930119778"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930119792"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-01-23",
+  "raw": {
+    "document_reference": "ARS/2025/19001",
+    "title": "Retirada lots l-thyroxin henning 50 i 75 micr"
+  },
+  "reason": "Detecció als estudis d’estabilitat d’una taxa de levotiroxina sòdica lleugerament inferior a les especificacions.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519001.ARS202519001_THYROXIN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

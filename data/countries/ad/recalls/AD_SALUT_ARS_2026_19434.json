@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-01-26",
+  "expiry_dates": [
+    "07/2030"
+  ],
+  "id": "AD_SALUT_ARS_2026_19434",
+  "local_id": "ARS/2026/19434",
+  "lots": [
+    "0176X011"
+  ],
+  "manufacturer": "LABORATORIO ESTEDI, S.L.",
+  "medicine": "TIRODRIL 5mg COMPRIMIDOS, 40 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619434.ARS202619434_TIRODRIL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "700524"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-01-26",
+  "raw": {
+    "document_reference": "ARS/2026/19434",
+    "title": "Retirada lot tirodril"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en l’assaig de control microbiològic.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619434.ARS202619434_TIRODRIL.pdf",
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-07-26",
+  "expiry_dates": [
+    "31/05/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19637",
+  "local_id": "ARS/2026/19637",
+  "lots": [
+    "26272453",
+    "26253453",
+    "26253454"
+  ],
+  "manufacturer": "B. BRAUN MEDICAL, S.A.",
+  "medicine": "Retirada lots sèrum fisiològic",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619637.ARS202619637_GLUCOSADO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "622415"
+    },
+    {
+      "system": "CN",
+      "value": "622332"
+    },
+    {
+      "system": "CN",
+      "value": "622915"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-26",
+  "raw": {
+    "document_reference": "ARS/2026/19637",
+    "title": "Retirada lots sèrum fisiològic"
+  },
+  "reason": "Possible contaminació per endotoxines.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619637.ARS202619637_GLUCOSADO.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

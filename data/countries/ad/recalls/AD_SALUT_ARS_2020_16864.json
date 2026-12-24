@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-01-10",
+  "expiry_dates": [
+    "30/04/2020",
+    "31/10/2020"
+  ],
+  "id": "AD_SALUT_ARS_2020_16864",
+  "local_id": "ARS/2020/16864",
+  "lots": [
+    "HZ2337",
+    "JH3896"
+  ],
+  "manufacturer": "SANDOZ FARMACÉUTICA, S.A",
+  "medicine": "ALFUZOSINA SANDOZ 5 mg 60 comp liberación prolongada",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016864.1_ARS202016864_ALFUZOSINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "654314"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-01-10",
+  "raw": {
+    "document_reference": "ARS/2020/16864",
+    "title": "Retirada lots alfuzosina 5 mg 60 comp"
+  },
+  "reason": "S’ha detectat un resultat fora d’especificacions en el paràmetre contingut detectat durant els assaigs d’estabilitat en curs.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016864.1_ARS202016864_ALFUZOSINA.pdf",
+  "warnings": []
+}

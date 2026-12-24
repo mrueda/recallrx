@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-08",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17634",
+  "local_id": "ARS/2021/17634",
+  "lots": [],
+  "manufacturer": "Zentiva France",
+  "medicine": "Retirada losartan/hydrochlorothiazide zentiva",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117634.1_ARS202117634_LOSARTAN_ZENTIVA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930146309"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146347"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146361"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-08",
+  "raw": {
+    "document_reference": "ARS/2021/17634",
+    "title": "Retirada losartan/hydrochlorothiazide zentiva"
+  },
+  "reason": "Presència d’una impuresa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117634.1_ARS202117634_LOSARTAN_ZENTIVA.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

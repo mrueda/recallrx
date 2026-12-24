@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-08-12",
+  "expiry_dates": [
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17542",
+  "local_id": "ARS/2021/17542",
+  "lots": [
+    "2005002C"
+  ],
+  "manufacturer": "ALLOGA FRANCE",
+  "medicine": "BURINEX 5 mg, comprimé – boite de 30 comprimés sécables",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117542.1_ARS202017542_BURINEX.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-08-12",
+  "raw": {
+    "document_reference": "ARS/2021/17542",
+    "title": "Retirada lot burinex 5 mg 30 comprimits"
+  },
+  "reason": "Error a la informació impresa en una cara del condicionament secundari. Sota del número d’autorització del medicament apareix la menció Burinex 1 mg en lloc de Burinex 5 mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117542.1_ARS202017542_BURINEX.pdf",
+  "warnings": []
+}

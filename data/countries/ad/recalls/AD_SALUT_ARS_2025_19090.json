@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-04-02",
+  "expiry_dates": [
+    "09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19090",
+  "local_id": "ARS/2025/19090",
+  "lots": [
+    "16520223"
+  ],
+  "manufacturer": "TEVA PHARMA, S.L.U.",
+  "medicine": "TOPIRAMATO TEVA 200 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 60 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519090.ARS202519090_TOPIRAMATO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "659269"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-04-02",
+  "raw": {
+    "document_reference": "ARS/2025/19090",
+    "title": "Retirada lot topiramato teva 200 mg 60 compri"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig de contingut durant els estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519090.ARS202519090_TOPIRAMATO.pdf",
+  "warnings": []
+}

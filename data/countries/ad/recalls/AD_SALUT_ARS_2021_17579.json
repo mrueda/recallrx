@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-09-24",
+  "expiry_dates": [
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17579",
+  "local_id": "ARS/2021/17579",
+  "lots": [
+    "212537661"
+  ],
+  "manufacturer": "B. BRAUN Medical",
+  "medicine": "CHLORURE DE SODIUM 0,9 % B. BRAUN, solution pour perfusion, ECOBAG surpochée",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117579.1_ARS202017579_CHLORURE_SODIUM.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936049451"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-09-24",
+  "raw": {
+    "document_reference": "ARS/2021/17579",
+    "title": "Retirada lot chlorure de sodium 0 - 9% b. bra"
+  },
+  "reason": "Defecte de segellat a nivell del tub d'emplenat de la bossa (situat entre els dos ports). Aquest defecte pot provocar una fuita.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117579.1_ARS202017579_CHLORURE_SODIUM.pdf",
+  "warnings": []
+}

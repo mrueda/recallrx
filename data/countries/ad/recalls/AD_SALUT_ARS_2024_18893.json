@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-10-09",
+  "expiry_dates": [
+    "07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18893",
+  "local_id": "ARS/2024/18893",
+  "lots": [
+    "464X"
+  ],
+  "manufacturer": "TOWA PHARMACEUTICAL, S.A.",
+  "medicine": "IBUPROFENO PENSAVITAL 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG 20 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418893.ARS202418893_IBUPROFENO_PENSAVITAL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "729876"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-10-09",
+  "raw": {
+    "document_reference": "ARS/2024/18893",
+    "title": "Retirada lot ibuprofeno pensavital 400 mg 20"
+  },
+  "reason": "Detecció de resultats fora d’especificacions en el test de dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418893.ARS202418893_IBUPROFENO_PENSAVITAL.pdf",
+  "warnings": []
+}

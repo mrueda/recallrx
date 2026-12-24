@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-11-03",
+  "expiry_dates": [
+    "02/2028"
+  ],
+  "id": "AD_SALUT_ARS_2025_19338",
+  "local_id": "ARS/2025/19338",
+  "lots": [
+    "FAHG"
+  ],
+  "manufacturer": "Aspen France",
+  "medicine": "CARBOCAINE 20 MG/ML, solution injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519338.ARS202519338_CARBOCAINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935242938"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-11-03",
+  "raw": {
+    "document_reference": "ARS/2025/19338",
+    "title": "Retirada lot carbocaine 20 mg/ml - solució i"
+  },
+  "reason": "Disminució de l’eficàcia clínica observada després de l’administració del producte, que es tradueix en una durada de l’acció anormalment reduïda o prolongada.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519338.ARS202519338_CARBOCAINE.pdf",
+  "warnings": []
+}

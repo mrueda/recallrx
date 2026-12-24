@@ -28,7 +28,7 @@
     freshness: document.getElementById("freshnessStatus"),
     freshnessLabel: document.getElementById("freshnessLabel"),
     headerLastUpdate: document.getElementById("headerLastUpdate"),
-    lastUpdate: document.getElementById("lastUpdate"),
+    resultLabel: document.getElementById("resultLabel"),
     authority: document.getElementById("sourceAuthority"),
     results: document.getElementById("results"),
     template: document.getElementById("resultTemplate"),
@@ -44,6 +44,7 @@
       await loadCountry(state.country);
     } catch (error) {
       showError("No se pudieron cargar los datos estáticos.");
+      els.status.hidden = false;
       els.status.textContent = "Datos no disponibles";
       updateFreshness(null, state.authority);
     }
@@ -153,9 +154,8 @@
     renderFacets(records);
     renderYearFilters(records);
     els.headerLastUpdate.textContent = formatDateTime(state.generatedAt);
-    els.lastUpdate.textContent = formatDateTime(state.generatedAt);
     els.authority.textContent = state.authority;
-    els.status.textContent = `${records.length} retiradas indexadas`;
+    els.status.hidden = true;
     updateFreshness(state.generatedAt, state.authority);
     updateCountryButtons();
     render();
@@ -279,12 +279,13 @@
     const query = els.input.value.trim();
     const results = filteredResults(query);
     els.count.textContent = String(results.length);
+    els.resultLabel.textContent = results.length === 1 ? "resultado" : "resultados";
     renderActiveFilters(query);
     els.results.innerHTML = "";
     if (!results.length) {
       const empty = document.createElement("p");
       empty.className = "empty";
-      empty.textContent = `No se encontró ninguna retirada coincidente en los registros indexados de ${state.authority}.`;
+      empty.textContent = `Sin coincidencias en los datos disponibles de ${state.authority}.`;
       els.results.appendChild(empty);
       return;
     }
@@ -304,7 +305,11 @@
       button.type = "button";
       button.className = "filter-chip";
       button.dataset.filter = filter.key;
-      button.innerHTML = `<span>${filter.label}</span><strong aria-hidden="true">×</strong>`;
+      button.textContent = filter.label;
+      const remove = document.createElement("strong");
+      remove.setAttribute("aria-hidden", "true");
+      remove.textContent = "×";
+      button.appendChild(remove);
       button.setAttribute("aria-label", `Quitar filtro ${filter.label}`);
       button.title = `Quitar filtro ${filter.label}`;
       els.activeFilters.appendChild(button);
@@ -489,21 +494,22 @@
     setTooltip(dateChip, "Fecha normalizada usada para ordenar y filtrar este registro.");
 
     const matchChip = fragment.querySelector('[data-field="match"]');
+    if (match === "reciente") matchChip.remove();
     matchChip.textContent = match;
     setTooltip(matchChip, matchExplanation(match));
     fragment.querySelector("h2").textContent = record.medicine || record.local_id;
     fragment.querySelector('[data-field="manufacturer"]').textContent = record.manufacturer || "Laboratorio no extraído";
     const classBadge = fragment.querySelector('[data-field="class"]');
-    classBadge.textContent = record.recall_class ? `Clase ${record.recall_class}` : "Sin clase publicada";
+    if (!record.recall_class) classBadge.remove();
+    classBadge.textContent = `Clase ${record.recall_class}`;
     setTooltip(classBadge, recallClassExplanation(record.recall_class));
 
     const parseBadge = fragment.querySelector('[data-field="parse"]');
     parseBadge.textContent = parseStatus(record);
-    setTooltip(parseBadge, parseStatusExplanation(record));
+    setTooltip(parseBadge, `${parseStatusExplanation(record)} Confianza de extracción: ${Math.round((record.confidence || 0) * 100)}%.`);
     fragment.querySelector('[data-field="codes"]').textContent = formatCodes(record.product_codes);
     fragment.querySelector('[data-field="lots"]').textContent = (record.lots || []).join(", ") || "-";
     fragment.querySelector('[data-field="reason"]').textContent = record.reason || "-";
-    fragment.querySelector('[data-field="confidence"]').textContent = `${Math.round((record.confidence || 0) * 100)}%`;
 
     renderWarnings(fragment.querySelector(".warnings"), record);
 
@@ -512,7 +518,7 @@
     source.title = `Abrir fuente oficial de ${record.authority || state.authority}.`;
     source.setAttribute("aria-label", source.title);
     const pdf = fragment.querySelector('[data-field="pdf"]');
-    if (record.pdf_url) {
+    if (record.pdf_url && record.pdf_url !== record.source_url) {
       pdf.href = record.pdf_url;
       pdf.title = "Abrir PDF oficial asociado a este registro.";
       pdf.setAttribute("aria-label", pdf.title);
@@ -536,12 +542,12 @@
   function parseStatusExplanation(record) {
     const warnings = record.warnings || [];
     if (!warnings.length) {
-      return "Completo: los campos estructurados esperados se extrajeron sin avisos.";
+      return "Datos completos.";
     }
     if (warnings.some(function (warning) { return warning.startsWith("missing_"); })) {
-      return "Revisar: faltan uno o más campos estructurados. Usa la fuente oficial para confirmar.";
+      return "Faltan datos en la ficha.";
     }
-    return "Extraído: el registro fue procesado, pero el parser generó avisos informativos.";
+    return "Ficha con avisos.";
   }
 
   function recallClassExplanation(recallClass) {
@@ -577,12 +583,6 @@
       return;
     }
 
-    const label = document.createElement("span");
-    label.className = "warnings__label";
-    label.textContent = "Avisos de extracción";
-    label.title = "Campos que no pudieron extraerse de forma estructurada desde la fuente.";
-    container.appendChild(label);
-
     record.warnings.forEach(function (warning) {
       const chip = document.createElement("button");
       chip.type = "button";
@@ -602,20 +602,26 @@
       missing_lot: "Sin lote",
       missing_manufacturer: "Sin laboratorio",
       source_detail_fallback: "Resumen oficial",
+      listing_only: "Solo listado",
+      reference_mismatch: "Referencia distinta",
+      multiple_presentations: "Varias presentaciones",
     };
     return labels[warning] || warning.replace(/_/g, " ");
   }
 
   function warningExplanation(warning) {
     const explanations = {
-      missing_cn: "No se encontró Código Nacional en la fuente española. El registro sigue indexado; verifica la fuente oficial para identificación por código.",
-      missing_cip: "No se encontró código CIP en la fuente francesa. El registro sigue indexado; no será localizable por CIP salvo enriquecimiento posterior.",
-      missing_registration_number: "No se encontró número de registro/AIM en la fuente portuguesa. El registro sigue indexado; verifica la fuente oficial para identificación por código.",
-      missing_lot: "No se pudo extraer un lote estructurado. El aviso puede seguir siendo válido; revisa la fuente oficial antes de actuar.",
-      missing_manufacturer: "No se pudo extraer el laboratorio o titular. Revisa la fuente oficial para confirmar el responsable.",
-      source_detail_fallback: "La página de detalle no respondió durante la exportación. El registro se extrajo del resultado oficial de búsqueda de INFARMED y debe confirmarse en la fuente.",
+      missing_cn: "Código Nacional no disponible.",
+      listing_only: "El listado oficial identifica la alerta. No hay detalles fiables del PDF.",
+      reference_mismatch: "La referencia del PDF difiere de la del listado oficial.",
+      multiple_presentations: "El PDF detalla qué lotes corresponden a cada presentación.",
+      missing_cip: "Código CIP no disponible.",
+      missing_registration_number: "Número de registro AIM no disponible.",
+      missing_lot: "No se pudo identificar el lote.",
+      missing_manufacturer: "Laboratorio o titular no identificado.",
+      source_detail_fallback: "Datos del resumen de INFARMED. La ficha completa no estaba disponible.",
     };
-    return explanations[warning] || `Aviso del parser: ${warning}. Revisa la fuente oficial.`;
+    return explanations[warning] || warningLabel(warning);
   }
 
   function withMatch(record, match) {

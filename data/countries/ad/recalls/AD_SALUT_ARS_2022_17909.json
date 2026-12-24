@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-07-08",
+  "expiry_dates": [
+    "22/07/2025"
+  ],
+  "id": "AD_SALUT_ARS_2022_17909",
+  "local_id": "ARS/2022/17909",
+  "lots": [
+    "22175450"
+  ],
+  "manufacturer": "B. BRAUN MEDICAL, S.A.",
+  "medicine": "FISIOLOGICO B. BRAUN 0,9% SOLUCION PARA PERFUSION, 10 frascos de 500 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217909.1_ARS202217909_FISIOLOGICO_signat.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "622415"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-07-08",
+  "raw": {
+    "document_reference": "ARS/2022/17909",
+    "title": "Retirada lot fisiologico b. braun 0 - 9%"
+  },
+  "reason": "Detecció d’algunes unitats amb un orifici situat a la base de l’ampolla.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217909.1_ARS202217909_FISIOLOGICO_signat.pdf",
+  "warnings": []
+}

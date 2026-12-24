@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-03-01",
+  "expiry_dates": [
+    "07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18597",
+  "local_id": "ARS/2024/18597",
+  "lots": [
+    "307005",
+    "307006",
+    "307007",
+    "307008",
+    "307009",
+    "307010",
+    "307011",
+    "307012",
+    "307013"
+  ],
+  "manufacturer": "Laboratoire Biogaran",
+  "medicine": "DICLOFENAC REF 1 %, GEL EN FLACON PRESSURISÉ",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418597.ARS202418597_DICLOFENAC_REF.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938981193"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-03-01",
+  "raw": {
+    "document_reference": "ARS/2024/18597",
+    "title": "Retirada lots diclofenac ref 1 % - gel en fl"
+  },
+  "reason": "Detecció d’una disfunció del flascó pressuritzat que deixa el producte inutilitzable.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418597.ARS202418597_DICLOFENAC_REF.pdf",
+  "warnings": []
+}

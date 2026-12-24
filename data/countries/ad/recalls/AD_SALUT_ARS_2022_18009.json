@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-10-18",
+  "expiry_dates": [
+    "08/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_18009",
+  "local_id": "ARS/2022/18009",
+  "lots": [
+    "M013113"
+  ],
+  "manufacturer": "ZYDUS FRANCE",
+  "medicine": "Risperidone Zydus 1 mg, comprimé pelliculé sécable - boite de 60",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218009.1_ARS202218009_RISPERIDONE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400939457413"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-10-18",
+  "raw": {
+    "document_reference": "ARS/2022/18009",
+    "title": "Retirada lot risperidone zydus 1 mg"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en impureses totals en els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218009.1_ARS202218009_RISPERIDONE.pdf",
+  "warnings": []
+}

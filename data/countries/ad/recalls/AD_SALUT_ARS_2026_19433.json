@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-01-26",
+  "expiry_dates": [
+    "31/03/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19433",
+  "local_id": "ARS/2026/19433",
+  "lots": [
+    "247037"
+  ],
+  "manufacturer": "Laboratoire DSM-Firmenich Houdan S.A.S",
+  "medicine": "Lacteol 340 mg, poudre pour suspension buvable en sachet- dose",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619433.ARS202619433_LACTEOL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933073602"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-01-26",
+  "raw": {
+    "document_reference": "ARS/2026/19433",
+    "title": "Retirada lot lacteol"
+  },
+  "reason": "Detecció d’un defecte en el segellat d’alguns sobres d’aquest lot, que ha causat l’aglomeració de la pols continguda en els sobres.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619433.ARS202619433_LACTEOL.pdf",
+  "warnings": []
+}

@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-03",
+  "expiry_dates": [
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17621",
+  "local_id": "ARS/2021/17621",
+  "lots": [
+    "FT028",
+    "FT029"
+  ],
+  "manufacturer": "SANOFI AVENTIS, S.A",
+  "medicine": "Retirada lots coaprovel i karvezide",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117621.1_ARS202017621_COAPROVEL_KARVEZIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "656037"
+    },
+    {
+      "system": "CN",
+      "value": "656038"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-03",
+  "raw": {
+    "document_reference": "ARS/2021/17621",
+    "title": "Retirada lots coaprovel i karvezide"
+  },
+  "reason": "Detecció d’una impuresa en el principi actiu irbesartan per sobre dels límits acceptats",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117621.1_ARS202017621_COAPROVEL_KARVEZIDE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

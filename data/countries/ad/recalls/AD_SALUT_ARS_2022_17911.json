@@ -1,0 +1,81 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-07-12",
+  "expiry_dates": [
+    "30/09/2022",
+    "28/02/2023",
+    "30/09/2024",
+    "30/11/2024",
+    "30/04/2023",
+    "31/08/2024",
+    "31/12/2024",
+    "31/08/2022",
+    "30/11/2022",
+    "31/03/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17911",
+  "local_id": "ARS/2022/17911",
+  "lots": [
+    "0463004D",
+    "1463002D",
+    "1463003G",
+    "1463004C",
+    "1463005F",
+    "1462003H",
+    "1462017D",
+    "1462022G",
+    "1462005C",
+    "1462017C",
+    "1462021E",
+    "1462003F",
+    "1462019C",
+    "0464010D",
+    "0464020P",
+    "1464001F",
+    "1464002D",
+    "1464003A",
+    "1464007C",
+    "1464009C",
+    "1464012H"
+  ],
+  "manufacturer": "Pharmactive Ilac Sanayi Ve Ticaret A.S.",
+  "medicine": "Retirada lots tadalafilo",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217911.1_ARS202217911_TADALAFILO_signat.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "716697"
+    },
+    {
+      "system": "CN",
+      "value": "716691"
+    },
+    {
+      "system": "CN",
+      "value": "716693"
+    },
+    {
+      "system": "CN",
+      "value": "716690"
+    },
+    {
+      "system": "CN",
+      "value": "716687"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-07-12",
+  "raw": {
+    "document_reference": "ARS/2022/17911",
+    "title": "Retirada lots tadalafilo"
+  },
+  "reason": "Detecció d’incompliment de les normes de correcta fabricació per part del fabricant.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217911.1_ARS202217911_TADALAFILO_signat.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

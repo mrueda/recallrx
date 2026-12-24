@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-03-18",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17766",
+  "local_id": "ARS/2022/17766",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot sereprostat 80 mg 60 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217766.1_ARS202217766_SEREPROSTAT.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-03-18",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot sereprostat 80 mg 60 comprimits"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217766.1_ARS202217766_SEREPROSTAT.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

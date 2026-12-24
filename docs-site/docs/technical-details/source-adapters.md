@@ -11,6 +11,7 @@ The active adapters are:
 | `es_aemps` | Spain | AEMPS |
 | `pt_infarmed` | Portugal | INFARMED |
 | `fr_ansm` | France | ANSM |
+| `ad_salut` | Andorra | Ministeri de Salut |
 
 ## Shared Contract
 
@@ -33,6 +34,12 @@ All active adapters support the shared collection mode and
   merged. If an older detail page fails, the official search summary can be
   retained with a warning and lower confidence.
 - ANSM uses its medicine product-recall listings and filters them by year.
+- Andorra's [ministry archive](https://webapps.govern.ad/alertes/alertes.php)
+  has a medicine withdrawal filter. Daily builds read the first page. Full
+  builds follow the archive from the configured start year. The collector
+  uses the listing date and ARS reference, which can differ from the PDF.
+  It excludes identified veterinary and device notices. Scans, unavailable
+  PDFs and conflicting serial numbers get a `listing_only` warning.
 
 These differences stay inside the adapters. The generated files use the same
 paths and fields for every country.

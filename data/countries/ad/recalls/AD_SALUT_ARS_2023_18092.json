@@ -1,0 +1,73 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-01-05",
+  "expiry_dates": [
+    "04/2023",
+    "11/2023",
+    "09/2024",
+    "07/2023",
+    "01/2024",
+    "03/2023",
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2023_18092",
+  "local_id": "ARS/2023/18092",
+  "lots": [
+    "K0542",
+    "D1586",
+    "M1650",
+    "C2545",
+    "8123872",
+    "8132598",
+    "3130856",
+    "3136860",
+    "8123871",
+    "3146231",
+    "8132602",
+    "3146232",
+    "8126839",
+    "8132613",
+    "8126838",
+    "8132612"
+  ],
+  "manufacturer": "LABORATOIRES VIATRIS SANTE",
+  "medicine": "Retirada lots efavirenz i zolmitriptan",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318092.1_ARS202318092_ZOLMITRIPTAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400927409653"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921974492"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921974782"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921982596"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921982657"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-05",
+  "raw": {
+    "document_reference": "ARS/2023/18092",
+    "title": "Retirada lots efavirenz i zolmitriptan"
+  },
+  "reason": "Aquesta retirada segueix la decisió de la Comissió Europea del 28 de novembre de 2022, publicada al registre comunitari de medicaments, que obliga els Estats membres a suspendre les autoritzacions de comercialització (MA) de les esmentades especialitats per a les quals s'han realitzat els estudis de bioequivalència. l'empresa Synchron Research Services. Arran del descobriment d'un incompliment de Bones Pràctiques Clíniques d'aquest centre de recerca, posant en dubte les dades de bioequivalència generades.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318092.1_ARS202318092_ZOLMITRIPTAN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-07-01",
+  "expiry_dates": [
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17895",
+  "local_id": "ARS/2022/17895",
+  "lots": [
+    "B27185",
+    "B27489"
+  ],
+  "manufacturer": "LABORATOIRE NORGINE SAS",
+  "medicine": "Angusta 25 microgrammes, comprimé (CIP 34009 550 495 3 1)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217895.1_ARS202217895_ANGUSTA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400955049531"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-07-01",
+  "raw": {
+    "document_reference": "ARS/2022/17895",
+    "title": "Retirada lots angusta 25 mcg"
+  },
+  "reason": "Detecció d’una impuresa desconeguda en els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217895.1_ARS202217895_ANGUSTA.pdf",
+  "warnings": []
+}

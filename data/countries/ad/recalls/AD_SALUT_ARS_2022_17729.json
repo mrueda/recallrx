@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-02-04",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17729",
+  "local_id": "ARS/2022/17729",
+  "lots": [],
+  "manufacturer": "Téva Santé",
+  "medicine": "CHLORMADINONE TÉVA 10 mg, comprimé",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217729.1_ARS202217729_chlormadinone_TEVA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936561847"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-04",
+  "raw": {
+    "document_reference": "ARS/2022/17729",
+    "title": "Retirada lots chlormadinone téva 10 mg"
+  },
+  "reason": "Modificació del prospecte i de les condicions de prescripció i dispensació indicades a l’etiquetatge. Aquesta alerta completa i corregeix l’alerta ARS/2022/17722 del 3/02/2022. Pel que fa als lots FC175 i FC176 que ja es mencionaven a l’alerta ARS/2022/17722, la data de caducitat d’aquests lots és del 01/2023 i no del 03/2023 com s’indicava a l’alerta anterior.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217729.1_ARS202217729_chlormadinone_TEVA.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -39,6 +39,50 @@ def test_parse_infarmed_medicine_recall():
     assert record.expiry_dates == ["Feb-28", "Sep-28"]
 
 
+def test_infarmed_incremental_lot_search():
+    base = "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/"
+    pages = {
+        base + "13906863": fixture("infarmed_110_2026.html"),
+        base + "13881064": fixture("infarmed_111_2026.html"),
+    }
+
+    class AlertsHttp:
+        attempted = set()
+
+        def get_text(self, url):
+            if url in pages:
+                if url not in self.attempted:
+                    self.attempted.add(url)
+                    return "<html><title>Infarmed</title></html>"
+                return pages[url]
+            return "".join(f'<a href="{link}">Recolha voluntária de lote do medicamento</a>' for link in pages)
+
+    adapter = InfarmedPortugalAdapter(http=AlertsHttp(), max_pages=1, request_delay_seconds=0)
+    records, report = adapter.build()
+    assert report["semantic_retries"] == 2
+    assert not report["rejected"]
+    assert {r.local_id: set(r.to_summary()["lots"]) for r in records} == {
+        "CI 110/CD/550.20.001": {"241054"},
+        "CI 111/CD/550.20.001": {"2461580", "2461579"},
+    }
+
+
+def test_unreadable_medicine_notice_is_reported_after_retry():
+    url = "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13906863"
+
+    class BrokenHttp:
+        def get_text(self, link):
+            if link == url:
+                return ""
+            return f'<a href="{url}">Recolha voluntária de lote do medicamento Duloxetina</a>'
+
+    records, report = InfarmedPortugalAdapter(http=BrokenHttp(), max_pages=1, request_delay_seconds=0).build()
+    assert not records
+    assert report["semantic_retries"] == 1
+    assert report["rejected"][0]["reason"] == "unparsed_medicine_notice"
+    assert url in report["warnings"][0]
+
+
 def test_rejects_infarmed_cosmetic_withdrawal():
     adapter = InfarmedPortugalAdapter(http=DummyHttp())
 

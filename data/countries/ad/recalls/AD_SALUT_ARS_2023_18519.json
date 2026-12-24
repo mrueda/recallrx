@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-12-27",
+  "expiry_dates": [
+    "31/07/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18519",
+  "local_id": "ARS/2023/18519",
+  "lots": [
+    "NP5H649"
+  ],
+  "manufacturer": "NOVO NORDISK A/S",
+  "medicine": "TRESIBA 100 UNIDADES/ML SOLUCION INYECTABLE EN PLUMA PRECARGADA, 5 plumas precargadas de 3 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318519.ARS202318519_TRESIBA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "697408"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-12-27",
+  "raw": {
+    "document_reference": "ARS/2023/18519",
+    "title": "Retirada lot tresiba"
+  },
+  "reason": "Possible presència de càrregues clivellades o trencades.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318519.ARS202318519_TRESIBA.pdf",
+  "warnings": []
+}

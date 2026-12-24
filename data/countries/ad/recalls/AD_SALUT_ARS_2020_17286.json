@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-12-04",
+  "expiry_dates": [
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17286",
+  "local_id": "ARS/2020/17286",
+  "lots": [
+    "R002",
+    "R003"
+  ],
+  "manufacturer": "KERN PHARMA, S.L",
+  "medicine": "SOLINITRINA 0,8 mg comprimidos recubiertos sublinguales, 30 comp.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017286.1_ARS202017286_SOLINITRINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "663227"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-04",
+  "raw": {
+    "document_reference": "ARS/2020/17286",
+    "title": "Retirada lots solinitrina 0 - 8 mg 30 comp."
+  },
+  "reason": "Resultats fora d’especificacions als assaigs de valoració de contingut als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017286.1_ARS202017286_SOLINITRINA.pdf",
+  "warnings": []
+}

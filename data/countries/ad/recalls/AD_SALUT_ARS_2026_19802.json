@@ -1,0 +1,31 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-12-02",
+  "expiry_dates": [
+    "11/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19802",
+  "local_id": "ARS/2026/19802",
+  "lots": [
+    "261023P016",
+    "261023P023",
+    "261024P015"
+  ],
+  "manufacturer": "ITAI PHARMA, S.L.",
+  "medicine": "ITAI POLIMERIZADO PLUS VIALES 3-3 DERMATOPHAGOIDES FARINAE 50% + DERMATOPHAGOIDES PTERONYSSINUS 50%",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619802.ARS202619802_ITAI.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-12-02",
+  "raw": {
+    "document_reference": "ARS/2026/19802",
+    "title": "Retirada lot itai polimerizado plus - vials"
+  },
+  "reason": "Possible risc de contaminació microbiològica degut a resultats de monitorització de contaminació ambiental fora d’especificacions durant la fabricació",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619802.ARS202619802_ITAI.pdf",
+  "warnings": []
+}

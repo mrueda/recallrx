@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-08-19",
+  "expiry_dates": [
+    "02/2027",
+    "07/2028",
+    "08/2028",
+    "02/2029",
+    "11/2026",
+    "01/2027",
+    "10/2028",
+    "11/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19659",
+  "local_id": "ARS/2026/19659",
+  "lots": [
+    "NAB87201",
+    "NAC76902",
+    "NAC87803",
+    "NAD74701",
+    "NAE08401",
+    "NAB57003",
+    "NAB71702",
+    "NAC69501",
+    "NAC89101",
+    "NAC93101",
+    "NAD30601",
+    "NAD58701",
+    "NAD74802"
+  ],
+  "manufacturer": "Vifor France",
+  "medicine": "Retirada lots tavneos 10 mg càpsules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619659.ARS202519659_TAVNEOS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930270387"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930246948"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-08-19",
+  "raw": {
+    "document_reference": "ARS/2025/19659",
+    "title": "Retirada lots tavneos 10 mg càpsules"
+  },
+  "reason": "Suspensió de l’autorització de comercialització de Tavneos 10 mg per part de la comissió europea, per un balanç benefici/risc desfavorable per aquest medicament",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619659.ARS202519659_TAVNEOS.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

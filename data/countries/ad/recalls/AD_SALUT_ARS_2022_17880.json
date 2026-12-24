@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-06-27",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17880",
+  "local_id": "ARS/2022/17880",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Mestinon 60 mg comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217880.1_ARS17880_MESTINON_.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-06-27",
+  "raw": {
+    "document_reference": null,
+    "title": "Mestinon 60 mg comprimidos"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217880.1_ARS17880_MESTINON_.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

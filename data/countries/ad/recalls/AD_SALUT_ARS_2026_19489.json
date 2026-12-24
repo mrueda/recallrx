@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-03-15",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2026_19489",
+  "local_id": "ARS/2026/19489",
+  "lots": [],
+  "manufacturer": "Laboratoire UPSA SAS",
+  "medicine": "Polysilane Upsa, gel oral en sachet-dose",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619489.ARS202619489_POLYSILANE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933657598"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-15",
+  "raw": {
+    "document_reference": "ARS/2026/19489",
+    "title": "Retirada lots polysilane"
+  },
+  "reason": "Detecció d’una possible presència de partícules de segellat de grau alimentari, en alguns sobres. Aquest segellat utilitzat en la producció, no presenta cap toxicitat específica i, segons s’informa, les partícules són petites (aproximadament 1mm).",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619489.ARS202619489_POLYSILANE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

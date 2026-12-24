@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-31",
+  "expiry_dates": [
+    "01/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17120",
+  "local_id": "ARS/2020/17120",
+  "lots": [
+    "85641"
+  ],
+  "manufacturer": "Laboratorios NORMON, S.A",
+  "medicine": "MEPACRINE 100 mg 50 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017120.1_ARS202017120_Mepacrine.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-31",
+  "raw": {
+    "document_reference": "ARS/2020/17120",
+    "title": "Retirada lot mepacrine 100 mg 50 comp"
+  },
+  "reason": "Detecció de partícules estranyes (vidre, cautxú) en un contenidor del principi actiu utilitzat en la fabricació del lot esmentat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017120.1_ARS202017120_Mepacrine.pdf",
+  "warnings": []
+}

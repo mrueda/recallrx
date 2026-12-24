@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-06-18",
+  "expiry_dates": [
+    "10/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19181",
+  "local_id": "ARS/2025/19181",
+  "lots": [
+    "BEG10124B"
+  ],
+  "manufacturer": "Zydus France",
+  "medicine": "Retirada lots ezetimibe/atorvastatine",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519181.ARS202519143_EZETIMIBE_ATORTVASTATINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930285084"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-06-18",
+  "raw": {
+    "document_reference": "ARS/2025/19181",
+    "title": "Retirada lots ezetimibe/atorvastatine"
+  },
+  "reason": "Detecció d’un defecte en el condicionament relacionat amb l’ús d’envasos d’Ezetimibe/Atorvastatine 10mg/80mg en lloc dels d’Ezetimibe/Atorvastatine 10mg/40mg. La resta del condicionament correspon a la dosificació 10mg/40mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519181.ARS202519143_EZETIMIBE_ATORTVASTATINE.pdf",
+  "warnings": []
+}

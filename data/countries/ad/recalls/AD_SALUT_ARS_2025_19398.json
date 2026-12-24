@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-12-29",
+  "expiry_dates": [
+    "30/04/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19398",
+  "local_id": "ARS/2025/19398",
+  "lots": [
+    "3CP"
+  ],
+  "manufacturer": "INDUSTRIAS FARMACEUTICAS ALMIRALL S.A.",
+  "medicine": "Retirada blokium-diu",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519398.ARS202519398_BLOKIUM-DIU.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "964841"
+    },
+    {
+      "system": "CN",
+      "value": "989996"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-12-29",
+  "raw": {
+    "document_reference": "ARS/2025/19398",
+    "title": "Retirada blokium-diu"
+  },
+  "reason": "Detecció de la falta de presència de la clortalidona en els comprimits.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519398.ARS202519398_BLOKIUM-DIU.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

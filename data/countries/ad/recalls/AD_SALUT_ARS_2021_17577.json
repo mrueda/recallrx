@@ -1,0 +1,49 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-09-24",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17577",
+  "local_id": "ARS/2021/17577",
+  "lots": [],
+  "manufacturer": "BAXTER, S.L",
+  "medicine": "Retirada lots physioneal glucosa",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117577.1_ARS202117577_PHYSIONEAL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "650052"
+    },
+    {
+      "system": "CN",
+      "value": "650065"
+    },
+    {
+      "system": "CN",
+      "value": "650080"
+    },
+    {
+      "system": "CN",
+      "value": "650022"
+    },
+    {
+      "system": "CN",
+      "value": "650037"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-09-24",
+  "raw": {
+    "document_reference": "ARS/2021/17577",
+    "title": "Retirada lots physioneal glucosa"
+  },
+  "reason": "Fallada en l'activació del connector clampex, que impedeix un flux adequat de la solució de diàlisi peritoneal",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117577.1_ARS202117577_PHYSIONEAL.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

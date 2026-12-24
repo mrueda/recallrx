@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-01-21",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_18997",
+  "local_id": "ARS/2025/18997",
+  "lots": [],
+  "manufacturer": "VIATRIS SANTÉ",
+  "medicine": "Retirada lots pomalidomide viatris càpsules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202518997.ARS202518997_POMALIDOMIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930291283"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930291320"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930291368"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930291412"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-01-21",
+  "raw": {
+    "document_reference": "ARS/2025/18997",
+    "title": "Retirada lots pomalidomide viatris càpsules"
+  },
+  "reason": "Detecció de traces de pols del producte en alguns alvèols dels blisters. Aquesta retirada s’efectua atès el caràcter teratogènic d’aquest principi actiu.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202518997.ARS202518997_POMALIDOMIDE.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

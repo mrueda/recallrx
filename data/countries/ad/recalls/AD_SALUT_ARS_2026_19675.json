@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-09-08",
+  "expiry_dates": [
+    "12/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19675",
+  "local_id": "ARS/2026/19675",
+  "lots": [
+    "4P0202A",
+    "4P0201A"
+  ],
+  "manufacturer": "Zentiva France",
+  "medicine": "CLOPIDOGREL ZENTIVA 75 MG, comprimé pelliculé - boite de 30",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619675.ARS202619675_CLOPIDOGREL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938806229"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-09-08",
+  "raw": {
+    "document_reference": "ARS/2026/19675",
+    "title": "Retirada lots clopidogrel zentiva 75 mg 30 co"
+  },
+  "reason": "Detecció de diferents no conformitats a les bones pràctiques de fabricació de l’intermediari del principi actiu",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619675.ARS202619675_CLOPIDOGREL.pdf",
+  "warnings": []
+}

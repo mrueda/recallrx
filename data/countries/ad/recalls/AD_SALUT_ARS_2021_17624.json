@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-11-03",
+  "expiry_dates": [
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17624",
+  "local_id": "ARS/2021/17624",
+  "lots": [
+    "FT027"
+  ],
+  "manufacturer": "MELYFARMA, S.L.",
+  "medicine": "COAPROVEL 300 MG/25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA, 28 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117624.1_ARS202017624_COAPROVEL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "727260"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-03",
+  "raw": {
+    "document_reference": "ARS/2021/17624",
+    "title": "Retirada lot coaprovel 300 mg/25 mg (iii)"
+  },
+  "reason": "Detecció d’una impuresa en el principi actiu irbesartan per sobre dels límits acceptats",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117624.1_ARS202017624_COAPROVEL.pdf",
+  "warnings": []
+}

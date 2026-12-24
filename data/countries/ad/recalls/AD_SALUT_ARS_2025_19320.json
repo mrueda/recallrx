@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-10-22",
+  "expiry_dates": [
+    "09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19320",
+  "local_id": "ARS/2025/19320",
+  "lots": [
+    "T02131"
+  ],
+  "manufacturer": "Boiron",
+  "medicine": "INFLUENZINUM Boiron 7CH doses",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519320.ARS202519320_INFLUENZINUM-1.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400309092435"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-22",
+  "raw": {
+    "document_reference": "ARS/2025/19320",
+    "title": "Retirada lot influenzinum boiron 7ch doses"
+  },
+  "reason": "Detecció d’un defecte a l’etiquetatge. La menció \"2024-2025\" apareix sota el nom del producte en lloc de la menció \"2025-2026\". Només la menció \"2024-2025\" no és conforme, els tubs contenen el producte Influenzinum 2025-2026 7CH. El defecte només està present en una part del lot.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519320.ARS202519320_INFLUENZINUM-1.pdf",
+  "warnings": []
+}

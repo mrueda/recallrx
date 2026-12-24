@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-04-16",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17393",
+  "local_id": "ARS/2021/17393",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "+ACTIVO CÁPSULAS Fabricant PARAPHARM, SRL",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117393.1_ARS-2021-17393_MEDICAMENTS_IL%B7LEGAL_%2BACTIVO.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-04-16",
+  "raw": {
+    "document_reference": "ARS/2021/17393",
+    "title": "Retirada mercat + activo cápsulas"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu nortadalafil, substància farmacològicament activa que actua inhibint la fosfodiesterasa 5 (PDE-5). Això li confereix la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117393.1_ARS-2021-17393_MEDICAMENTS_IL%B7LEGAL_%2BACTIVO.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-07-20",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17108",
+  "local_id": "ARS/2020/17108",
+  "lots": [],
+  "manufacturer": "Laboratoire SANDOZ",
+  "medicine": "ABACAVIR SANDOZ 300 mg, 60 comprimits AMM: 3400930089958",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017108.1_signat_ARS202017108_ABACAVIR_SANDOZ_300.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-20",
+  "raw": {
+    "document_reference": "ARS/2020/17108",
+    "title": "Retirada lots abacavir sandoz 300 mg"
+  },
+  "reason": "S’ha detectat que en l’envàs hi ha el prospecte antic que no està actualitzat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017108.1_signat_ARS202017108_ABACAVIR_SANDOZ_300.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-02-23",
+  "expiry_dates": [
+    "02/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17358",
+  "local_id": "ARS/2021/17358",
+  "lots": [
+    "C5AW1A"
+  ],
+  "manufacturer": "EVER PHARMA FRANCE",
+  "medicine": "ATOSIBAN EVER PHARMA 37,5 MG/5 ML, solution à diluer pour perfusion",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117358.1_ARS202017358_ATOSIBAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400955026655"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-02-23",
+  "raw": {
+    "document_reference": "ARS/2021/17358",
+    "title": "Retirada lot atosiban ever pharma 37 - 5 mg/5"
+  },
+  "reason": "Contaminació química en la substància activa utilitzada per la fabricació d’aquest lot",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117358.1_ARS202017358_ATOSIBAN.pdf",
+  "warnings": []
+}

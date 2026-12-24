@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-08-19",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18812",
+  "local_id": "ARS/2024/18812",
+  "lots": [],
+  "manufacturer": "Soraya Turquia",
+  "medicine": "TÉ DETOX",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418812.ARS-202418811_MEDICAMENT_IL%B7LEGAL_TE_DETOX.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-08-19",
+  "raw": {
+    "document_reference": "ARS/2024/18812",
+    "title": "Retirada medicament il·legal té detox"
+  },
+  "reason": "Aquest producte té en la seva composició els principi actius sibutramina i sildenafil. La sibutramina és un anorexigen relacionat estructuralment amb l’amfetamina, que actua inhibint la recaptació de noradrenalina, de serotonina i en menor mesura de dopamina. Proporciona sensació de sacietat i produeix efecte termogènic. El sildenafil restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). La presència d’aquests principis actius li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418812.ARS-202418811_MEDICAMENT_IL%B7LEGAL_TE_DETOX.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

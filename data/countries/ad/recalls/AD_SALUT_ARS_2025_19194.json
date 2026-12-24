@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-06-27",
+  "expiry_dates": [
+    "07/2025"
+  ],
+  "id": "AD_SALUT_ARS_2025_19194",
+  "local_id": "ARS/2025/19194",
+  "lots": [
+    "F305082"
+  ],
+  "manufacturer": "Teva Santé",
+  "medicine": "Cefpodoxime Teva Enfants et nourrissons 40 mg/ 5 ml, poudre pour suspension buvable - flacon de 50ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519194.ARS202519194_CEFPODOXIME.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938733327"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-06-27",
+  "raw": {
+    "document_reference": "ARS/2025/19194",
+    "title": "Retirada lot cefpodoxime teva enfants et nour"
+  },
+  "reason": "Detecció d’una possible pèrdua d’integritat d’alguns flascons.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519194.ARS202519194_CEFPODOXIME.pdf",
+  "warnings": []
+}

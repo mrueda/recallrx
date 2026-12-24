@@ -1,0 +1,59 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-03-04",
+  "expiry_dates": [
+    "04/2026",
+    "07/2026",
+    "09/2026",
+    "11/2026",
+    "03/2027",
+    "05/2027",
+    "01/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19473",
+  "local_id": "ARS/2026/19473",
+  "lots": [
+    "MA04JLK",
+    "MA04LPB",
+    "MA04MVC",
+    "MA04NVE",
+    "MA04REF",
+    "MA04THH",
+    "MA04TJ6",
+    "MA04TJ7",
+    "MA04HP5",
+    "MA04HP0"
+  ],
+  "manufacturer": "Laboratoire Bayer Healthcare SAS",
+  "medicine": "Retirada lots gastrogafine i radioselectan",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619473.ARS202519473_GASTROGRAFINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930080832"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930894668"
+    },
+    {
+      "system": "CIP",
+      "value": "3400955921172"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-04",
+  "raw": {
+    "document_reference": "ARS/2026/19473",
+    "title": "Retirada lots gastrogafine i radioselectan"
+  },
+  "reason": "Detecció d’una impuresa de tipus nitrosamina en taxes superiors als límits acceptats.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619473.ARS202519473_GASTROGRAFINE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

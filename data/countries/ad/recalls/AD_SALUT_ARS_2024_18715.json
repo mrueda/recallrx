@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-06-10",
+  "expiry_dates": [
+    "10/06/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18715",
+  "local_id": "ARS/2024/18715",
+  "lots": [
+    "336641"
+  ],
+  "manufacturer": "LABORATOIRE INRESA",
+  "medicine": "Pyridostigmine bromure 25g (referència INRESA : 10126-25) Pyridostigmine bromure 5g (referència INRESA : 10126-5) (Matèria primera)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418715.ARS202418715_PYRIDOSTIGMINE%20%281%29.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-06-10",
+  "raw": {
+    "document_reference": "ARS/2024/18715",
+    "title": "Retirada lots bromur de piridostigmina"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions (pèrdua en la dessecació) en un control analític del producte.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418715.ARS202418715_PYRIDOSTIGMINE%20%281%29.pdf",
+  "warnings": []
+}

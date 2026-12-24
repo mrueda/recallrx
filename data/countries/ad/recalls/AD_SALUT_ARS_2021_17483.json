@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-06-30",
+  "expiry_dates": [
+    "07/2021",
+    "10/2022",
+    "11/2022",
+    "04/2023",
+    "10/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17483",
+  "local_id": "ARS/2021/17483",
+  "lots": [
+    "1821A",
+    "1918",
+    "1919",
+    "2003",
+    "2008"
+  ],
+  "manufacturer": "KYOWA KIRIN FARMACÉUTICA, S.L",
+  "medicine": "XOMOLIX 2,5 mg/ml SOLUCION INYECTABLE , 10 ampollas de 1 ml C.N: 661030",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117483.1_ARS202117483_XOMOLIX.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-06-30",
+  "raw": {
+    "document_reference": "ARS/2021/17483",
+    "title": "Retirada lots xomolix 2 - 5 mg/ml solució inj"
+  },
+  "reason": "Possible presència de partícules a la solució",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117483.1_ARS202117483_XOMOLIX.pdf",
+  "warnings": []
+}

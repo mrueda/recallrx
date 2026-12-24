@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-11-06",
+  "expiry_dates": [
+    "11/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17245",
+  "local_id": "ARS/2020/17245",
+  "lots": [
+    "1802V"
+  ],
+  "manufacturer": "LABORATORIO REIG JOFRÉ, S.A",
+  "medicine": "PARLATOS 2 MG/ML SOLUCIÓ ORAL, 200 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017245.1_ARS202017245_PARLATOS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "683466"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-11-06",
+  "raw": {
+    "document_reference": "ARS/2020/17245",
+    "title": "Retirada lot parlatos 2 mg/ml - 200 ml"
+  },
+  "reason": "Error en l’equivalència entre la base i la sal en l’etiquetat del medicament",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017245.1_ARS202017245_PARLATOS.pdf",
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-26",
+  "expiry_dates": [
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17662",
+  "local_id": "ARS/2021/17662",
+  "lots": [
+    "177621"
+  ],
+  "manufacturer": "EVOLUPHARM",
+  "medicine": "Retirada lots losartan evolugen 50 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117662.1_ARS202117662_LOSARTAN_EVOLUGEN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400939466927"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939467009"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-26",
+  "raw": {
+    "document_reference": "ARS/2021/17662",
+    "title": "Retirada lots losartan evolugen 50 mg"
+  },
+  "reason": "Presència d’una impuresa a nivells superiors als acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117662.1_ARS202117662_LOSARTAN_EVOLUGEN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

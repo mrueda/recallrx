@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-02-14",
+  "expiry_dates": [
+    "06/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18144",
+  "local_id": "ARS/2023/18144",
+  "lots": [
+    "FR1519"
+  ],
+  "manufacturer": "LABORATOIRE GEN.ORPH",
+  "medicine": "Agyrax, comprimé sécable - boite de 15",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318144.1_ARS202318144_AGYRAX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933488383"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-02-14",
+  "raw": {
+    "document_reference": "ARS/2023/18144",
+    "title": "Retirada lot agyrax"
+  },
+  "reason": "Detecció de taques en alguns comprimits.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318144.1_ARS202318144_AGYRAX.pdf",
+  "warnings": []
+}

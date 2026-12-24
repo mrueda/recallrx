@@ -1,7 +1,7 @@
 # Start Here
 
 RecallRx helps you find medicine recall notices published by national medicines
-authorities. It brings notices from Spain, Portugal, and France into one search
+authorities. It brings notices from Spain, Portugal, France and Andorra into one search
 app and links each result back to the authority that published it.
 
 <div className="button-row">
@@ -12,13 +12,13 @@ app and links each result back to the authority that published it.
 
 ## What You Can Do
 
-1. Choose Spain, Portugal, or France at the top of the app.
+1. Choose Spain, Portugal, France or Andorra at the top of the app.
 2. Search for a medicine name, product code, lot number, alert number, year, or
    date range.
 3. Open a result to check the notice on the authority's website.
 
-RecallRx currently uses notices from AEMPS in Spain, INFARMED in Portugal, and
-ANSM in France. The data is normally refreshed once a day. The app shows the
+RecallRx uses notices from AEMPS in Spain, INFARMED in Portugal,
+ANSM in France and the Ministeri de Salut in Andorra. The data is normally refreshed once a day. The app shows the
 date and status of the latest update for the country you selected.
 
 ## Before You Rely on a Result

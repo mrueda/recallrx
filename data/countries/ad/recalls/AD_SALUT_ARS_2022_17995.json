@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-10-04",
+  "expiry_dates": [
+    "05/2023",
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17995",
+  "local_id": "ARS/2022/17995",
+  "lots": [
+    "0J6243",
+    "AA001"
+  ],
+  "manufacturer": "LABORATOIRE SANOFI-AVENTIS FRANCE",
+  "medicine": "Tranxene 20 mg/2 ml, lyophilisat et solution pour usage parentéral, 5 flacons en verre brun - 5 ampoule(s) en verre de 2 ml (CIP 34009 324 301 6 1)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217995.1_ARS202217995_TRANXENE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932430161"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-10-04",
+  "raw": {
+    "document_reference": "ARS/2022/17995",
+    "title": "Retirada lot tranxene 20 mg"
+  },
+  "reason": "En els estudis d’estabilitat del solvent s’ha detectat la presència de partícules. El laboratori precisa que el flascó liofilitzat ha de ser reconstituït únicament amb el solvent específicament proporcionat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217995.1_ARS202217995_TRANXENE.pdf",
+  "warnings": []
+}

@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-03-17",
+  "expiry_dates": [
+    "30/11/2024",
+    "30/06/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18185",
+  "local_id": "ARS/2023/18185",
+  "lots": [
+    "S802",
+    "T007",
+    "T008"
+  ],
+  "manufacturer": "LABORATORIOS KERN PHARMA, S.L.",
+  "medicine": "CAFINITRINA COMPRIMIDOS RECUBIERTOS SUBLINGUALES, 20 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318185.1_ARS202318185_CAFINITRINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "663240"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-03-17",
+  "raw": {
+    "document_reference": "ARS/2023/18185",
+    "title": "Retirada lots cafinitrina"
+  },
+  "reason": "Detecció de resultats fora de les especificacions en el contingut del principi actiu nitroglicerina.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318185.1_ARS202318185_CAFINITRINA.pdf",
+  "warnings": []
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-10-08",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17589",
+  "local_id": "ARS/2021/17589",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "HARD MAN cápsulas Fabricant R-Vitality",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117589.1_ARS-2021-17589_HARD_MAN_CAPSULAS.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-10-08",
+  "raw": {
+    "document_reference": "ARS/2021/17589",
+    "title": "Retirada producte hard man cápsulas"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu tadalafil, substància farmacològicament activa que actua inhibint la fosfodiesterasa 5 (PDE-5). Això li confereix la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117589.1_ARS-2021-17589_HARD_MAN_CAPSULAS.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

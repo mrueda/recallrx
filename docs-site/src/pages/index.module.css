@@ -130,7 +130,7 @@
 
 .previewRow span {
   min-width: 0;
-  overflow: hidden;
+  overflow-wrap: anywhere;
   padding: 0.48rem 0.54rem;
   border: 1px solid #29313a;
   border-radius: 6px;
@@ -138,8 +138,6 @@
   color: #d1d5db;
   font-size: 0.82rem;
   font-weight: 700;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .previewRow:first-child span {

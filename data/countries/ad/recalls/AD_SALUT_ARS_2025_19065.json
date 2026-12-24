@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-03-11",
+  "expiry_dates": [
+    "04/2025",
+    "06/2026",
+    "11/2025",
+    "09/2025"
+  ],
+  "id": "AD_SALUT_ARS_2025_19065",
+  "local_id": "ARS/2025/19065",
+  "lots": [
+    "1304816",
+    "1402056",
+    "1304839",
+    "1402065",
+    "1402066",
+    "1304803",
+    "1402057",
+    "1304807",
+    "1402059",
+    "1402075"
+  ],
+  "manufacturer": "LABORATORIO STADA, S.L.",
+  "medicine": "Retirada lots tacrolimus stadafarma càpsules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519065.ARS202519065_TACROLIMUS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "758235"
+    },
+    {
+      "system": "CN",
+      "value": "758237"
+    },
+    {
+      "system": "CN",
+      "value": "758238"
+    },
+    {
+      "system": "CN",
+      "value": "758239"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-03-11",
+  "raw": {
+    "document_reference": "ARS/2025/19065",
+    "title": "Retirada lots tacrolimus stadafarma càpsules"
+  },
+  "reason": "Resultats fora d’especificacions a l’assaig de contingut durant els estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519065.ARS202519065_TACROLIMUS.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

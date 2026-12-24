@@ -46,7 +46,8 @@ The `product_codes` array keeps both the code and the national code system:
 {"system": "CN", "value": "755215"}
 ```
 
-Current datasets use CN for Spain, AIM for Portugal, and CIP for France. A new
+Spain uses CN, Portugal uses AIM and France uses CIP. Andorran notices can
+include CN or CIP. A new
 country can use its own code system without changing the JSON structure.
 
 ## Confidence and Warnings

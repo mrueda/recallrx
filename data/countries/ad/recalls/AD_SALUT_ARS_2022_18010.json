@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-10-20",
+  "expiry_dates": [
+    "03/2023",
+    "05/2023",
+    "09/2023",
+    "02/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_18010",
+  "local_id": "ARS/2022/18010",
+  "lots": [
+    "T00446",
+    "T00455",
+    "T06603",
+    "U00237",
+    "U00238",
+    "U00239"
+  ],
+  "manufacturer": "IPSEN CONSUMER HEALTHCARE",
+  "medicine": "Paxeladine 0,2 pour cent, sirop",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218010.1_ARS202218010_PAXELADINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932889709"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-10-20",
+  "raw": {
+    "document_reference": "ARS/2022/18010",
+    "title": "Retirada lots paxeladine 0 - 2 % sirop"
+  },
+  "reason": "Identificació d’una impuresa en els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218010.1_ARS202218010_PAXELADINE.pdf",
+  "warnings": []
+}

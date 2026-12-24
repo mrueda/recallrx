@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-02-23",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2026_19461",
+  "local_id": "ARS/2026/19461",
+  "lots": [],
+  "manufacturer": "Opella Healthcare France SAS",
+  "medicine": "Doliprane 2,4 %, suspension buvable Fl/100ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619461.ARS202619443_DOLIPRANE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934615467"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-02-23",
+  "raw": {
+    "document_reference": "ARS/2026/19461",
+    "title": "Retirada lots doliprane 2 - 4% suspension buv"
+  },
+  "reason": "Detecció d’un defecte que afecta a la pipeta subministrada amb l’ampolla del medicament. Les marques de graduació de la pipeta d’alguns flascons poden esborrar-se progressivament després d’esbandir-les amb aigua tèbia i calenta.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619461.ARS202619443_DOLIPRANE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

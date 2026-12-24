@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-06-09",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2026_19588",
+  "local_id": "ARS/2026/19588",
+  "lots": [],
+  "manufacturer": "LABORATORIOS ERN, S.A.",
+  "medicine": "CITORSAL POLVO PARA SOLUCIÓN ORAL EN SOBRE, 5 bolsas",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619588.ARS202619588_CITORSAL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "700550"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-06-09",
+  "raw": {
+    "document_reference": "ARS/2026/19588",
+    "title": "Retirada lots citorsal"
+  },
+  "reason": "Possibles presència de partícules metàl·liques.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619588.ARS202619588_CITORSAL.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

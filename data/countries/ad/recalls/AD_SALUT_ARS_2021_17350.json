@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-02-11",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17350",
+  "local_id": "ARS/2021/17350",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "RS7 LIANHUA QINGWEN YILING 24 càpsules Fabricant RS7 REGENERATOR & ENERGY",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117350.1_ARS-2021-17340_MEDICAMENT_IL%B7LEGAL_RS7.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-02-11",
+  "raw": {
+    "document_reference": "ARS/2021/17350",
+    "title": "Retirada rs7 lianhua qingwen yiling"
+  },
+  "reason": "Aquest producte té en la seva composició un ingredient no autoritzat (Ephedra) en els complements alimentaris.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117350.1_ARS-2021-17340_MEDICAMENT_IL%B7LEGAL_RS7.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-02-23",
+  "expiry_dates": [
+    "03/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18588",
+  "local_id": "ARS/2024/18588",
+  "lots": [
+    "SX2298"
+  ],
+  "manufacturer": "Laboratoire Bayer Healthcare SAS",
+  "medicine": "Euphytose, comprimé enrobé (boite de 180)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418588.ARS202418588_EUPHYTOSE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930088340"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-02-23",
+  "raw": {
+    "document_reference": "ARS/2024/18588",
+    "title": "Retirada lot euphytose"
+  },
+  "reason": "Detecció d’un comprimit blau de l’especialitat Phenergan 25 mg (Prometazina), en un tub d’euphytose (comprimits marró) d’aquest lot.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418588.ARS202418588_EUPHYTOSE.pdf",
+  "warnings": []
+}

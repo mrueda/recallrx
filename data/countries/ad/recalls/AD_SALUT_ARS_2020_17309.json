@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-12-23",
+  "expiry_dates": [
+    "07/2021",
+    "03/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17309",
+  "local_id": "ARS/2020/17309",
+  "lots": [
+    "105257",
+    "104822",
+    "104839"
+  ],
+  "manufacturer": "TEVA PHARMA, S.L.U.",
+  "medicine": "CABERGOLINA TEVA 0,5 mg COMPRIMIDOS EFG , 2 comp.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017309.1_ARS202017309_CABERGOLINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "660653"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-23",
+  "raw": {
+    "document_reference": "ARS/2020/17309",
+    "title": "Retirada lots cabergolina teva 0 - 5 mg comp."
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig de valoració de contingut, als assaigs de valoració en curs.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017309.1_ARS202017309_CABERGOLINA.pdf",
+  "warnings": []
+}

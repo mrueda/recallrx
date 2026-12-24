@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-09-20",
+  "expiry_dates": [
+    "30/08/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18862",
+  "local_id": "ARS/2024/18862",
+  "lots": [
+    "CP3W"
+  ],
+  "manufacturer": "GLAXOSMITHKLINE, S.A.",
+  "medicine": "AUGMENTINE 100mg/ml + 12,5 mg/ml POLVO PARA SUSPENSION ORAL , 1 frasco de 40 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418862.ARS202418862_AUGMENTINE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "699571"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-09-20",
+  "raw": {
+    "document_reference": "ARS/2024/18862",
+    "title": "Retirada lot augmentine 100mg/ml + 12 - 5 mg/"
+  },
+  "reason": "Defecte al segellat d’alguns flascons.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418862.ARS202418862_AUGMENTINE.pdf",
+  "warnings": []
+}

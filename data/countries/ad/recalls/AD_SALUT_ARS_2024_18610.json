@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-03-13",
+  "expiry_dates": [
+    "31/12/2024"
+  ],
+  "id": "AD_SALUT_ARS_2024_18610",
+  "local_id": "ARS/2024/18610",
+  "lots": [
+    "K230211RE"
+  ],
+  "manufacturer": "REDDY PHARMA IBERIA S.A.U.",
+  "medicine": "FULVESTRANT DR. REDDYS 250 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA EFG, 2 jeringas precargadas de 5 ml + 2 agujas",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418610.ARS202418610_FULVESTRANT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "719459"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-03-13",
+  "raw": {
+    "document_reference": "ARS/2024/18610",
+    "title": "Retirada lot fulvestrant"
+  },
+  "reason": "L’envàs no inclou les agulles necessàries per l’administració del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418610.ARS202418610_FULVESTRANT.pdf",
+  "warnings": []
+}

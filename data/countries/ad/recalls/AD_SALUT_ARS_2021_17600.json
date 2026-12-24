@@ -1,0 +1,54 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-10-20",
+  "expiry_dates": [
+    "02/2022",
+    "05/2022",
+    "01/2023",
+    "05/2023",
+    "08/2022",
+    "09/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17600",
+  "local_id": "ARS/2021/17600",
+  "lots": [
+    "D86731",
+    "D90677",
+    "D93064",
+    "D97349",
+    "DA1451",
+    "D91255",
+    "D93149",
+    "D95574",
+    "D97590",
+    "DA1931"
+  ],
+  "manufacturer": "KRKA France",
+  "medicine": "Retirada lots alprazolam hcs comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117600.1_ARS202117600_ALPRAZOLAM.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930166420"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930166703"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-10-20",
+  "raw": {
+    "document_reference": "ARS/2021/17600",
+    "title": "Retirada lots alprazolam hcs comprimits"
+  },
+  "reason": "Error al punt 3 del prospecte, pel que fa a la dosi màxima recomanada en el tractament de l’ansietat. Hauria de dir \" Dose recommandée : votre médecin peut augmenter votre dose si nécessaire, jusqu'à la dose maximale de 4 mg par jour, fractionnée en plusieurs prises pendant la journée\", i no \"4 g par jour\"",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117600.1_ARS202117600_ALPRAZOLAM.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

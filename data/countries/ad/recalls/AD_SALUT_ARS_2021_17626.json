@@ -1,0 +1,71 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-03",
+  "expiry_dates": [
+    "05/2023",
+    "07/2023",
+    "06/2023",
+    "11/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17626",
+  "local_id": "ARS/2021/17626",
+  "lots": [
+    "M006670",
+    "M010322",
+    "M006671",
+    "M010323",
+    "M006677",
+    "M006684",
+    "M016780",
+    "M010992",
+    "M010993"
+  ],
+  "manufacturer": "Zydus France",
+  "medicine": "Retirada lots losartan zydus",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117626.1_ARS202117626_LOSARTAN_ZYDUS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938529272"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938529562"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938528152"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921938074"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921938364"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921938593"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921938715"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-03",
+  "raw": {
+    "document_reference": "ARS/2021/17626",
+    "title": "Retirada lots losartan zydus"
+  },
+  "reason": "Presència d’una impuresa a nivells per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117626.1_ARS202117626_LOSARTAN_ZYDUS.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

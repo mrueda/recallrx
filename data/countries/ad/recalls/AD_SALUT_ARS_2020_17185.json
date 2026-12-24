@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-09-28",
+  "expiry_dates": [
+    "09/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17185",
+  "local_id": "ARS/2020/17185",
+  "lots": [
+    "20PJ511A",
+    "20PJ509A"
+  ],
+  "manufacturer": "Guerbet France",
+  "medicine": "OPTIJECT 300 mg Iode/ml, solució injectable o per perfusió/125 ml amb injector Optivantage AMM: 340093018769 OPTIJECT 350 mg Iode/ml, solució injectable o per perfusió/125mL amb injector Optivantage",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017185.1_ARS202017185_OPTIJECT.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930187883"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-09-28",
+  "raw": {
+    "document_reference": "ARS/2020/17185",
+    "title": "Retirada lots optiject solució injectable"
+  },
+  "reason": "Detecció d’una xeringa d’OPTIJECT 350 mg Iode/ml en un envàs del lot 20PJ511A d’OPTIJECT 300 mg Iode/ml. Risc potencial de trobar xeringues d’OPTIJECT 300 mg Iode/ml en envasos del lot 20PJ509A d’OPTIJECT 350 mg Iode/ml.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017185.1_ARS202017185_OPTIJECT.pdf",
+  "warnings": []
+}

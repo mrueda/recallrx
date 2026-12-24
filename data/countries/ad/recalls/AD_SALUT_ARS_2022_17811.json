@@ -1,0 +1,54 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-04-27",
+  "expiry_dates": [
+    "05/2024",
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17811",
+  "local_id": "ARS/2022/17811",
+  "lots": [
+    "FF2056",
+    "FN5559",
+    "FF2037",
+    "DT1735",
+    "DR4167",
+    "EG9894"
+  ],
+  "manufacturer": "Pfizer",
+  "medicine": "Retirada lots acuitel comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217811.1_ARS202217811_ACUITEL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933172527"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937296359"
+    },
+    {
+      "system": "CIP",
+      "value": "3400933172237"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937296410"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-27",
+  "raw": {
+    "document_reference": "ARS/2022/17811",
+    "title": "Retirada lots acuitel comprimits"
+  },
+  "reason": "Detecció d’una impuresa a una taxa superior a la dosi límit diària acceptable",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217811.1_ARS202217811_ACUITEL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-11-22",
+  "expiry_dates": [
+    "12/2022",
+    "02/2023",
+    "05/2023",
+    "06/2023",
+    "10/2023",
+    "12/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_18046",
+  "local_id": "ARS/2022/18046",
+  "lots": [
+    "1037938",
+    "3001755",
+    "3003919",
+    "3007456",
+    "3009716",
+    "3012460",
+    "3014376",
+    "3016144"
+  ],
+  "manufacturer": "LABORATOIRES BIOGARAN",
+  "medicine": "Retirada lots montelukast 5 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218046.1_ARS202218046_MONTELUKAST.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930063910"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930064177"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-11-22",
+  "raw": {
+    "document_reference": "ARS/2022/18046",
+    "title": "Retirada lots montelukast 5 mg"
+  },
+  "reason": "Detecció, en els estudis d’estabilitat, de resultats fora d’especificacions en impureses en el producte final.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218046.1_ARS202218046_MONTELUKAST.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

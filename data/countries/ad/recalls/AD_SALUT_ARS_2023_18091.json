@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-01-05",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18091",
+  "local_id": "ARS/2023/18091",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots atorvastatine mylan",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2023-01-05",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lots atorvastatine mylan"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2023-01-05&data2=2023-01-05&_pagi_pg=1#ARS/2023/18091",
+  "warnings": [
+    "listing_only"
+  ]
+}

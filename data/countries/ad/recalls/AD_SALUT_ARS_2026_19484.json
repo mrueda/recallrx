@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-03-12",
+  "expiry_dates": [
+    "12/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19484",
+  "local_id": "ARS/2026/19484",
+  "lots": [
+    "4T98AC",
+    "4T98Q"
+  ],
+  "manufacturer": "Laboratoire SANTEN",
+  "medicine": "VERKAZIA 1 mg/ml Collyre en émulsion 120Unid/0,3ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619484.ARS202619484_VERKAZIA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930172032"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-12",
+  "raw": {
+    "document_reference": "ARS/2026/19484",
+    "title": "Retirada lots verkazia"
+  },
+  "reason": "Detecció d’una infradosificació del principi actiu en els estudis d’estabilitat a causa la cristal·lització de la ciclosporina.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619484.ARS202619484_VERKAZIA.pdf",
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-03-19",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16970",
+  "local_id": "ARS/2020/16970",
+  "lots": [],
+  "manufacturer": "Laboratoire Gedeon Richter France",
+  "medicine": "ESMYA 5 MG, envàs de 28 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016970.1_ARS202016970_ESMYA_5_MG%2C_comprimits.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400922257891"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-03-19",
+  "raw": {
+    "document_reference": "ARS/2020/16970",
+    "title": "Retirada lots esmya 5 mg - comprimits"
+  },
+  "reason": "Es suspèn la comercialització del medicament a l’espera de la reavaluació del balanç benefici risc de l’Agència Europea de Medicament. Vegeu la nota informativa ARS/2020/16971.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016970.1_ARS202016970_ESMYA_5_MG%2C_comprimits.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

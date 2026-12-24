@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-28",
+  "expiry_dates": [
+    "08/2021",
+    "09/2021",
+    "04/2023",
+    "01/2022",
+    "08/2022",
+    "09/2022",
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17521",
+  "local_id": "ARS/2021/17521",
+  "lots": [
+    "F0077-1",
+    "F0077-2",
+    "F0078-1",
+    "F0088-1",
+    "F0088-2",
+    "F0088-3",
+    "F0088-4",
+    "F0089-3",
+    "9945860",
+    "9946053",
+    "9946600",
+    "9947360",
+    "9947414",
+    "9947443",
+    "9948880"
+  ],
+  "manufacturer": "ASPEN FRANCE",
+  "medicine": "Retirada lots xylocard",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117521.1_ARS202117521_XYLOCARD.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937497091"
+    },
+    {
+      "system": "CIP",
+      "value": "3400955094128"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-28",
+  "raw": {
+    "document_reference": "ARS/2021/17521",
+    "title": "Retirada lots xylocard"
+  },
+  "reason": "L’etiquetat pot donar origen a confusió entre la concentració i la quantitat total de principi actiu",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117521.1_ARS202117521_XYLOCARD.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

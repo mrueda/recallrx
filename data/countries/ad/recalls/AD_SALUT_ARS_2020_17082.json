@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-06-29",
+  "expiry_dates": [
+    "30/11/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17082",
+  "local_id": "ARS/2020/17082",
+  "lots": [
+    "74501V"
+  ],
+  "manufacturer": "LABORATORIO STADA, S.L.",
+  "medicine": "PANTOPRAZOL STADA 40 mg COMPRIMIDOS GASTRORRESISTENTES EFG , 28 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017082.1_signat_ARS202017082_PANTOPRAZOL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "661084"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-06-29",
+  "raw": {
+    "document_reference": "ARS/2020/17082",
+    "title": "Retirada lots pantoprazol stada 40 mg"
+  },
+  "reason": "Resultats fora de les especificacions pel que fa a l’assaig d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017082.1_signat_ARS202017082_PANTOPRAZOL.pdf",
+  "warnings": []
+}

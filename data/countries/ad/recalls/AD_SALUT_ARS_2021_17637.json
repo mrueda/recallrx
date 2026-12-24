@@ -1,0 +1,51 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-11",
+  "expiry_dates": [
+    "11/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17637",
+  "local_id": "ARS/2021/17637",
+  "lots": [
+    "PY07212",
+    "PY07148",
+    "PY07188",
+    "PY07211"
+  ],
+  "manufacturer": "Accord Healthcare France SAS",
+  "medicine": "Retirada lots losartan accord",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117637.1_ARS202117637_LOSARTAN_ACCORD.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937516693"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937516983"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937515573"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937515924"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-11",
+  "raw": {
+    "document_reference": "ARS/2021/17637",
+    "title": "Retirada lots losartan accord"
+  },
+  "reason": "Presència d’una impuresa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117637.1_ARS202117637_LOSARTAN_ACCORD.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-16",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17510",
+  "local_id": "ARS/2021/17510",
+  "lots": [],
+  "manufacturer": "BAXTER Façonnage",
+  "medicine": "Bosses de nutrició parenteral",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117510.1_ARS202117510_BOSSES_NUTRICIO.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-07-16",
+  "raw": {
+    "document_reference": "ARS/2021/17510",
+    "title": "Retirada bosses nutrició parenteral baxter"
+  },
+  "reason": "Pèrdua d’integritat d’aquest aïllador durant els controls regulars",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117510.1_ARS202117510_BOSSES_NUTRICIO.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

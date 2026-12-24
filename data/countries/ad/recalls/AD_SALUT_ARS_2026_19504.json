@@ -1,0 +1,54 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-03-25",
+  "expiry_dates": [
+    "31/10/2028",
+    "31/07/2028",
+    "30/11/2028",
+    "31/08/2028",
+    "30/09/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19504",
+  "local_id": "ARS/2026/19504",
+  "lots": [
+    "17353261",
+    "17277208",
+    "17327354",
+    "17340558",
+    "17244652",
+    "17303308",
+    "17312888"
+  ],
+  "manufacturer": "GE HEALTHCARE BIO-SCIENCES, S.A.",
+  "medicine": "Retirada lots omnipaque i visipaque",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619504.ARS202619504_OMNIPAQUE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "607582"
+    },
+    {
+      "system": "CN",
+      "value": "607586"
+    },
+    {
+      "system": "CN",
+      "value": "607595"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-25",
+  "raw": {
+    "document_reference": "ARS/2026/19504",
+    "title": "Retirada lots omnipaque i visipaque"
+  },
+  "reason": "Detecció d’una possible presència de partícules d’origen metàl·lic.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619504.ARS202619504_OMNIPAQUE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

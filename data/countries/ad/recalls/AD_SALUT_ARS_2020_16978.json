@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-03-23",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16978",
+  "local_id": "ARS/2020/16978",
+  "lots": [],
+  "manufacturer": "Sanofi-aventis France",
+  "medicine": "TIAPRIDAL 5 MG/GOUTTE, solution buvable en gouttes, flascó de 30 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016978.1_ARS202016978_tiapridal.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-03-23",
+  "raw": {
+    "document_reference": "ARS/2020/16978",
+    "title": "Retirada lots tiapridal 5 mg/goutte"
+  },
+  "reason": "S’ha realitzat un canvi de presentació del medicament TIAPRIDAL 5 MG/GOUTTE per TIAPRIDAL 138 MG/ML, SOLUTION BUVABLE. Es realitza una retirada dels lots de la presentació antiga TIAPRIDAL 5 MG/GOUTTE amb la finalitat que no hi hagi la presència concomitant d’ambdues presentacions al mercat. Per millorar l’ús correcte de la solució oral de Tiapridal i reduir el risc d’errors en la medicació, s’ha canviat la denominació del medicament de Tiapridal 5mg a Tiapridal 138 mg/ml (ampolla de 30 ml). No es canvia la dosificació. S’ha canviat el comptagotes per una xeringa de dosificació graduada de 25 mg a 200 mg, a intervals de 25 mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016978.1_ARS202016978_tiapridal.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-06-07",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17454",
+  "local_id": "ARS/2021/17454",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot glucose 10% macopharma 1000 ml",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-06-07",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot glucose 10% macopharma 1000 ml"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2021-06-07&data2=2021-06-07&_pagi_pg=1#ARS/2021/17454",
+  "warnings": [
+    "listing_only"
+  ]
+}

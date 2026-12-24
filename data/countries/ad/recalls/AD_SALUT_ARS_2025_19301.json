@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-10-02",
+  "expiry_dates": [
+    "02/2028"
+  ],
+  "id": "AD_SALUT_ARS_2025_19301",
+  "local_id": "ARS/2025/19301",
+  "lots": [
+    "5078C60108",
+    "5079C60104"
+  ],
+  "manufacturer": "Laboratoire P&G Health France",
+  "medicine": "Osmogel, gel pour application locale",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519301.ARS202519301_OSMOGEL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930764176"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-02",
+  "raw": {
+    "document_reference": "ARS/2025/19301",
+    "title": "Retirada lots osmogel"
+  },
+  "reason": "Detecció d’un defecte del segellat de l’extrem d’alguns tubs, que podria causar la presència de tubs oberts en aquest lot.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519301.ARS202519301_OSMOGEL.pdf",
+  "warnings": []
+}

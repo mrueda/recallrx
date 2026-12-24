@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-12-11",
+  "expiry_dates": [
+    "11/2025",
+    "04/2026"
+  ],
+  "id": "AD_SALUT_ARS_2023_18508",
+  "local_id": "ARS/2023/18508",
+  "lots": [
+    "CB33J003",
+    "CB33K005",
+    "CB33J004",
+    "CB33K004"
+  ],
+  "manufacturer": "MABO-FARMA, S.A.",
+  "medicine": "Retirada lots levofloxacino mabo-farma 500 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318508.1_ARS202318508_LEVOFLOXACINO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "728405"
+    },
+    {
+      "system": "CN",
+      "value": "679300"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-12-11",
+  "raw": {
+    "document_reference": "ARS/2023/18508",
+    "title": "Retirada lots levofloxacino mabo-farma 500 mg"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318508.1_ARS202318508_LEVOFLOXACINO.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

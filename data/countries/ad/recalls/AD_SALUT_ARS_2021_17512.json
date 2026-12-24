@@ -1,0 +1,49 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-22",
+  "expiry_dates": [
+    "02/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17512",
+  "local_id": "ARS/2021/17512",
+  "lots": [
+    "FT013",
+    "FT014",
+    "FT018",
+    "FT019",
+    "FT034"
+  ],
+  "manufacturer": "SANOFI-AVENTIS France",
+  "medicine": "Retirada lots coaprovel comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117512.1_ARS202017512_COAPROVEL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938015454"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938015515"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938015683"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-22",
+  "raw": {
+    "document_reference": "ARS/2020/17512",
+    "title": "Retirada lots coaprovel comprimits"
+  },
+  "reason": "Presència d’una impuresa (tetrazole) en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117512.1_ARS202017512_COAPROVEL.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

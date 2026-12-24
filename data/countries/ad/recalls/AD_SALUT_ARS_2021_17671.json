@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-12-09",
+  "expiry_dates": [
+    "12/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17671",
+  "local_id": "ARS/2021/17671",
+  "lots": [
+    "00654S"
+  ],
+  "manufacturer": "ZENTIVA France",
+  "medicine": "TRAMADOL/PARACETAMOL ZENTIVA 37,5 mg/325 mg, comprimé pelliculé, boîte de 20",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117671.1_ARS202117671_TRAMADOL_PARACETAMOL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400922096322"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-12-09",
+  "raw": {
+    "document_reference": "ARS/2020/17671",
+    "title": "Retirada lot tramadol/paracetamol zentiva"
+  },
+  "reason": "Presència d’envasos destinats al mercat francès condicionats amb prospecte en castellà.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117671.1_ARS202117671_TRAMADOL_PARACETAMOL.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

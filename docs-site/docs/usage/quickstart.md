@@ -23,7 +23,11 @@ You can search for:
   France; or
 - a year or date range.
 
-You can combine a search term with the year and date filters. Clear the filters
+In Andorra, search by ARS reference, medicine, lot, Spanish CN or French CIP.
+Some older notices marked `Solo listado` have no searchable lots. For notices
+covering several products, the original PDF shows which lots belong to each one.
+
+The **Filtros** menu includes dates, laboratory, class and exact matches. Clear the filters
 when you want to return to all indexed notices for that country.
 
 ## Read a Result

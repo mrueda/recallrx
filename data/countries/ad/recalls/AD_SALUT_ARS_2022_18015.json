@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-10-27",
+  "expiry_dates": [
+    "08/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_18015",
+  "local_id": "ARS/2022/18015",
+  "lots": [
+    "0130205"
+  ],
+  "manufacturer": "LABORATOIRES ETHYPHARM",
+  "medicine": "Prenoxad 0,91 mg/ml, solution injectable en seringue préremplie",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218015.1_ARS202218015_PRENOXAD.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930154571"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-10-27",
+  "raw": {
+    "document_reference": "ARS/2022/18015",
+    "title": "Retirada lot prenoxad 0 - 91 mg/ml"
+  },
+  "reason": "Detecció d’absència de dues agulles en alguns kits de Prenoxad 0,91 mg/ml, solution injectable en seringe préremplie.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218015.1_ARS202218015_PRENOXAD.pdf",
+  "warnings": []
+}

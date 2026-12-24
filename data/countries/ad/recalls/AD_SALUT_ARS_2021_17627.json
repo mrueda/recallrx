@@ -1,0 +1,127 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-04",
+  "expiry_dates": [
+    "02/2023",
+    "03/2023",
+    "07/2023",
+    "10/2021",
+    "11/2021",
+    "04/2023",
+    "05/2023",
+    "09/2023",
+    "06/2024",
+    "08/2023",
+    "02/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17627",
+  "local_id": "ARS/2021/17627",
+  "lots": [
+    "00913",
+    "00927",
+    "01229",
+    "02966",
+    "02967",
+    "02968",
+    "02969",
+    "84020",
+    "84537",
+    "84538",
+    "00701",
+    "00926",
+    "01348",
+    "02964",
+    "02965",
+    "84539",
+    "00510",
+    "01111",
+    "01419",
+    "02135",
+    "02946",
+    "02950",
+    "84844",
+    "00509",
+    "02136",
+    "02947",
+    "02951",
+    "03860",
+    "84845",
+    "00901",
+    "02912",
+    "12510",
+    "03413",
+    "10807",
+    "00823",
+    "00824",
+    "01326",
+    "02040",
+    "02955",
+    "01325",
+    "02956",
+    "03657",
+    "901307",
+    "01608",
+    "02811",
+    "01307"
+  ],
+  "manufacturer": "Laboratoires Eurogenerics",
+  "medicine": "Retirada lots losartan eg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117627.1_ARS202117627_LOSARTAN_EG.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400921943856"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921944167"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938919622"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938920222"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938923933"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938924244"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939332703"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939333014"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939326849"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939327150"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-04",
+  "raw": {
+    "document_reference": "ARS/2021/17627",
+    "title": "Retirada lots losartan eg"
+  },
+  "reason": "Presència d’una impuresa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117627.1_ARS202117627_LOSARTAN_EG.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

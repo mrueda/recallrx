@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-18",
+  "expiry_dates": [
+    "07/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18101",
+  "local_id": "ARS/2023/18101",
+  "lots": [
+    "LC63278"
+  ],
+  "manufacturer": "LABORATORIO STADA, S.L.",
+  "medicine": "OMEPRAZOL STADA 40 mg CAPSULAS DURAS GASTRORRESISTENTES , 28 cápsulas (BLISTER)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318101.1_ARS202318101_OMEPRAZOL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "660281"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-18",
+  "raw": {
+    "document_reference": "ARS/2023/18101",
+    "title": "Retirada lot omeprazol stada 40 mg 28 caps."
+  },
+  "reason": "Resultat fora d’especificacions en el contingut de principi actiu.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318101.1_ARS202318101_OMEPRAZOL.pdf",
+  "warnings": []
+}

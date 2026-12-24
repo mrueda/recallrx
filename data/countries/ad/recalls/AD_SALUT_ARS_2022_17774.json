@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-03-31",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17774",
+  "local_id": "ARS/2022/17774",
+  "lots": [],
+  "manufacturer": "ASTELLAS PHARMA",
+  "medicine": "PHOSPHALUGEL suspension buvable en flacon - flacon de 250 g",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217774.1_ARS202217774_PHOSPHALUGEL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932462629"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-03-31",
+  "raw": {
+    "document_reference": "ARS/2022/17774",
+    "title": "Retirada lots phosphalugel suspensió 250g"
+  },
+  "reason": "Contingut en plom a la substància activa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217774.1_ARS202217774_PHOSPHALUGEL.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-07-30",
+  "expiry_dates": [
+    "05/2026",
+    "10/2027",
+    "03/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19240",
+  "local_id": "ARS/2025/19240",
+  "lots": [
+    "F0016",
+    "F0017",
+    "F0018"
+  ],
+  "manufacturer": "Centre Spécialités Pharmaceutiques",
+  "medicine": "Retirada lots ludiomil",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519240.ARS202519240_LUDIOMIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400931402336"
+    },
+    {
+      "system": "CIP",
+      "value": "3400932229130"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-07-30",
+  "raw": {
+    "document_reference": "ARS/2025/19240",
+    "title": "Retirada lots ludiomil"
+  },
+  "reason": "Detecció de la presència de la impuresa N-Nitroso-mapotriptilina en el producte final en una concentració superior a la permesa per les autoritats europees.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519240.ARS202519240_LUDIOMIL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-08-12",
+  "expiry_dates": [
+    "03/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19255",
+  "local_id": "ARS/2025/19255",
+  "lots": [
+    "4KLK23D"
+  ],
+  "manufacturer": "Opella Healthcare France",
+  "medicine": "Toplexil 0,33 mg/ml sans sucre, solution buvable édulcorée à l'acésulfame potassique",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519255.ARS202519255_TOPLEXIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937307628"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-08-12",
+  "raw": {
+    "document_reference": "ARS/2025/19255",
+    "title": "Retirada lot toplexil"
+  },
+  "reason": "Detecció d’etilenglicol en el producte acabat a nivells que superen els estàndards establerts per les autoritats europees. Aquest és l'únic paràmetre no conforme.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519255.ARS202519255_TOPLEXIL.pdf",
+  "warnings": []
+}

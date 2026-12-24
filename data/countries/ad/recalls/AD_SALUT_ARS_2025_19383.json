@@ -1,0 +1,46 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-12-10",
+  "expiry_dates": [
+    "31/07/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19383",
+  "local_id": "ARS/2025/19383",
+  "lots": [
+    "G250405CA",
+    "G250396CA",
+    "G250396CB"
+  ],
+  "manufacturer": "LABORATORIOS GEBRO PHARMA, S.A.",
+  "medicine": "Retirada lots metoject",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519383.ARS202519383_METOJECT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "673211"
+    },
+    {
+      "system": "CN",
+      "value": "681784"
+    },
+    {
+      "system": "CN",
+      "value": "673214"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-12-10",
+  "raw": {
+    "document_reference": "ARS/2025/19383",
+    "title": "Retirada lots metoject"
+  },
+  "reason": "Possible presència de xeringues defectuoses que afectin a la seva integritat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519383.ARS202519383_METOJECT.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

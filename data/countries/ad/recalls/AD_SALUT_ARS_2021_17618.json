@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-10-29",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17618",
+  "local_id": "ARS/2021/17618",
+  "lots": [],
+  "manufacturer": "CRISTERS",
+  "medicine": "Retirada lots losartan cristers",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117618.1_ARS202117618_LOSARTAN_CRISTERS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930119754"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939680507"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939680965"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930173992"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-10-29",
+  "raw": {
+    "document_reference": "ARS/2021/17618",
+    "title": "Retirada lots losartan cristers"
+  },
+  "reason": "Presència d’una impuresa a nivells superiors als acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117618.1_ARS202117618_LOSARTAN_CRISTERS.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

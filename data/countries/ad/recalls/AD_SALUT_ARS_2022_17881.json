@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-06-28",
+  "expiry_dates": [
+    "31/05/2025",
+    "31/10/2025"
+  ],
+  "id": "AD_SALUT_ARS_2022_17881",
+  "local_id": "ARS/2022/17881",
+  "lots": [
+    "R023",
+    "R032"
+  ],
+  "manufacturer": "KERN PHARMA, S.L.",
+  "medicine": "ALPRAZOLAM KERN PHARMA 1 mg COMPRIMIDOS EFG, 30 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217881.1_ARS202217881_ALPRAZOLAM_KERN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "716159"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-06-28",
+  "raw": {
+    "document_reference": "ARS/2022/17881",
+    "title": "Alprazolam kern pharma 1 mg"
+  },
+  "reason": "En els estudis d’estabilitat s’han detectat resultats fora de les especificacions en contingut.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217881.1_ARS202217881_ALPRAZOLAM_KERN.pdf",
+  "warnings": []
+}

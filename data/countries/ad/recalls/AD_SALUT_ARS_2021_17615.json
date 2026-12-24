@@ -1,0 +1,61 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-10-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17615",
+  "local_id": "ARS/2021/17615",
+  "lots": [],
+  "manufacturer": "SANDOZ",
+  "medicine": "Retirada lots losartan sandoz",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117615.1_ARS202117615_LOSARTAN_SANDOZ.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938876475"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939652931"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938771008"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938771695"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939274249"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939274829"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939273129"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939273648"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-10-28",
+  "raw": {
+    "document_reference": "ARS/2021/17615",
+    "title": "Retirada lots losartan sandoz"
+  },
+  "reason": "Detecció d’una impuresa a nivells per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117615.1_ARS202117615_LOSARTAN_SANDOZ.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

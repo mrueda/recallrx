@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-07-10",
+  "expiry_dates": [
+    "10/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19220",
+  "local_id": "ARS/2025/19220",
+  "lots": [
+    "5V86B"
+  ],
+  "manufacturer": "SANTEN PHARMACEUTICAL SPAIN, S.L.",
+  "medicine": "COSDUO 20 MG/ML + 5 MG/ML COLIRIO EN SOLUCION 1 frasco de 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519220.ARS202519220_COSDUO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "716318"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-07-10",
+  "raw": {
+    "document_reference": "ARS/2025/19220",
+    "title": "Retirada lot cosduo colirio"
+  },
+  "reason": "No es pot garantir la seva esterilitat degut a problemes de contaminació microbiològica en la planta de fabricació.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519220.ARS202519220_COSDUO.pdf",
+  "warnings": []
+}

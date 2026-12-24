@@ -1,0 +1,46 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-09-12",
+  "expiry_dates": [
+    "31/05/2025",
+    "30/06/2025",
+    "31/07/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18404",
+  "local_id": "ARS/2023/18404",
+  "lots": [
+    "23111",
+    "23123",
+    "23124",
+    "23129",
+    "23132",
+    "23135",
+    "23136",
+    "23141",
+    "23155",
+    "23162",
+    "23164"
+  ],
+  "manufacturer": "ITALFARMACO, S.A.",
+  "medicine": "FERPLEX 40 mg SOLUCION ORAL, 20 viales bebibles de 15 ml (CN: 776773)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318404.1_ARS202318404_FERPLEX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "776773"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-09-12",
+  "raw": {
+    "document_reference": "ARS/2023/18404",
+    "title": "Retirada lots ferplex 40"
+  },
+  "reason": "Detecció de resultats fora de les especificacions en el paràmetre TAMC.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318404.1_ARS202318404_FERPLEX.pdf",
+  "warnings": []
+}

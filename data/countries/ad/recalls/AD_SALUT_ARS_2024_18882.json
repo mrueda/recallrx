@@ -1,0 +1,50 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-10-02",
+  "expiry_dates": [
+    "31/05/2026",
+    "30/06/2026",
+    "31/10/2026",
+    "30/06/2027"
+  ],
+  "id": "AD_SALUT_ARS_2024_18882",
+  "local_id": "ARS/2024/18882",
+  "lots": [
+    "23201V",
+    "23202V",
+    "23204",
+    "23204A",
+    "23205",
+    "23205A",
+    "24201",
+    "24202"
+  ],
+  "manufacturer": "LABORATORIO REIG JOFRÉ, S.A.",
+  "medicine": "Retirada lots sugammadex",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418882.ARS202418882_SUGAMMADEX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "762458"
+    },
+    {
+      "system": "CN",
+      "value": "607630"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-10-02",
+  "raw": {
+    "document_reference": "ARS/2024/18882",
+    "title": "Retirada lots sugammadex"
+  },
+  "reason": "Resultats fora d’especificacions en la determinació de partícules visibles en dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418882.ARS202418882_SUGAMMADEX.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

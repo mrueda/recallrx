@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-01-31",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16888",
+  "local_id": "ARS/2020/16888",
+  "lots": [],
+  "manufacturer": "LEO PHARMA",
+  "medicine": "Retirada picato gel",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016888.1_ARS202016888_PICATO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "695321"
+    },
+    {
+      "system": "CN",
+      "value": "695320"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-01-31",
+  "raw": {
+    "document_reference": "ARS/2020/16888",
+    "title": "Retirada picato gel"
+  },
+  "reason": "Decisió de l‘Agència Europea dels Medicaments de suspendre a tota Europa, com a mesura de precaució, les autoritzacions de comercialització del medicament Picato a l’espera de les conclusions de la reavaluació del balanç benefici/risc del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016888.1_ARS202016888_PICATO.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

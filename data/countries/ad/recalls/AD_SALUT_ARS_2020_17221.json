@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-10-22",
+  "expiry_dates": [
+    "07/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17221",
+  "local_id": "ARS/2020/17221",
+  "lots": [
+    "20H1482"
+  ],
+  "manufacturer": "Guerbet France",
+  "medicine": "OPTIJECT 350 mg Iode/ml, solució injectable o per perfusió/100ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017221.1_ARS202017221_OPTIJECT.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934086649"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-22",
+  "raw": {
+    "document_reference": "ARS/2020/17221",
+    "title": "Retirada lot optiject 350 mg iode/ml 100 ml"
+  },
+  "reason": "Ús d’un motllo “antic” per la fabricació de les xeringues que pot provocar dificultat per connectar l’adaptador “linder-luer” a la punta luer de la xeringa precaregada durant la preparació de la injecció. També pot provocar una fuita del producte de contrast durant la purga o l’administració de la injecció.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017221.1_ARS202017221_OPTIJECT.pdf",
+  "warnings": []
+}

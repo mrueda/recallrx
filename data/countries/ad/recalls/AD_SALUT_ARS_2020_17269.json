@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-11-27",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17269",
+  "local_id": "ARS/2020/17269",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot glucose 5% macopharma 500 ml",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-11-27",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot glucose 5% macopharma 500 ml"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2020-11-27&data2=2020-11-27&_pagi_pg=1#ARS/2020/17269",
+  "warnings": [
+    "listing_only"
+  ]
+}

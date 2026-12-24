@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-01-20",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16877",
+  "local_id": "ARS/2020/16877",
+  "lots": [],
+  "manufacturer": "Fórmula magistral de la Farmàcia Aquilino Corral Aragón",
+  "medicine": "UROQUINASA 12.500 UI VIAL LIOFILIZADO, fórmula magistral",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016877.1_signat_ARS202016877_UROQUINASA_%281%29.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-01-20",
+  "raw": {
+    "document_reference": "ARS/2020/16877",
+    "title": "Retirada uroquinasa 12.500 ui vial (fm)"
+  },
+  "reason": "S’ha detectat la presència de contaminació microbiana en unitats analitzades d’aquesta fórmula magistral",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016877.1_signat_ARS202016877_UROQUINASA_%281%29.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

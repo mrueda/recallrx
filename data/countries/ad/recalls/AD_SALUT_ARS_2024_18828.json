@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-08-27",
+  "expiry_dates": [
+    "06/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18828",
+  "local_id": "ARS/2024/18828",
+  "lots": [
+    "5840021"
+  ],
+  "manufacturer": "Accord Healthcare France SAS",
+  "medicine": "PELGRAZ 6 mg, solution injectable en seringue préremplie",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418828.ARS202418828_PELGRAZ.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930157640"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-08-27",
+  "raw": {
+    "document_reference": "ARS/2024/18828",
+    "title": "Retirada lot pelgraz 6 mg - solution injecta"
+  },
+  "reason": "Detecció del prospecte en txec en lloc del prospecte en francès en alguns envasos destinats al mercat francès.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418828.ARS202418828_PELGRAZ.pdf",
+  "warnings": []
+}

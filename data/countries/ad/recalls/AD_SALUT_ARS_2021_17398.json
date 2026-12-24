@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-04-19",
+  "expiry_dates": [
+    "05/2021",
+    "09/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17398",
+  "local_id": "ARS/2021/17398",
+  "lots": [
+    "2288600",
+    "2319320"
+  ],
+  "manufacturer": "MAJORELLE",
+  "medicine": "OPTIMIZETTE 75 microgrammes, comprimé pelliculé, 3 plaquettes de 28 comprimés",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117398.1_ARS202117398_OPTIMIZETTE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400927406980"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-04-19",
+  "raw": {
+    "document_reference": "ARS/2021/17398",
+    "title": "Retirada lots optimizette 75 micrograms"
+  },
+  "reason": "Resultats fora de les especificacions en els estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117398.1_ARS202117398_OPTIMIZETTE.pdf",
+  "warnings": []
+}

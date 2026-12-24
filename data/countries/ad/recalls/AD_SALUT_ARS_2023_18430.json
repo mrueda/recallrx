@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-10-04",
+  "expiry_dates": [
+    "12/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18430",
+  "local_id": "ARS/2023/18430",
+  "lots": [
+    "A0438A01"
+  ],
+  "manufacturer": "Laboratoire Aguettant",
+  "medicine": "Atropine (sulfate) Aguettant 0,50 mg/1ml, solution injectable (en boite de 10 ampoules de 1ml)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318430.ARS202318430_ATROPINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937013642"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-10-04",
+  "raw": {
+    "document_reference": "ARS/2023/18430",
+    "title": "Retirada lot atropine (sulfate)"
+  },
+  "reason": "Detecció de la presència d’un vial de 1 ml de l’especialitat morphine (chlorhydrate) 10 mg/ml, solution injectable. La morfina no s’hauria de trobar en l’envàs de l’atropina. El contingut dels vials correspon a l’etiquetat. L’ampolla de morfina es pot identificar mitjançant l’etiqueta i la presència d’una banda negra en el coll de l’ampolla.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318430.ARS202318430_ATROPINE.pdf",
+  "warnings": []
+}

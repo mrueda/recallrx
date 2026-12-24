@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-01-20",
+  "expiry_dates": [
+    "06/2023",
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17704",
+  "local_id": "ARS/2022/17704",
+  "lots": [
+    "028396",
+    "028428",
+    "028603",
+    "028604",
+    "028605",
+    "028676"
+  ],
+  "manufacturer": "OPELLA HEALTHCARE FRANCE",
+  "medicine": "PHOSPHALUGEL, suspension buvable en sachet dose (CIP 34009 321 975 6 9)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217704.1_ARS202217704_PHOSPHALUGEL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932197569"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-01-20",
+  "raw": {
+    "document_reference": "ARS/2022/17704",
+    "title": "Retirada lots phosphalugel sobres"
+  },
+  "reason": "Contingut en plom a la substància activa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217704.1_ARS202217704_PHOSPHALUGEL.pdf",
+  "warnings": []
+}

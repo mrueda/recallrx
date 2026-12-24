@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-11-11",
+  "expiry_dates": [
+    "05/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19773",
+  "local_id": "ARS/2026/19773",
+  "lots": [
+    "L49511"
+  ],
+  "manufacturer": "Centre Spécialités Pharmaceutiques",
+  "medicine": "FUCITHALMIC 1 POUR CENT GEL OPHTALMIQUE",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619773.ARS202519773_FUCITHALMIC.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933191337"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-11-11",
+  "raw": {
+    "document_reference": "ARS/2026/19773",
+    "title": "Retirada lot fucithalmic 1 pour cent gel opht"
+  },
+  "reason": "Detecció de resultats no conformes observats durant una prova de simulació de procés asèptic, la qual cosa no permet descartar un risc de contaminació microbiològica del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619773.ARS202519773_FUCITHALMIC.pdf",
+  "warnings": []
+}

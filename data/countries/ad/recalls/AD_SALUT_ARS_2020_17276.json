@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-11-30",
+  "expiry_dates": [
+    "03/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17276",
+  "local_id": "ARS/2020/17276",
+  "lots": [
+    "DM0059"
+  ],
+  "manufacturer": "SANOFI-AVENTIS FRANCE",
+  "medicine": "MICROPAKINE L.P. 500 mg, grànuls d’alliberament sostingut 30 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017276.1_ARS202017276_MICROPAKINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936551381"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-11-30",
+  "raw": {
+    "document_reference": "ARS/2020/17276",
+    "title": "Retirada lot micropakine l.p 500 mg 30 sobres"
+  },
+  "reason": "Detecció de sobres buits i sobres emplenats doblement en alguns envasos.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017276.1_ARS202017276_MICROPAKINE.pdf",
+  "warnings": []
+}

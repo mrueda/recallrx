@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-12-07",
+  "expiry_dates": [
+    "02/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_18066",
+  "local_id": "ARS/2022/18066",
+  "lots": [
+    "2CRL04B"
+  ],
+  "manufacturer": "LABORATOIRES CRISTERS",
+  "medicine": "Amoxicilline/Acide Clavulanique Cristers 100 mg/12,5 mg par ml Enfants, poudre pour suspension buvable en flacon",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218066.1_ARS202218066_AMOXICILLINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937595308"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-12-07",
+  "raw": {
+    "document_reference": "ARS/2022/18066",
+    "title": "Retirada lot amoxicilline/acide"
+  },
+  "reason": "Detecció d’una coloració groga/taronja de la suspensió després de la reconstitució d’alguns flascons. Aquesta coloració, detectable a ull nu, correspon a una degradació de l’àcid clavulànic.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218066.1_ARS202218066_AMOXICILLINE.pdf",
+  "warnings": []
+}

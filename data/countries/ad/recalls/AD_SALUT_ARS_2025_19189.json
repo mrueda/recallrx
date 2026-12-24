@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-06-25",
+  "expiry_dates": [
+    "03/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19189",
+  "local_id": "ARS/2025/19189",
+  "lots": [
+    "3D009AA11",
+    "3D009AA21"
+  ],
+  "manufacturer": "Alloga France",
+  "medicine": "Retirada lots kimmtrak 100 mcg/0 - 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519189.ARS202519189_KIMMTRAK.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400955089162"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-06-25",
+  "raw": {
+    "document_reference": "ARS/2025/19189",
+    "title": "Retirada lots kimmtrak 100 mcg/0 - 5 ml"
+  },
+  "reason": "Resultats no conformes als estudis d’estabilitat pel que fa al potencial d’activitat cel·lular.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519189.ARS202519189_KIMMTRAK.pdf",
+  "warnings": []
+}

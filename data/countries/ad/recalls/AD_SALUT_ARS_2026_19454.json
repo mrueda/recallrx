@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-02-12",
+  "expiry_dates": [
+    "04/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19454",
+  "local_id": "ARS/2026/19454",
+  "lots": [
+    "H0125"
+  ],
+  "manufacturer": "SUBSTIPHARM",
+  "medicine": "BIFONAZOLE SUBSTIPHARM 1 %, crème",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619454.ARS202519454_BIFONAZOLE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930304488"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-02-12",
+  "raw": {
+    "document_reference": "ARS/2025/19454",
+    "title": "Retirada lot bifonazole substipharm 1 % - cr"
+  },
+  "reason": "Contingut de bifonazole i d’alcohol benzílic en quantitats inferiors als límits establerts per al producte acabat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619454.ARS202519454_BIFONAZOLE.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

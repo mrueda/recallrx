@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-12-23",
+  "expiry_dates": [
+    "06/2027",
+    "09/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19840",
+  "local_id": "ARS/2026/19840",
+  "lots": [
+    "M009",
+    "M010"
+  ],
+  "manufacturer": "Mitem Pharma",
+  "medicine": "FLUDROCORTISONE ACETLAB 50 µg Cpr séc Plq/60",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619840.ARS202619840_FLUDROCORTISONE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930291795"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-12-23",
+  "raw": {
+    "document_reference": "ARS/2026/19840",
+    "title": "Retirada lots fludrocortisone"
+  },
+  "reason": "Detecció d’un defecte d’estanqueïtat en alguns blisters, fet que podria alterar la qualitat dels comprimits durant la conservació.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619840.ARS202619840_FLUDROCORTISONE.pdf",
+  "warnings": []
+}

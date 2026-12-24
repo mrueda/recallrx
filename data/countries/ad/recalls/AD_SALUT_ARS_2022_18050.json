@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-11-25",
+  "expiry_dates": [
+    "07/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_18050",
+  "local_id": "ARS/2022/18050",
+  "lots": [
+    "RLCN0221A",
+    "RLCN0221B"
+  ],
+  "manufacturer": "ACCORD HEALTHCARE FRANCE",
+  "medicine": "Retirada lots lenalidomide accord 2 - 5mg cap",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218050.1_ARS202218050_LENALIDOMIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930217207"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930217214"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-11-25",
+  "raw": {
+    "document_reference": "ARS/2022/18050",
+    "title": "Retirada lots lenalidomide accord 2 - 5mg cap"
+  },
+  "reason": "Detecció d’una no conformitat a l’estudi d’uniformitat del contingut, que reflecteix una falta d'homogeneïtat en el contingut de substància activa de determinades càpsules d'aquests lots.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218050.1_ARS202218050_LENALIDOMIDE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

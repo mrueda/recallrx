@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-07-27",
+  "expiry_dates": [
+    "04/2027",
+    "06/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19639",
+  "local_id": "ARS/2026/19639",
+  "lots": [
+    "M405432",
+    "M409124"
+  ],
+  "manufacturer": "Zydus France",
+  "medicine": "DULOXÉTINE ZYDUS 30 mg, gélule gastro-résistante",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619639.ARS202619639_DULOXETINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930176344"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-27",
+  "raw": {
+    "document_reference": "ARS/2026/19639",
+    "title": "Retirada lots duloxetine zydus 30 mg càpsules"
+  },
+  "reason": "Presència d’una impuresa a nivells superiors al límit acceptat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619639.ARS202619639_DULOXETINE.pdf",
+  "warnings": []
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-05-08",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17036",
+  "local_id": "ARS/2020/17036",
+  "lots": [],
+  "manufacturer": "MEDICHEM, S.A..",
+  "medicine": "CLORHEXIDINA DIGLUCONATO 20% SOLUCIÓN",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017036.1_signat_ARS202017036_CLORHEXIDINA_DIGLUCONATO.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-05-08",
+  "raw": {
+    "document_reference": "ARS/2020/17036",
+    "title": "Retirada lots clorhexidina digluconato 20%"
+  },
+  "reason": "S'ha detectat contaminació microbiana (Serratia marcescens) en alguns lots de l'esmentat principi actiu i en la línia de fabricació. Es considera que tots els lots fabricats des del 27 d'agost de 2019 fins el 20 de març de 2020 poden estar potencialment afectats per aquesta contaminació.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017036.1_signat_ARS202017036_CLORHEXIDINA_DIGLUCONATO.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

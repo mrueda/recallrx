@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-10-19",
+  "expiry_dates": [
+    "02/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19737",
+  "local_id": "ARS/2026/19737",
+  "lots": [
+    "Y1676"
+  ],
+  "manufacturer": "MERCK, S.L.",
+  "medicine": "CAMPRAL 333 mg COMPRIMIDOS RECUBIERTOS, 84 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619737.ARS202619737_CAMPRAL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "677732"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-10-19",
+  "raw": {
+    "document_reference": "ARS/2026/19737",
+    "title": "Retirada lot campral"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en l’assaig de dissolució, detectat durant els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619737.ARS202619737_CAMPRAL.pdf",
+  "warnings": []
+}

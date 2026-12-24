@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-02-23",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17359",
+  "local_id": "ARS/2021/17359",
+  "lots": [],
+  "manufacturer": "AIR LIQUIDE SANTE FRANCE",
+  "medicine": "OXYGÈNE MÉDICINAL Air Liquide Sante France 200 bar",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117359.1_ARS202017359_OXIGEN_MEDICAL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934351648"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-02-23",
+  "raw": {
+    "document_reference": "ARS/2021/17359",
+    "title": "Retirada lots oxygène médicinal air liquide"
+  },
+  "reason": "Detecció d’un defecte en un lot d’aixetes Compact G2",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117359.1_ARS202017359_OXIGEN_MEDICAL.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-06-28",
+  "expiry_dates": [
+    "31/10/2025"
+  ],
+  "id": "AD_SALUT_ARS_2022_17883",
+  "local_id": "ARS/2022/17883",
+  "lots": [
+    "R027",
+    "R034"
+  ],
+  "manufacturer": "LABORATORIO STADA, S.L.",
+  "medicine": "ALPRAZOLAM STADA PHARMA 1 mg COMPRIMIDOS EFG, 30 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217883.1_ARS202217883_ALPRAZOLAM_STADA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "655282"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-06-28",
+  "raw": {
+    "document_reference": "ARS/2022/17883",
+    "title": "Alprazolam stada 1 mg"
+  },
+  "reason": "En els estudis d’estabilitat s’han detectat resultats fora de les especificacions en contingut.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217883.1_ARS202217883_ALPRAZOLAM_STADA.pdf",
+  "warnings": []
+}

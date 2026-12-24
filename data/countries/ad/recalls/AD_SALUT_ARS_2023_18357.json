@@ -1,0 +1,65 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-07-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18357",
+  "local_id": "ARS/2023/18357",
+  "lots": [],
+  "manufacturer": "B. BRAUN MEDICAL, S.A",
+  "medicine": "Retirada lots medicaments b. braun medical",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318357.1_ARS202318357_MED_B_BRAUN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "617712"
+    },
+    {
+      "system": "CN",
+      "value": "618249"
+    },
+    {
+      "system": "CN",
+      "value": "857359"
+    },
+    {
+      "system": "CN",
+      "value": "623025"
+    },
+    {
+      "system": "CN",
+      "value": "617308"
+    },
+    {
+      "system": "CN",
+      "value": "620252"
+    },
+    {
+      "system": "CN",
+      "value": "636662"
+    },
+    {
+      "system": "CN",
+      "value": "606813"
+    },
+    {
+      "system": "CN",
+      "value": "643494"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-07-28",
+  "raw": {
+    "document_reference": "ARS/2023/18357",
+    "title": "Retirada lots medicaments b. braun medical"
+  },
+  "reason": "Contaminació creuada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318357.1_ARS202318357_MED_B_BRAUN.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

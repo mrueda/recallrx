@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-12-13",
+  "expiry_dates": [
+    "05/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17677",
+  "local_id": "ARS/2021/17677",
+  "lots": [
+    "CAVG"
+  ],
+  "manufacturer": "Aspen France",
+  "medicine": "NAROPEINE 2 MG/ML, solution injectable en ampoule - 5 ampoules de 10 ml AMM: 3400955991779",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117677.1_ARS202117677_NAROPEINE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-12-13",
+  "raw": {
+    "document_reference": "ARS/2021/17677",
+    "title": "Retirada lot naropeine 2 mg/ml 5 ampul·les"
+  },
+  "reason": "Detecció en un blister de Naropeine 2 mg/ml, solution injectable (lot CAVG), d’una ampul·la etiquetada en xinès i que indicava una concentració de 75 mg/10 ml.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117677.1_ARS202117677_NAROPEINE.pdf",
+  "warnings": []
+}

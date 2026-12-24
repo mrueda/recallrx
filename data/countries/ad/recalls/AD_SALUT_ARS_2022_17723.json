@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-03",
+  "expiry_dates": [
+    "05/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_17723",
+  "local_id": "ARS/2022/17723",
+  "lots": [
+    "210521A"
+  ],
+  "manufacturer": "MYLAN MEDICAL SAS",
+  "medicine": "GEL RECTOPANBILINE, gel rectal",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217723.1_ARS202217723_RECTOPANBILINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930898741"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-03",
+  "raw": {
+    "document_reference": "ARS/2022/17723",
+    "title": "Retirada lot rectopanbiline gel rectal"
+  },
+  "reason": "Informació errònia al codi datamatrix, que reenvia a un altre producte",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217723.1_ARS202217723_RECTOPANBILINE.pdf",
+  "warnings": []
+}

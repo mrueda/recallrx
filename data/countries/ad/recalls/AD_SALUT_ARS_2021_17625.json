@@ -1,0 +1,107 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-03",
+  "expiry_dates": [
+    "04/2022",
+    "11/2023",
+    "09/2022",
+    "02/2024",
+    "07/2022",
+    "08/2023",
+    "10/2022",
+    "05/2022",
+    "11/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17625",
+  "local_id": "ARS/2021/17625",
+  "lots": [
+    "OL5019002-B",
+    "ADW5020014A",
+    "OL5019001-A",
+    "OL5019012-A",
+    "ADW5021006A",
+    "OL1019007-C",
+    "OL1019020-F",
+    "OL1019025-B",
+    "ADW1020004B",
+    "ADW1020005A",
+    "ADW1020014C",
+    "ADW1021028B",
+    "OL1019001-A",
+    "OL1019025-A",
+    "OL1019031-A",
+    "ADW1021029A",
+    "OI5019004-A",
+    "OI5019006-B",
+    "AEN5021005A",
+    "OI5019006-A",
+    "OH1019005-A",
+    "OH1019010-A",
+    "OH1019005-B",
+    "OI1019006-A",
+    "OI1019004-F",
+    "OI1019001-E",
+    "OI1019005-A",
+    "OI1019005-D"
+  ],
+  "manufacturer": "Arrow génériques",
+  "medicine": "Retirada lots losartan arrow lab",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117625.1_ARS202117625_LOSARTAN_ARROW.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930159064"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930159071"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930159040"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930159057"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921871845"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921872217"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921872965"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921873337"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921873856"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921874396"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-03",
+  "raw": {
+    "document_reference": "ARS/2021/17625",
+    "title": "Retirada lots losartan arrow lab"
+  },
+  "reason": "Presència d’una impuresa a nivells per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117625.1_ARS202117625_LOSARTAN_ARROW.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

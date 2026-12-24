@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-03-13",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16956",
+  "local_id": "ARS/2020/16956",
+  "lots": [],
+  "manufacturer": "TECSOLPAR",
+  "medicine": "Retirada lots cloruro sódico 0 - 9% tecsolpar",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016956.1_ARS202016956_clorur_sodic.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "602744"
+    },
+    {
+      "system": "CN",
+      "value": "602743"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-03-13",
+  "raw": {
+    "document_reference": "ARS/2020/16956",
+    "title": "Retirada lots cloruro sódico 0 - 9% tecsolpar"
+  },
+  "reason": "No es pot garantir l’esterilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016956.1_ARS202016956_clorur_sodic.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

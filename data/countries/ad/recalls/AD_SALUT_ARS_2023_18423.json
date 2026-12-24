@@ -1,0 +1,38 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-09-28",
+  "expiry_dates": [
+    "05/2025",
+    "12/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18423",
+  "local_id": "ARS/2023/18423",
+  "lots": [
+    "237T02",
+    "237T03",
+    "237T04",
+    "238V01"
+  ],
+  "manufacturer": "Laboratoires Grünenthal",
+  "medicine": "Naprosyne 1000 mg, comprimés, boîte de 8.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318423.1_ARS202318423_NAPROSYNE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933449933"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-09-28",
+  "raw": {
+    "document_reference": "ARS/2023/18423",
+    "title": "Retirada lots naprosyne"
+  },
+  "reason": "Detecció d’una errada de transcripció en Braille de la dosi sobre el condicionament secundari, es menciona “500 mg” en lloc de “1000 mg”. La informació impresa en l’embalatge secundari compleix amb la normativa, únicament la codificació Braille és incorrecta. Aquest error podria exposar als pacients invidents o amb alguna discapacitat visual a una sobredosi.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318423.1_ARS202318423_NAPROSYNE.pdf",
+  "warnings": []
+}

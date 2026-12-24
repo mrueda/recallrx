@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-04-10",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19100",
+  "local_id": "ARS/2025/19100",
+  "lots": [],
+  "manufacturer": "QUALIX PHARMA, S.L.",
+  "medicine": "DICLOFENACO ABAMED 1 MG/ML COLIRIO EN SOLUCION EN ENVASE UNIDOSIS 30 envases de 0,3 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519100.ARS202519100_DICLOFENACO_COL%B7LIRI.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "698029"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-04-10",
+  "raw": {
+    "document_reference": "ARS/2025/19100",
+    "title": "Retirada lot diclofenac"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig d’esterilitat durant els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519100.ARS202519100_DICLOFENACO_COL%B7LIRI.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

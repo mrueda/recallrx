@@ -1,0 +1,33 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-02-07",
+  "expiry_dates": [
+    "30/07/2023",
+    "31/08/2025",
+    "11/11/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18130",
+  "local_id": "ARS/2023/18130",
+  "lots": [
+    "281309",
+    "318758",
+    "323341"
+  ],
+  "manufacturer": "LABORATOIRES INRESA",
+  "medicine": "Pyridostigmine bromure (matèria primera d’ús farmacèutic)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318130.1_ARS202318130_PYRIDOSTIGMINE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2023-02-07",
+  "raw": {
+    "document_reference": "ARS/2023/18130",
+    "title": "Retirada lots pyridostigmine 25 g i 5 g"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions (pèrdua en l’assecat) durant el control analític del producte.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318130.1_ARS202318130_PYRIDOSTIGMINE.pdf",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-18",
+  "expiry_dates": [
+    "08/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17744",
+  "local_id": "ARS/2022/17744",
+  "lots": [
+    "LIS3P00"
+  ],
+  "manufacturer": "Janssen-Cilag",
+  "medicine": "DARZALEX 1 800 mg solution injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217744.1_ARS202217744_DARZALEX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930212202"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-18",
+  "raw": {
+    "document_reference": "ARS/2022/17744",
+    "title": "Retirada lot darzalex 1 800 mg solució inject"
+  },
+  "reason": "Detecció d’un contingut atípic en metionina en un test de caracterització realitzada al principi actiu",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217744.1_ARS202217744_DARZALEX.pdf",
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-07-20",
+  "expiry_dates": [
+    "01/2025",
+    "10/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18346",
+  "local_id": "ARS/2023/18346",
+  "lots": [
+    "M200531",
+    "M113282"
+  ],
+  "manufacturer": "ZYDUS FRANCE",
+  "medicine": "Fluoxetine Zydus 20 mg, gélule – boite de 14",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318346.1_ARS202318346_FLUOXETINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935825117"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-07-20",
+  "raw": {
+    "document_reference": "ARS/2023/18346",
+    "title": "Retirada de lots de fluoxetina 20 mg"
+  },
+  "reason": "Detecció, en els estudis d’estabilitat, de la presència d’una impuresa en taxes superiors als límits acceptables.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318346.1_ARS202318346_FLUOXETINE.pdf",
+  "warnings": []
+}

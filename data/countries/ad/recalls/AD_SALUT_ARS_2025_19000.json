@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-01-23",
+  "expiry_dates": [
+    "07/2029"
+  ],
+  "id": "AD_SALUT_ARS_2025_19000",
+  "local_id": "ARS/2025/19000",
+  "lots": [
+    "CX281"
+  ],
+  "manufacturer": "LEHNING",
+  "medicine": "GELSEMIUM COMPLEXE n°70, solution buvable en gouttes",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519000.ARS202519000_GELSEMIUM.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930163832"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-01-23",
+  "raw": {
+    "document_reference": "ARS/2025/19000",
+    "title": "Retirada lots gelsemium complexe núm. 70 - g"
+  },
+  "reason": "Detecció d’un error a l’etiquetatge d’alguns flascons d’aquest lot, que presenten l’etiqueta d’una altra especialitat (BIOCARDE, solution buvabe). L’error només afecta a l’etiqueta. El contingut dels flascons correspon a Gelsemium Complexe n°70.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519000.ARS202519000_GELSEMIUM.pdf",
+  "warnings": []
+}

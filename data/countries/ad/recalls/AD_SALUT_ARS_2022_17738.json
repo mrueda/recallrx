@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-14",
+  "expiry_dates": [
+    "02/2022",
+    "04/2022",
+    "05/2022",
+    "08/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17738",
+  "local_id": "ARS/2022/17738",
+  "lots": [
+    "2690768",
+    "2696268",
+    "2704651",
+    "2710612"
+  ],
+  "manufacturer": "Lundbeck SAS",
+  "medicine": "FLUANXOL 4 POUR CENT, solution buvable, gouttes, flacon de 10 ml,",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217738.1_ARS202217738_FLUANXOL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400931655527"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-14",
+  "raw": {
+    "document_reference": "ARS/2022/17738",
+    "title": "Retirada lots fluanxol 4 % gotes"
+  },
+  "reason": "Canvi en el sistema de dosificació (xeringa dosificadora). Una xeringa d’1,25 ml graduada de 5 a 50 mg, substitueix la xeringa antiga d’1,5 ml graduada de 5 a 60 mg. Aquesta retirada té com a objectiu que les dos xeringues no coexisteixin al mercat, per tal d’evitar possibles errors de medicació",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217738.1_ARS202217738_FLUANXOL.pdf",
+  "warnings": []
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-10-14",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17203",
+  "local_id": "ARS/2020/17203",
+  "lots": [],
+  "manufacturer": "MEDICHEM S.A.",
+  "medicine": "CLORHEXIDINA DIGLUCONATO 20% SOLUCIÓ Principi actiu",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017203.1_ARS202017203_CLORHEXIDINA.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-10-14",
+  "raw": {
+    "document_reference": "ARS/2020/17203",
+    "title": "Retirada lots clorhexidina digluconat 20%"
+  },
+  "reason": "Canvi en la coloració de la solució en alguns lots",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017203.1_ARS202017203_CLORHEXIDINA.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

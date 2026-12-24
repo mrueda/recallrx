@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-08-22",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18819",
+  "local_id": "ARS/2024/18819",
+  "lots": [],
+  "manufacturer": "Laboratoires Bayer Healthcare",
+  "medicine": "Progesterone Retard Pharlon 500 mg/2 ml, solution injectable IM en ampoule, boite de 3 ampoules de 2 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418819.ARS202418819_PROGESTERONE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930865972"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-08-22",
+  "raw": {
+    "document_reference": "ARS/2024/18819",
+    "title": "Retirada lots progesterone"
+  },
+  "reason": "Aquesta decisió es pren en el marc d'un procediment d'arbitratge europeu, que obliga els Estats membres a suspendre les autoritzacions de comercialització d’especialitats que contenen caproat d'hidroxiprogesterona. Considerant que, l’avaluació final de totes les dades disponibles, la relació entre els beneficis i els riscos per a la salut dels pacients és desfavorable.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418819.ARS202418819_PROGESTERONE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

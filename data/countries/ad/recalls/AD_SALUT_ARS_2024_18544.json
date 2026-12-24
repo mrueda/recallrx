@@ -1,0 +1,43 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-01-23",
+  "expiry_dates": [
+    "05/2026",
+    "06/2026",
+    "11/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18544",
+  "local_id": "ARS/2024/18544",
+  "lots": [
+    "23503V",
+    "23504",
+    "23504A",
+    "23505",
+    "23505A",
+    "23506",
+    "23507",
+    "23508"
+  ],
+  "manufacturer": "LABORATORIO REIG JOFRÉ, S.A.",
+  "medicine": "SUGAMMADEX SALA 100 MG/ML SOLUCION INYECTABLE EFG, 10 viales de 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418544.ARS202418544_SUGAMMADEX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "607631"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-01-23",
+  "raw": {
+    "document_reference": "ARS/2024/18544",
+    "title": "Retirada lots sugammadex sala 100mg/ml 10 via"
+  },
+  "reason": "Resultat fora d’especificacions en la determinació de partícules visibles en dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418544.ARS202418544_SUGAMMADEX.pdf",
+  "warnings": []
+}

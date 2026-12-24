@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-06-01",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17847",
+  "local_id": "ARS/2022/17847",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot losartan / hctz bgr 100 mg/25 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217847.1_ARS202217847_LOSARTAN_HCTZ_BGR_-_ARS202217847_LOSARTAN_HCTZ_BGR.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-06-01",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot losartan / hctz bgr 100 mg/25 mg"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217847.1_ARS202217847_LOSARTAN_HCTZ_BGR_-_ARS202217847_LOSARTAN_HCTZ_BGR.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

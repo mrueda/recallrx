@@ -1,0 +1,28 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-07-03",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18323",
+  "local_id": "ARS/2023/18323",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot dacarbazina medac",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2023-07-03",
+  "raw": {
+    "document_reference": "ARS/2023/18322",
+    "title": "Retirada lot dacarbazina medac"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2023-07-03&data2=2023-07-03&_pagi_pg=1#ARS/2023/18323",
+  "warnings": [
+    "reference_mismatch",
+    "listing_only"
+  ]
+}

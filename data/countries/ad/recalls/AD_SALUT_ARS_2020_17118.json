@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-29",
+  "expiry_dates": [
+    "05/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17118",
+  "local_id": "ARS/2020/17118",
+  "lots": [
+    "LN1U217",
+    "LN1U220"
+  ],
+  "manufacturer": "BAYER HISPANIA, SL",
+  "medicine": "SUPRADYN ACTIVO 30 comprimidos efervescentes",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017118.1_ARS202017118_SUPRADYN.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-29",
+  "raw": {
+    "document_reference": "ARS/2020/17118",
+    "title": "Retirada lots supradyn activo"
+  },
+  "reason": "S’han detectat nivells de iode per sobre del que indica a la seva composició.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017118.1_ARS202017118_SUPRADYN.pdf",
+  "warnings": []
+}

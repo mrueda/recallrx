@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-09-26",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17982",
+  "local_id": "ARS/2022/17982",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots voriconazol 200 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217982.1_ARS202217982__VORICONAZOL.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-09-26",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lots voriconazol 200 mg"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217982.1_ARS202217982__VORICONAZOL.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

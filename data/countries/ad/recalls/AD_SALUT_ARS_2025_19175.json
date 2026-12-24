@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-06-13",
+  "expiry_dates": [
+    "03/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19175",
+  "local_id": "ARS/2025/19175",
+  "lots": [
+    "3D009AA12"
+  ],
+  "manufacturer": "EUROMED PHARMA SPAIN, SL",
+  "medicine": "KIMMTRAK 100 MICROGRAMOS/0,5 ML CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial de 0,5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519175.ARS202519175_KIMMTRAK.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "759433"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-06-13",
+  "raw": {
+    "document_reference": "ARS/2025/19175",
+    "title": "Retirada lot kimmtrak 100 mcg/0 - 5 ml soluci"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig de potència, detectat en estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519175.ARS202519175_KIMMTRAK.pdf",
+  "warnings": []
+}

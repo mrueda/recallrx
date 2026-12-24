@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-01-15",
+  "expiry_dates": [
+    "04/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19418",
+  "local_id": "ARS/2026/19418",
+  "lots": [
+    "E05247"
+  ],
+  "manufacturer": "Laboratoire Pierre Fabre Médicament",
+  "medicine": "Antalcalm 140 mg, emplâtre médicamenteux",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619418.ARS202619418_ANTALCALM.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-01-15",
+  "raw": {
+    "document_reference": "ARS/2026/19418",
+    "title": "Retirada lot antalcalm 140 mg"
+  },
+  "reason": "Detecció d’una falta d’adhesivitat en els apòsits medicamentosos que podria fer que el producte no fos utilitzable. S’indica que no hi ha cap risc pel pacient.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619418.ARS202619418_ANTALCALM.pdf",
+  "warnings": []
+}

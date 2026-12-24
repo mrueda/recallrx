@@ -1,0 +1,77 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-02-03",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17722",
+  "local_id": "ARS/2022/17722",
+  "lots": [],
+  "manufacturer": "Arrow Génériques, Biogaran, EG Labo, Mylan SAS (Viatris Santé), Sandoz,",
+  "medicine": "Retirada lots nomegestrol i clormadinona",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217722.1_ARS202217722_nomegestrol_clormadinona.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938691870"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938173451"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938172799"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936647527"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939016207"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936561847"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936526310"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936557246"
+    },
+    {
+      "system": "CIP",
+      "value": "3400932661121"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936647466"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936327986"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936453708"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-03",
+  "raw": {
+    "document_reference": "ARS/2022/17722",
+    "title": "Retirada lots nomegestrol i clormadinona"
+  },
+  "reason": "Modificació del prospecte i de les condicions de prescripció i dispensació indicades a l’etiquetatge.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217722.1_ARS202217722_nomegestrol_clormadinona.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

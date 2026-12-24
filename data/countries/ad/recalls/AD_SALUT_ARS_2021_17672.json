@@ -1,0 +1,59 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-12-09",
+  "expiry_dates": [
+    "04/2023",
+    "03/2022",
+    "05/2022",
+    "06/2022",
+    "09/2022",
+    "02/2023",
+    "04/2022",
+    "12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17672",
+  "local_id": "ARS/2021/17672",
+  "lots": [
+    "P02964",
+    "P02229",
+    "P02458",
+    "P02459",
+    "P02489",
+    "P02582",
+    "P02847",
+    "P02907",
+    "P02984",
+    "P02314",
+    "P02412",
+    "P02712"
+  ],
+  "manufacturer": "Eumedica",
+  "medicine": "Retirada lots actosolv solució injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117672.1_ARS202117672_ACTOSOLV.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400956510672"
+    },
+    {
+      "system": "CIP",
+      "value": "3400956510733"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-12-09",
+  "raw": {
+    "document_reference": "ARS/2020/17672",
+    "title": "Retirada lots actosolv solució injectable"
+  },
+  "reason": "Presència de partícules visibles en alguns envasos.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117672.1_ARS202117672_ACTOSOLV.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

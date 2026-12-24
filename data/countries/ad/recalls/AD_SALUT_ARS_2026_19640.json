@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-07-29",
+  "expiry_dates": [
+    "09/2027",
+    "07/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19640",
+  "local_id": "ARS/2026/19640",
+  "lots": [
+    "454702",
+    "472732"
+  ],
+  "manufacturer": "Norgine SAS",
+  "medicine": "MOVICOL, poudre pour solution buvable en sachet",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619640.ARS202619640_MOVICOL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934001024"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-29",
+  "raw": {
+    "document_reference": "ARS/2026/19640",
+    "title": "Retirada lots movicol sobres"
+  },
+  "reason": "Detecció de sobres que no contenen electròlits",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619640.ARS202619640_MOVICOL.pdf",
+  "warnings": []
+}

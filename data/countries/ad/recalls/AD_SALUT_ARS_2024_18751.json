@@ -1,0 +1,51 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-07-04",
+  "expiry_dates": [
+    "07/2024",
+    "02/2025",
+    "09/2024"
+  ],
+  "id": "AD_SALUT_ARS_2024_18751",
+  "local_id": "ARS/2024/18751",
+  "lots": [
+    "30A0039C",
+    "30B0021A",
+    "30A0039A",
+    "30A0075A",
+    "TL462FCE22001",
+    "TL462FCE22002"
+  ],
+  "manufacturer": "Laboratoire Almus France",
+  "medicine": "Retirada lots genèrics almus france",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418751.ARS202418751_ALMUS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930160893"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930184684"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930176870"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-04",
+  "raw": {
+    "document_reference": "ARS/2024/18751",
+    "title": "Retirada lots genèrics almus france"
+  },
+  "reason": "Decisió de suspensió de l’autorització de comercialització d’aquesta especialitat, a causa d’una reavaluació europea que va concloure l’absència de demostració de bioequivalència entre aquesta especialitat genèrica i la de referència",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418751.ARS202418751_ALMUS.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

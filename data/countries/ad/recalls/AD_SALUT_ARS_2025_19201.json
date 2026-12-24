@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-06-30",
+  "expiry_dates": [
+    "05/2026",
+    "10/2027",
+    "03/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19201",
+  "local_id": "ARS/2025/19201",
+  "lots": [
+    "F0016",
+    "F0017",
+    "F0018"
+  ],
+  "manufacturer": "FERRER INTERNACIONAL, S.A",
+  "medicine": "Retirada lots ludiomil comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519201.ARS202519201_LUDIOMIL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "782409"
+    },
+    {
+      "system": "CN",
+      "value": "991240"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-06-30",
+  "raw": {
+    "document_reference": "ARS/2025/19201",
+    "title": "Retirada lots ludiomil comprimits"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519201.ARS202519201_LUDIOMIL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-06-30",
+  "expiry_dates": [
+    "30/04/2025",
+    "31/05/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18312",
+  "local_id": "ARS/2023/18312",
+  "lots": [
+    "D220154B",
+    "F220301A"
+  ],
+  "manufacturer": "LABORATOIRE MEDAC SAS",
+  "medicine": "Retirada lots dacarbazine medac",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318312.1_ARS202318312_DACARBAZINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400958698378"
+    },
+    {
+      "system": "CIP",
+      "value": "3400958698668"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-06-30",
+  "raw": {
+    "document_reference": "ARS/2023/18312",
+    "title": "Retirada lots dacarbazine medac"
+  },
+  "reason": "Detecció d’una possible oxidació del principi actiu en l’origen que dona un color rosa al liofilitzat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318312.1_ARS202318312_DACARBAZINE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

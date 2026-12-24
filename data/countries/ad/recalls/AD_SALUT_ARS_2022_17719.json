@@ -1,0 +1,58 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-01-28",
+  "expiry_dates": [
+    "03/2023",
+    "11/2023",
+    "07/2023",
+    "01/2024",
+    "08/2022",
+    "11/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17719",
+  "local_id": "ARS/2022/17719",
+  "lots": [
+    "M000689",
+    "M012157",
+    "M010064",
+    "M100406",
+    "M011549",
+    "M015999"
+  ],
+  "manufacturer": "LABORATORIOS COMBIX, S.L.U.",
+  "medicine": "Retirada lots irbesartan/hctz combix",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217719.1_ARS202217719_IRBESARTAN_COMBIX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "685373"
+    },
+    {
+      "system": "CN",
+      "value": "685371"
+    },
+    {
+      "system": "CN",
+      "value": "688986"
+    },
+    {
+      "system": "CN",
+      "value": "698714"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-01-28",
+  "raw": {
+    "document_reference": "ARS/2022/17719",
+    "title": "Retirada lots irbesartan/hctz combix"
+  },
+  "reason": "Presència d’una impuresa al principi actiu irbesartan en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217719.1_ARS202217719_IRBESARTAN_COMBIX.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

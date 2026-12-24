@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-06-17",
+  "expiry_dates": [
+    "03/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17466",
+  "local_id": "ARS/2021/17466",
+  "lots": [
+    "G01087"
+  ],
+  "manufacturer": "PIERRE FABRE MÉDICAMENT",
+  "medicine": "CYCLO 3 FORT Gélule Pl/60",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117466.1_ARS202017466_CYCLO3_FORTE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933038762"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-06-17",
+  "raw": {
+    "document_reference": "ARS/2020/17466",
+    "title": "Retirada lot cyclo 3 fort 60 càpsules"
+  },
+  "reason": "Presència potencial de partícules estranyes en algunes càpsules d’aquest lot",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117466.1_ARS202017466_CYCLO3_FORTE.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-08-08",
+  "expiry_dates": [
+    "30/06/2024",
+    "31/03/2024",
+    "30/11/2023"
+  ],
+  "id": "AD_SALUT_ARS_2023_18371",
+  "local_id": "ARS/2023/18371",
+  "lots": [
+    "SHRA8",
+    "SHEK8",
+    "SFWA6",
+    "SFAU8",
+    "SELT5"
+  ],
+  "manufacturer": "Novartis Pharma S.A.S",
+  "medicine": "Adakveo 10 mg/mL, solution à diluer pour perfusion, boite de 1 flacon en verre de 10 mL",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318371.1_ARS202318371_ADAKVEO.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400955075530"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-08-08",
+  "raw": {
+    "document_reference": "ARS/2023/18371",
+    "title": "Retirada lots adakveo"
+  },
+  "reason": "Aquesta retirada es produeix després de la recomanació de l'Agència Europea de Medicaments (EMA) de revocar l’autorització de comercialització.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318371.1_ARS202318371_ADAKVEO.pdf",
+  "warnings": []
+}

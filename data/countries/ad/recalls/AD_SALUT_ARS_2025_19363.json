@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-11-26",
+  "expiry_dates": [
+    "06/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19363",
+  "local_id": "ARS/2025/19363",
+  "lots": [
+    "PTF3381D"
+  ],
+  "manufacturer": "SUN PHARMA LABORATORIOS, S.L.",
+  "medicine": "CANDESARTAN SUN 32 mg COMPRIMIDOS EFG , 28 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519363.ARS202519363_CANDESARTAN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "679958"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-11-26",
+  "raw": {
+    "document_reference": "ARS/2025/19363",
+    "title": "Retirada lot candesartan 32 mg"
+  },
+  "reason": "Detecció d’un possible resultat fora d’especificacions en l’assaig de dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519363.ARS202519363_CANDESARTAN.pdf",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-05-19",
+  "expiry_dates": [
+    "07/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17430",
+  "local_id": "ARS/2021/17430",
+  "lots": [
+    "6017408"
+  ],
+  "manufacturer": "EG Labo",
+  "medicine": "PERINDOPRIL EG 4 mg, comprimé sécable. 30 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117430.1_ARS202117430_PERINDOPRIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938910575"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-05-19",
+  "raw": {
+    "document_reference": "ARS/2021/17430",
+    "title": "Retirada lot perindopril eg 4 mg 30 comp."
+  },
+  "reason": "Error en la impressió dels prospecte. Les pàgines 1 i 4 són correctes però les pàgines 2 i 3 corresponen a la versió en anglès de l’especialitat Natrilam. L’error només afecta el prospecte",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117430.1_ARS202117430_PERINDOPRIL.pdf",
+  "warnings": []
+}

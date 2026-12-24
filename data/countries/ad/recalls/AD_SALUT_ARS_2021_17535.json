@@ -1,0 +1,50 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-08-05",
+  "expiry_dates": [
+    "06/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17535",
+  "local_id": "ARS/2021/17535",
+  "lots": [
+    "P4E71",
+    "P4E72",
+    "P4DK1",
+    "P4DK2",
+    "P4DL1",
+    "P4DM1",
+    "P4DM2"
+  ],
+  "manufacturer": "LABORATORIOS NORMON, S.A",
+  "medicine": "Ret. lots medicaments amb irbesartan normon",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117535.1_ARS202017535_IRBESARTAN_NORMON.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "661748"
+    },
+    {
+      "system": "CN",
+      "value": "665434"
+    },
+    {
+      "system": "CN",
+      "value": "683663"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-08-05",
+  "raw": {
+    "document_reference": "ARS/2021/17535",
+    "title": "Ret. lots medicaments amb irbesartan normon"
+  },
+  "reason": "Presència d’una impuresa al principi actiu irbesartan en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117535.1_ARS202017535_IRBESARTAN_NORMON.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

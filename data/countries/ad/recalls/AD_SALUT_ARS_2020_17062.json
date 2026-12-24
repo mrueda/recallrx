@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-06-10",
+  "expiry_dates": [
+    "06/2024"
+  ],
+  "id": "AD_SALUT_ARS_2020_17062",
+  "local_id": "ARS/2020/17062",
+  "lots": [
+    "9YY5044"
+  ],
+  "manufacturer": "PFIZER, S.L.",
+  "medicine": "CITARABINA PFIZER 500 mg, pols i dissolvent per a solució injectable, 1 vial i una ampolla de dissolvent.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017062.1_signat_ARS202017062_CITARABINA_PFIZER.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "885228"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-06-10",
+  "raw": {
+    "document_reference": "ARS/2020/17062",
+    "title": "Retirada lots citarabina pfizer 500 mg"
+  },
+  "reason": "S’ha detectat una potencial contaminació del lot a granel degut a la desviació en la monitorització ambiental de les àrees de grau A/B.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017062.1_signat_ARS202017062_CITARABINA_PFIZER.pdf",
+  "warnings": []
+}

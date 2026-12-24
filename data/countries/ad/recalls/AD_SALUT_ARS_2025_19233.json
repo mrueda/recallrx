@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-07-24",
+  "expiry_dates": [
+    "01/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19233",
+  "local_id": "ARS/2025/19233",
+  "lots": [
+    "C97087"
+  ],
+  "manufacturer": "Laboratoires Léo",
+  "medicine": "Fucidine 250 mg, comprimé pelliculé",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519233.ARS202519233_FUCIDINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936766372"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-07-24",
+  "raw": {
+    "document_reference": "ARS/2025/19233",
+    "title": "Retirada lot fucidine"
+  },
+  "reason": "Detecció de resultats fora d’especificacions en el transcurs dels estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519233.ARS202519233_FUCIDINE.pdf",
+  "warnings": []
+}

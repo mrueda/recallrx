@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-02-07",
+  "expiry_dates": [
+    "07/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18129",
+  "local_id": "ARS/2023/18129",
+  "lots": [
+    "CA001"
+  ],
+  "manufacturer": "SANOFI-AVENTIS FRANCE",
+  "medicine": "Eurelix 6 mg, gélule gastro‐résistante - boite de 30",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318129.1_ARS202318129_EURELIX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933222475"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-02-07",
+  "raw": {
+    "document_reference": "ARS/2023/18129",
+    "title": "Retirada lot eurelix 6 mg"
+  },
+  "reason": "Detecció, en els estudis d’estabilitat, d’una dosis insuficient del principi actiu.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318129.1_ARS202318129_EURELIX.pdf",
+  "warnings": []
+}

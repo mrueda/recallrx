@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-01-03",
+  "expiry_dates": [
+    "31/08/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17692",
+  "local_id": "ARS/2022/17692",
+  "lots": [
+    "NO205802"
+  ],
+  "manufacturer": "ADVENTIA PHARMA",
+  "medicine": "ELLURA CAPSULAS DURAS, 15 cápsulas (Blister)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217692.1_ARS202027692_ELLURA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "720015"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-01-03",
+  "raw": {
+    "document_reference": "ARS/2022/17692",
+    "title": "Retirada lot ellura capsulas duras 15 caps"
+  },
+  "reason": "Detecció d’una quantitat d’òxid d’etilè per sobre de la permesa a les càpsules",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217692.1_ARS202027692_ELLURA.pdf",
+  "warnings": []
+}

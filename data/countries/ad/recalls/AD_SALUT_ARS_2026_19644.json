@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-07-30",
+  "expiry_dates": [
+    "08/2028",
+    "09/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19644",
+  "local_id": "ARS/2026/19644",
+  "lots": [
+    "474985",
+    "477646"
+  ],
+  "manufacturer": "NORGINE DE ESPAÑA S.L.U.",
+  "medicine": "MOVICOL POLVO PARA SOLUCION ORAL EN SOBRE , 30 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619644.ARS202619644_MOVICOL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "677291"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-30",
+  "raw": {
+    "document_reference": "ARS/2026/19644",
+    "title": "Retirada lots movicol sobres"
+  },
+  "reason": "Possible absència o reducció d’electròlits en algunes unitats",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619644.ARS202619644_MOVICOL.pdf",
+  "warnings": []
+}

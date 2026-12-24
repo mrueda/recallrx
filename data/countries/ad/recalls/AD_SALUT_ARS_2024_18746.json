@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-07-02",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18746",
+  "local_id": "ARS/2024/18746",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "• Miel d'Afrique Fabricant: No identificat. • Royal Honey VIP Fabricant: No identificat. • Jaguar Power Fabricant: Shiny Face Central Trading (Dubai). • Royal Honey Plus Fabricant: UniSmart (Desconegut).",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418746.ARS202418746_MEDICAMENTS_IL%B7LEGALS.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-07-02",
+  "raw": {
+    "document_reference": "ARS/2024/18746",
+    "title": "Medicaments il·legals"
+  },
+  "reason": "Segons les anàlisis dutes a terme pel Laboratori Oficial de Control de l’AEMPS, els mencionats productes tenen en la seva composició el principi actiu sildenafil, en quantitat suficient per restaurar, corregir o modificar una funció fisiològica exercint una acció farmacològica. Fet que els hi confereix la condició legal de medicaments, segons l’establert en l’article 2.a del text refós de la “Ley de garantías y uso racional de los medicamentos y productos sanitarios 1/2015”.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418746.ARS202418746_MEDICAMENTS_IL%B7LEGALS.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

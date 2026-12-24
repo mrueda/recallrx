@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-09-16",
+  "expiry_dates": [
+    "02/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17570",
+  "local_id": "ARS/2021/17570",
+  "lots": [
+    "0-20022AAR"
+  ],
+  "manufacturer": "SUBSTIPHARM",
+  "medicine": "MITOMYCINE SUBSTIPHARM 20 mg, poudre pour solution injectable/perfusion ou voie intravésicale",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117570.1_ARS202017570_MITOMYCINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930186510"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-09-16",
+  "raw": {
+    "document_reference": "ARS/2021/17570",
+    "title": "Retirada lot mitomycine substipharm 20 mg"
+  },
+  "reason": "Resultat fora d’especificacions a l’estudi d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117570.1_ARS202017570_MITOMYCINE.pdf",
+  "warnings": []
+}

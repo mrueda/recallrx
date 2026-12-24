@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-04-19",
+  "expiry_dates": [
+    "02/2025"
+  ],
+  "id": "AD_SALUT_ARS_2022_17794",
+  "local_id": "ARS/2022/17794",
+  "lots": [
+    "220534",
+    "220535",
+    "220536"
+  ],
+  "manufacturer": "BAILLEUL",
+  "medicine": "Oedien 2 mg/ 0,03 mg, comprimidos recubiertos con pelicula EFG",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217794.1_ARS202217794_OEDIEN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930023952"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-19",
+  "raw": {
+    "document_reference": "ARS/2022/17794",
+    "title": "Retirada lots oedien 2 mg/ 0 - 03 mg"
+  },
+  "reason": "Detecció al mercat francès d’envasos d’aquests tres lots destinats al mercat espanyol.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217794.1_ARS202217794_OEDIEN.pdf",
+  "warnings": []
+}

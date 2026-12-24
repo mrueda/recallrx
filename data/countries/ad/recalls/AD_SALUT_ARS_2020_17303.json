@@ -1,0 +1,48 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-12-22",
+  "expiry_dates": [
+    "12/2021",
+    "02/2022",
+    "04/2022",
+    "06/2022",
+    "09/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17303",
+  "local_id": "ARS/2020/17303",
+  "lots": [
+    "S034814",
+    "S034827",
+    "S036242",
+    "S040484",
+    "S041244",
+    "T003091",
+    "T003341",
+    "T016906",
+    "T020623",
+    "T025184",
+    "T036539"
+  ],
+  "manufacturer": "MSD France",
+  "medicine": "ZERBAXA 1 g/0,5 g, poudre pour solution à diluer pour perfusion 10 vials",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017303.1_ARS202017303_ZERBAXA_FR.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930036235"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-22",
+  "raw": {
+    "document_reference": "ARS/2020/17303",
+    "title": "Retirada lots zerbaxa 1 g/0 - 5 g 10 vials fr"
+  },
+  "reason": "Resultat fora d’especificacions als tests d’esterilitat en lots no alliberats al mercat, però que podria afectar potencialment a tots els lots",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017303.1_ARS202017303_ZERBAXA_FR.pdf",
+  "warnings": []
+}

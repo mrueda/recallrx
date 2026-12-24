@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-02-03",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19015",
+  "local_id": "ARS/2025/19015",
+  "lots": [],
+  "manufacturer": "HIKMA FRANCE",
+  "medicine": "LACOSAMIDE HIKMA 10 mg/mL, solution pour perfusion – boite de 1 flacon de 20 mL",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519015.ARS202519015_LACOSAMIDE-1.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930274484"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-02-03",
+  "raw": {
+    "document_reference": "ARS/2025/19015",
+    "title": "Retirada lots lacosamide hikma 10 mg/ml flasc"
+  },
+  "reason": "Detecció de partícules als estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519015.ARS202519015_LACOSAMIDE-1.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-04-17",
+  "expiry_dates": [
+    "30/09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19532",
+  "local_id": "ARS/2026/19532",
+  "lots": [
+    "G2311031-03"
+  ],
+  "manufacturer": "MIBE PHARMA ESPAÑA, SLU",
+  "medicine": "Allergovit 123 Parietaria 100% suspensión inyectable, en su formato de Mantenimiento de 2 viales, concentración B (10.000 UT/ml).",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619532.ARS202619532_ALLERGOVIT.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-04-17",
+  "raw": {
+    "document_reference": "ARS/2026/19532",
+    "title": "Retirada lot allergovit"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en el paràmetre d’activitat residual al·lergògena detectat en els estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619532.ARS202619532_ALLERGOVIT.pdf",
+  "warnings": []
+}

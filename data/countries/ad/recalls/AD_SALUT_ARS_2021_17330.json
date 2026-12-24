@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-01-18",
+  "expiry_dates": [
+    "03/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17330",
+  "local_id": "ARS/2021/17330",
+  "lots": [
+    "2623706"
+  ],
+  "manufacturer": "LUNDBECK SAS",
+  "medicine": "FLUANXOL 4 POUR CENT, solution buvable, gotes",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117330.1_ARS202017330_FLUANXOL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400931655527"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-01-18",
+  "raw": {
+    "document_reference": "ARS/2020/17330",
+    "title": "Retirada lot fluanxol 4 pour cent - gotes"
+  },
+  "reason": "Resultats fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117330.1_ARS202017330_FLUANXOL.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

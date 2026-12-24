@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-03-09",
+  "expiry_dates": [
+    "12/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_17758",
+  "local_id": "ARS/2022/17758",
+  "lots": [
+    "12RMA02"
+  ],
+  "manufacturer": "Fresenius Kabi France",
+  "medicine": "ROPIVACAÏNE KABI 2 MG/ML, solution injectable en ampoule - Boîte de 5 ampoules plastique de 10 mL",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217758.1_ARS202217758_ROPIVACAINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400957738990"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-03-09",
+  "raw": {
+    "document_reference": "ARS/2022/17758",
+    "title": "Retirada lot ropivacaïne kabi 2 mg/ml"
+  },
+  "reason": "Detecció en un blister d’aquest lot d’una ampul·la de Ropivacaine Fresenius Kabi 5 mg/mL destinada al mercat danès i noruec, del lot 12RMA01.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217758.1_ARS202217758_ROPIVACAINE.pdf",
+  "warnings": []
+}

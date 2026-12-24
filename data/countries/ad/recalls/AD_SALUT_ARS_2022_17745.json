@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-21",
+  "expiry_dates": [
+    "10/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17745",
+  "local_id": "ARS/2022/17745",
+  "lots": [
+    "21100090"
+  ],
+  "manufacturer": "CARELIDE",
+  "medicine": "CHLORURE DE SODIUM 0.9% CARELIDE, solution pour perfusion Poches de 250 mL Macoflex N",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217745.1_ARS202217745_NaCl_CARELIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935631756"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-21",
+  "raw": {
+    "document_reference": "ARS/2022/17745",
+    "title": "Retirada lot chlorure de sodium 0.9% carelide"
+  },
+  "reason": "Detecció de bosses que presenten una possible ruptura de la soldadura lateral durant la purga d'aquestes.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217745.1_ARS202217745_NaCl_CARELIDE.pdf",
+  "warnings": []
+}

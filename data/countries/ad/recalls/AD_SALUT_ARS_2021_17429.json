@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-05-18",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17429",
+  "local_id": "ARS/2021/17429",
+  "lots": [],
+  "manufacturer": "LABORATOIRES GIFRER BARBEZAT",
+  "medicine": "DOSOXYGENEE 10 volumes, solution pour application cutanée en récipient unidose",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117429.1_ARS202117429_DOSOXYGENEE-1.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935974297"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-05-18",
+  "raw": {
+    "document_reference": "ARS/2021/17429",
+    "title": "Retirada lots dosoxygenee 10 volumes unidosi"
+  },
+  "reason": "Detecció d’un defecte d’esterilitat en les línies de producció de les unidosi",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117429.1_ARS202117429_DOSOXYGENEE-1.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-08-05",
+  "expiry_dates": [
+    "07/2028",
+    "01/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19647",
+  "local_id": "ARS/2026/19647",
+  "lots": [
+    "PMLAC01A",
+    "PMLAB01A",
+    "PMLBC01A",
+    "PMLBB01A",
+    "PMLCC01A",
+    "PMLCB01A",
+    "PMLDC01A",
+    "PMLDB01A"
+  ],
+  "manufacturer": "Stragen France",
+  "medicine": "Retirada lots pomalidomide stragen càpsules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619647.ARS202519647_POMALIDOMIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930311219"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930311233"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930311257"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930311271"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-08-05",
+  "raw": {
+    "document_reference": "ARS/2026/19647",
+    "title": "Retirada lots pomalidomide stragen càpsules"
+  },
+  "reason": "Presència de pols fora de les càpsules en un nombre reduït d’alvèols. Absència d’identificació del producte (nom, dosi, data de caducitat) sobre l’alumini del blister pretallat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619647.ARS202519647_POMALIDOMIDE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

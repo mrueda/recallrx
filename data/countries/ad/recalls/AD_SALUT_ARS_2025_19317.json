@@ -1,0 +1,54 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-10-17",
+  "expiry_dates": [
+    "12/2026",
+    "11/2026",
+    "07/2027",
+    "08/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19317",
+  "local_id": "ARS/2025/19317",
+  "lots": [
+    "4F8986",
+    "4F8987",
+    "4F8988",
+    "4F8989",
+    "4E8792",
+    "4E8925",
+    "4E8926",
+    "4E8927",
+    "4E8928",
+    "4F8985",
+    "4M9951",
+    "4M9955",
+    "4M9969",
+    "4M9970",
+    "4M9972",
+    "4M9973",
+    "4M0012",
+    "4M0015"
+  ],
+  "manufacturer": "Cheplapharm France",
+  "medicine": "HYDREA 500 MG, gélule",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519317.ARS202519317_HYDREA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930512685"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-17",
+  "raw": {
+    "document_reference": "ARS/2025/19317",
+    "title": "Retirada lots hydrea 500 mg càpsules"
+  },
+  "reason": "Detecció d’una no conformitat durant la prova d’aptitud de flux del pols fora de la càpsula als 24 mesos. En altres paraules, el pols pot quedar aglomerat dins la càpsula. Aquest defecte de qualitat pot suposar un risc d’infradosificació només pels pacients que obrin les càpsules, si el medicament es pren després del 30/11/2025.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519317.ARS202519317_HYDREA.pdf",
+  "warnings": []
+}

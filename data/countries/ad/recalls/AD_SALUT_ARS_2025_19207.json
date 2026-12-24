@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-07-03",
+  "expiry_dates": [
+    "09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19207",
+  "local_id": "ARS/2025/19207",
+  "lots": [
+    "4V57"
+  ],
+  "manufacturer": "Théa Pharma",
+  "medicine": "VOLTARENOPHTABAK 1 mg/ml, collyre en solution",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519207.ARS202519207_VOLTARENOPHTABAK.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936682245"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-07-03",
+  "raw": {
+    "document_reference": "ARS/2025/19207",
+    "title": "Retirada lot voltarenophtabak 1 mg/ml - coll"
+  },
+  "reason": "Detecció d’un incident aïllat a la fabricació, que no permet excloure un risc de contaminació microbiana del medicament",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519207.ARS202519207_VOLTARENOPHTABAK.pdf",
+  "warnings": []
+}

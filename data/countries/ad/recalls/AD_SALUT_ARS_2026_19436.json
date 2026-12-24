@@ -1,0 +1,61 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-01-28",
+  "expiry_dates": [
+    "04/2026",
+    "09/2026",
+    "04/2027",
+    "03/2026",
+    "02/2026",
+    "10/2026",
+    "12/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19436",
+  "local_id": "ARS/2026/19436",
+  "lots": [
+    "Y013030",
+    "Y016860",
+    "Y019726",
+    "Z009255",
+    "Y007053",
+    "Y013032",
+    "X016734",
+    "A000248",
+    "B000379",
+    "B000390",
+    "Y020543",
+    "Y020701"
+  ],
+  "manufacturer": "MSD France",
+  "medicine": "Retirada lots stromectol 3 mg i mectrizan 3 m",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619436.ARS202619436_STROMECTOL_MECTRIZAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935238856"
+    },
+    {
+      "system": "CIP",
+      "value": "3400935238917"
+    },
+    {
+      "system": "CIP",
+      "value": "3400934336850"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-01-28",
+  "raw": {
+    "document_reference": "ARS/2026/19436",
+    "title": "Retirada lots stromectol 3 mg i mectrizan 3 m"
+  },
+  "reason": "Presència potencial d’aproximadament un 0,2% de comprimits amb un contingut en principi actiu superior a l’especificació.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619436.ARS202619436_STROMECTOL_MECTRIZAN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

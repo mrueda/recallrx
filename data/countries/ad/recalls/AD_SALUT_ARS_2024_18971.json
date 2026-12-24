@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-12-20",
+  "expiry_dates": [
+    "28/02/2025",
+    "31/01/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18971",
+  "local_id": "ARS/2024/18971",
+  "lots": [
+    "220499",
+    "220147",
+    "220082",
+    "220151",
+    "220393"
+  ],
+  "manufacturer": "TOWA PHARMACEUTICAL, S.A.",
+  "medicine": "Retirada lots duloxetina",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418971.ARS202418971_DULOXETINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "704748"
+    },
+    {
+      "system": "CN",
+      "value": "704749"
+    },
+    {
+      "system": "CN",
+      "value": "704751"
+    },
+    {
+      "system": "CN",
+      "value": "706553"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-12-20",
+  "raw": {
+    "document_reference": "ARS/2024/18971",
+    "title": "Retirada lots duloxetina"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418971.ARS202418971_DULOXETINA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

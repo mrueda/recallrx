@@ -35,8 +35,8 @@
       "name": "Andorra",
       "authority": "Ministeri de Salut",
       "flag": "🇦🇩",
-      "status": "planned",
-      "product_code_systems": []
+      "status": "active",
+      "product_code_systems": ["CN", "CIP"]
     }
   },
   "sources": [
@@ -48,6 +48,11 @@
     {
       "name": "pt_infarmed",
       "country": "pt",
+      "enabled": true
+    },
+    {
+      "name": "ad_salut",
+      "country": "ad",
       "enabled": true
     },
     {

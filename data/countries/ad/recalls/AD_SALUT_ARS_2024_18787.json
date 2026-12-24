@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-07-30",
+  "expiry_dates": [
+    "12/2024"
+  ],
+  "id": "AD_SALUT_ARS_2024_18787",
+  "local_id": "ARS/2024/18787",
+  "lots": [
+    "23F020"
+  ],
+  "manufacturer": "ÉTABLISSEMENT PHARMACEUTIQUE DE L’AP-HP – AGEPS",
+  "medicine": "Formule CP1B AP-HP, solution cardioplégique, ampoule de 10 ml CIPH: 77362987",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418787.ARS202418787_FORMULE_CP1B.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-07-30",
+  "raw": {
+    "document_reference": "ARS/2024/18787",
+    "title": "Retirada lot formule cp1b ap-hp solution card"
+  },
+  "reason": "Descobriment d’una partícula de vidre en una ampul·la",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418787.ARS202418787_FORMULE_CP1B.pdf",
+  "warnings": []
+}

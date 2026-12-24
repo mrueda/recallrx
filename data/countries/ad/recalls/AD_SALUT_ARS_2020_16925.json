@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-02-27",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16925",
+  "local_id": "ARS/2020/16925",
+  "lots": [],
+  "manufacturer": "CHAUVIN",
+  "medicine": "Retirada emerade 150 - 300 i 500 mcg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016925.1_ARS202016925_EMERADE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930027240"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930027271"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930038918"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-02-27",
+  "raw": {
+    "document_reference": "ARS/2020/16925",
+    "title": "Retirada emerade 150 - 300 i 500 mcg"
+  },
+  "reason": "S’ha detectat un defecte de qualitat en un nombre limitat de plomes EMERADE que pot produir que no funcioni el sistema d’injecció",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016925.1_ARS202016925_EMERADE.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

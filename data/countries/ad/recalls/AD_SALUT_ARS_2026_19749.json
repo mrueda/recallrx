@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-10-26",
+  "expiry_dates": [
+    "09/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19749",
+  "local_id": "ARS/2026/19749",
+  "lots": [
+    "2461580"
+  ],
+  "manufacturer": "ADVANZ PHARMA SPAIN S.L.",
+  "medicine": "MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 1 jeringa precargada de 0,09 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619749.ARS202619749_MYNZEPLI.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "768370"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-10-26",
+  "raw": {
+    "document_reference": "ARS/2026/19749",
+    "title": "Retirada lot mynzepli"
+  },
+  "reason": "Detecció d’una desviació en el component de la xeringa que serveix per recolzar els dits, fet que podria causar que s’afluixi o es desprengui durant l’administració del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619749.ARS202619749_MYNZEPLI.pdf",
+  "warnings": []
+}

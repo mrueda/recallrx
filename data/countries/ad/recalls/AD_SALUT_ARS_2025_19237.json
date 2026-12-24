@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-07-28",
+  "expiry_dates": [
+    "01/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19237",
+  "local_id": "ARS/2025/19237",
+  "lots": [
+    "C97093",
+    "C97323"
+  ],
+  "manufacturer": "LABORATORIOS LEO PHARMA, S.A.",
+  "medicine": "FUCIDINE 250 mg COMPRIMIDOS RECUBIERTOS CON PELICULA, 10 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519237.ARS202519237_FUCIDINE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "697148"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-07-28",
+  "raw": {
+    "document_reference": "ARS/2025/19237",
+    "title": "Retirada lots fucidine 250 mg 10 comprimits"
+  },
+  "reason": "Resultat fora d’especificacions en impureses detectat en estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519237.ARS202519237_FUCIDINE.pdf",
+  "warnings": []
+}

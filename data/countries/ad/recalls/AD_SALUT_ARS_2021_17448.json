@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-06-03",
+  "expiry_dates": [
+    "08/2021",
+    "10/2021",
+    "04/2022",
+    "08/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17448",
+  "local_id": "ARS/2021/17448",
+  "lots": [
+    "9K2541",
+    "9K2551",
+    "0K2561",
+    "0K2571"
+  ],
+  "manufacturer": "SANOFI-AVENTIS FRANCE",
+  "medicine": "BRONCHOKOD ENFANTS 2 POUR CENT, sirop - flacon de 125 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117448.1_ARS202117448_BRONCHOKOD.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932418626"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-06-03",
+  "raw": {
+    "document_reference": "ARS/2021/17448",
+    "title": "Bronchokod enfants 2 pour cent xarop"
+  },
+  "reason": "Detecció de resultats fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117448.1_ARS202117448_BRONCHOKOD.pdf",
+  "warnings": []
+}

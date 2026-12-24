@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-10-18",
+  "expiry_dates": [
+    "12/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18454",
+  "local_id": "ARS/2023/18454",
+  "lots": [
+    "G01U7X"
+  ],
+  "manufacturer": "MERCK SERONO S.A.S",
+  "medicine": "LEVOTHYROX 25 µg, comprimé sécable – boite de 90",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318454.1_ARS202318454_Levothyrox.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930065570"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-10-18",
+  "raw": {
+    "document_reference": "ARS/2023/18454",
+    "title": "Retirada lot levothyrox 25 mcg"
+  },
+  "reason": "Detecció en un estudi d’estabilitat d’una taxa de levotiroxina lleugerament superior a les especificacions.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318454.1_ARS202318454_Levothyrox.pdf",
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-08",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17635",
+  "local_id": "ARS/2021/17635",
+  "lots": [],
+  "manufacturer": "Cristers",
+  "medicine": "LOSARTAN/HYDROCHLOROTHIAZIDE CRISTERS PHARMA 50 mg/12,5 mg, comprimé pelliculé (boîte de 90)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117635.1_ARS202117635_LOSARTAN_CRISTERS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930173992"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-08",
+  "raw": {
+    "document_reference": "ARS/2021/17635",
+    "title": "Retirada losartan/hydrochlorothiazide crister"
+  },
+  "reason": "Presència d’una impuresa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117635.1_ARS202117635_LOSARTAN_CRISTERS.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-10-06",
+  "expiry_dates": [
+    "04/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19711",
+  "local_id": "ARS/2026/19711",
+  "lots": [
+    "250208"
+  ],
+  "manufacturer": "Theramex France",
+  "medicine": "Ganirelix Theramex 0,25 mg/0,5 mL, solution injectable en seringue pré-remplie - boîte de 5 seringues préremplies",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619711.ARS202519711_GANIRELIX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930238165"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-10-06",
+  "raw": {
+    "document_reference": "ARS/2026/19711",
+    "title": "Retirada lot ganirelix"
+  },
+  "reason": "Detecció, en els estudis d’estabilitat, de la presència d’una impuresa en un nivell superior al límit acceptable.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619711.ARS202519711_GANIRELIX.pdf",
+  "warnings": []
+}

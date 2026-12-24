@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-26",
+  "expiry_dates": [
+    "30/07/2023"
+  ],
+  "id": "AD_SALUT_ARS_2023_18110",
+  "local_id": "ARS/2023/18110",
+  "lots": [
+    "S001F"
+  ],
+  "manufacturer": "LABORATORIOS ALTER, S.A.",
+  "medicine": "ALNEO 10 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG 4 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318110.1_ARS202318110_ALNEO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "727907"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-26",
+  "raw": {
+    "document_reference": "ARS/2023/18110",
+    "title": "Retirada lot alneo 10 mg"
+  },
+  "reason": "Part dels envasos del lot distribuïts s’han detectat buits.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318110.1_ARS202318110_ALNEO.pdf",
+  "warnings": []
+}

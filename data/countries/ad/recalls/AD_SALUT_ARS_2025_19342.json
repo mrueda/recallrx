@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-11-07",
+  "expiry_dates": [
+    "05/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19342",
+  "local_id": "ARS/2025/19342",
+  "lots": [
+    "1187"
+  ],
+  "manufacturer": "Cheplapharm France.",
+  "medicine": "SOTALEX 160 mg, comprimé sécable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519342.ARS202519342_SOTALEX-1.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932225637"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-11-07",
+  "raw": {
+    "document_reference": "ARS/2025/19342",
+    "title": "Retirada lot sotalex 160 mg comprimits"
+  },
+  "reason": "Presència d’impureses de tipus nitrosamina a taxes superiors a les establertes per la normativa",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519342.ARS202519342_SOTALEX-1.pdf",
+  "warnings": []
+}

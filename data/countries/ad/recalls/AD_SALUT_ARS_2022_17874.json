@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-06-22",
+  "expiry_dates": [
+    "07/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17874",
+  "local_id": "ARS/2022/17874",
+  "lots": [
+    "JS5668"
+  ],
+  "manufacturer": "LABORATOIRE SANDOZ",
+  "medicine": "Rasagiline Sandoz 1 mg, comprimé (CIP 34009 301 280 6 0)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217874.1_ARS202217874_Rasagiline.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930128060"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-06-22",
+  "raw": {
+    "document_reference": "ARS/2022/17874",
+    "title": "Rasagiline sandoz 1 mg"
+  },
+  "reason": "Contingut en nitrosamina (N-nitroso-rasagilina) per sobre del límit acceptable en el medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217874.1_ARS202217874_Rasagiline.pdf",
+  "warnings": []
+}

@@ -1,0 +1,52 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-02-24",
+  "expiry_dates": [
+    "31/03/2026",
+    "30/04/2026",
+    "30/06/2026",
+    "31/12/2026",
+    "30/04/2027",
+    "31/01/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19462",
+  "local_id": "ARS/2026/19462",
+  "lots": [
+    "284720A",
+    "284720B",
+    "286360A",
+    "286370A",
+    "286400A",
+    "295610B",
+    "312530A",
+    "312540A",
+    "313190A",
+    "322210A",
+    "322320A",
+    "342600B",
+    "342601B",
+    "342910A"
+  ],
+  "manufacturer": "FAES FARMA, S.A.",
+  "medicine": "BILAXTEN 6 MG/ML COLIRIO EN SOLUCION, 1 frasco de 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619462.ARS202619462_BILAXTEN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "758305"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-02-24",
+  "raw": {
+    "document_reference": "ARS/2026/19462",
+    "title": "Retirada lots bilaxten"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en partícules subvisibles del principi actiu, detectat en estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619462.ARS202619462_BILAXTEN.pdf",
+  "warnings": []
+}

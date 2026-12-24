@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-09-18",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17175",
+  "local_id": "ARS/2020/17175",
+  "lots": [],
+  "manufacturer": "Acella Pharmaceuticals.",
+  "medicine": "NP THYROID 15 mg NP THYROID 120 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017175.1_ARS202017175_NP_THYROID.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-09-18",
+  "raw": {
+    "document_reference": "ARS/2020/17175",
+    "title": "Retirada lots np thyroid 15 mg i 120 mg"
+  },
+  "reason": "Les anàlisis realitzades van mostrar una potència inferior a l’esperada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017175.1_ARS202017175_NP_THYROID.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

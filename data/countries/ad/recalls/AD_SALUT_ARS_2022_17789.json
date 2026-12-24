@@ -1,0 +1,46 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-04-12",
+  "expiry_dates": [
+    "05/2023",
+    "07/2022",
+    "04/2023",
+    "08/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17789",
+  "local_id": "ARS/2022/17789",
+  "lots": [
+    "BS1597",
+    "BR3131",
+    "BS0957",
+    "BS2137"
+  ],
+  "manufacturer": "CINFA",
+  "medicine": "Retirada lots montelukast cinfa comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217789.1_ARS202217789_MONTELUKAST.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "681038"
+    },
+    {
+      "system": "CN",
+      "value": "681039"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-12",
+  "raw": {
+    "document_reference": "ARS/2022/17789",
+    "title": "Retirada lots montelukast cinfa comprimits"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig d’impureses desconegudes",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217789.1_ARS202217789_MONTELUKAST.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

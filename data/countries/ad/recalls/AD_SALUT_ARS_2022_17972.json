@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-09-13",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17972",
+  "local_id": "ARS/2022/17972",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "KUH. NEKT càpsulas Fabricant No ha estat possible identificar la empresa responsable de la seva comercialització.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217972.1_ARS202217972_MEDICAMENT_IL%B7LEGAL_KUH.NEKT.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-09-13",
+  "raw": {
+    "document_reference": "ARS/2022/17972",
+    "title": "Retirada medicament il·legal: kuh.nekt"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu tadalafil, substància farmacològicament activa que actua inhibint la fosfodiesterasa 5 (PDE-5). Això li confereix la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquesta substància no es declara en l’etiqueta, que indica falsament que és un producte vegetal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217972.1_ARS202217972_MEDICAMENT_IL%B7LEGAL_KUH.NEKT.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

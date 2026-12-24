@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-02-21",
+  "expiry_dates": [
+    "30/04/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18587",
+  "local_id": "ARS/2024/18587",
+  "lots": [
+    "419375"
+  ],
+  "manufacturer": "DIFARMED SLU",
+  "medicine": "PLEINVUE POLVO PARA SOLUCION ORAL, 3 (1x3) sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418587.ARS202418587_PLEINVUE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "729190"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-02-21",
+  "raw": {
+    "document_reference": "ARS/2024/18587",
+    "title": "Retirada lot pleinvue"
+  },
+  "reason": "S’estima que podria haver almenys una unitat en el mercat condicionada erròniament, amb un sobre de la Dosi 1 i 2 sobres de la Dosi 2 del sobre A i cap de la Dosi 2 del sobre B.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418587.ARS202418587_PLEINVUE.pdf",
+  "warnings": []
+}

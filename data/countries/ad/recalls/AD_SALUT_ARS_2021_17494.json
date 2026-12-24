@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-07-08",
+  "expiry_dates": [
+    "08/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17494",
+  "local_id": "ARS/2021/17494",
+  "lots": [
+    "Y16032"
+  ],
+  "manufacturer": "ACCORD HEALTHCARE FRANCE SAS",
+  "medicine": "IRBESARTAN ACCORD 300 mg, comprimé pelliculé - boite 30",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117494.1_ARS202117494_IRBESARTAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400927384318"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-08",
+  "raw": {
+    "document_reference": "ARS/2021/17494",
+    "title": "Retirada lot irbesartan accord 300 mg"
+  },
+  "reason": "Presència d’una impuresa (tetrazole) en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117494.1_ARS202117494_IRBESARTAN.pdf",
+  "warnings": []
+}

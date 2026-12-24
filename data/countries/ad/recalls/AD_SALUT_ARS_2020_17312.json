@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-12-28",
+  "expiry_dates": [
+    "09/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17312",
+  "local_id": "ARS/2020/17312",
+  "lots": [
+    "N046"
+  ],
+  "manufacturer": "INDUSTRIA QUÍMICA Y FARMACÉUTICA VIR, S.A",
+  "medicine": "SIMVASTATINA VIR 20 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017312.1_ARS202017312_SIMVASTATINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "736504"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-28",
+  "raw": {
+    "document_reference": "ARS/2020/17312",
+    "title": "Retirada lot simvastatina vir 20 mg 28 comp"
+  },
+  "reason": "Resultat fora d’especificacions en el paràmetre dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017312.1_ARS202017312_SIMVASTATINA.pdf",
+  "warnings": []
+}

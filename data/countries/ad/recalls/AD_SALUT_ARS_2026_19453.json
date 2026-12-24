@@ -1,0 +1,31 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-02-10",
+  "expiry_dates": [
+    "31/12/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19453",
+  "local_id": "ARS/2026/19453",
+  "lots": [
+    "25001739006",
+    "25001739004",
+    "25001739003"
+  ],
+  "manufacturer": "Laboratoire Inresa",
+  "medicine": "Retirada lots erythromicine inresa",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619453.ARS202519453_ERYTHROMYCINE_INRESA.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-02-10",
+  "raw": {
+    "document_reference": "ARS/2026/19453",
+    "title": "Retirada lots erythromicine inresa"
+  },
+  "reason": "Detecció d’una declaració de no conformitat en les Bones pràctiques de fabricació de la planta de fabricació Sm Biomed.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619453.ARS202519453_ERYTHROMYCINE_INRESA.pdf",
+  "warnings": []
+}

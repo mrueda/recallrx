@@ -1,0 +1,55 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-08-02",
+  "expiry_dates": [
+    "11/2021",
+    "10/2022",
+    "11/2023",
+    "02/2022",
+    "05/2023",
+    "07/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17526",
+  "local_id": "ARS/2021/17526",
+  "lots": [
+    "101P03",
+    "101P22",
+    "106P02",
+    "106R06",
+    "101P24",
+    "102P01",
+    "102P07",
+    "103P04",
+    "104R01",
+    "105R05"
+  ],
+  "manufacturer": "Laboratoires Grünenthal",
+  "medicine": "Retirada lots zomig 2 - 5 mg comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117526.1_ARS202017526_ZOMIG.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934453984"
+    },
+    {
+      "system": "CIP",
+      "value": "3400935443090"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-08-02",
+  "raw": {
+    "document_reference": "ARS/2020/17526",
+    "title": "Retirada lots zomig 2 - 5 mg comprimits"
+  },
+  "reason": "Resultats fora de les especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117526.1_ARS202017526_ZOMIG.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-06-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18310",
+  "local_id": "ARS/2023/18310",
+  "lots": [],
+  "manufacturer": "LABORATORIO REIG JOFRÉ, S.A.",
+  "medicine": "BENZETACIL 2.400.000 UI POLVO Y DISOLVENTE PARA SUSPENSIÓN INYECTABLE , 1 vial + 1 ampolla de disolvente",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318310.1_ARS202318310_BENZETACIL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "700715"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-06-28",
+  "raw": {
+    "document_reference": "ARS/2023/18310",
+    "title": "Retirada unitats de benzetacil"
+  },
+  "reason": "Possible existència d’unitats del lot T008 del medicament BENZETACIL 2.400.000 UI condicionades per error en una caixa de BENZETACIL 1.200.000 UI. El vial està etiquetat amb la dosis correcta.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318310.1_ARS202318310_BENZETACIL.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

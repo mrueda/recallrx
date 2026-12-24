@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-06-04",
+  "expiry_dates": [
+    "09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19583",
+  "local_id": "ARS/2026/19583",
+  "lots": [
+    "3V27"
+  ],
+  "manufacturer": "ALCON HEALTHCARE, S.A.",
+  "medicine": "OCULOTECT 50 mg/ml COLIRIO EN SOLUCION , 1 frasco de 10 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619583.ARS202619583_OCULOTECT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "755215"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-06-04",
+  "raw": {
+    "document_reference": "ARS/2026/19583",
+    "title": "Retirada lot oculotect 10 ml - col·liri"
+  },
+  "reason": "Possibles deficiències relacionades amb la fabricació del medicament",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619583.ARS202619583_OCULOTECT.pdf",
+  "warnings": []
+}

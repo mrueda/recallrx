@@ -1,0 +1,51 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-09-24",
+  "expiry_dates": [
+    "02/2021",
+    "05/2021",
+    "04/2021",
+    "11/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17183",
+  "local_id": "ARS/2020/17183",
+  "lots": [
+    "1908130006",
+    "1911080043",
+    "1908290069",
+    "2002040018",
+    "1911080046"
+  ],
+  "manufacturer": "SANDOZ FARMACÉUTICA, S.A",
+  "medicine": "Retirada lots binocrit injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017183.1_ARS202017183_BINOCRIT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "665971"
+    },
+    {
+      "system": "CN",
+      "value": "665972"
+    },
+    {
+      "system": "CN",
+      "value": "665973"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-09-24",
+  "raw": {
+    "document_reference": "ARS/2020/17183",
+    "title": "Retirada lots binocrit injectable"
+  },
+  "reason": "Resultats fora d’especificacions d’una impuresa de degradació als estudis d’estabilitat en curs.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017183.1_ARS202017183_BINOCRIT.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

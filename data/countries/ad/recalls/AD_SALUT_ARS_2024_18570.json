@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-02-13",
+  "expiry_dates": [
+    "11/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18570",
+  "local_id": "ARS/2024/18570",
+  "lots": [
+    "19225319A"
+  ],
+  "manufacturer": "INDUSTRIAL FARMACÉUTICA CANTABRIA, S.A.",
+  "medicine": "IMUNOCARE 50 MG/G CREMA 24 sobres unidosis de 250 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418570.ARS202418570_IMUNOCARE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "701283"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-02-13",
+  "raw": {
+    "document_reference": "ARS/2024/18570",
+    "title": "Retirada lot imunocare 50 mg/g crema 24 sobre"
+  },
+  "reason": "Resultat fora d’especificacions en la valoració de substància activa.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418570.ARS202418570_IMUNOCARE.pdf",
+  "warnings": []
+}

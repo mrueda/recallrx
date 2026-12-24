@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-07-11",
+  "expiry_dates": [
+    "31/05/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18336",
+  "local_id": "ARS/2023/18336",
+  "lots": [
+    "1996A"
+  ],
+  "manufacturer": "MARION MERRELL, S.A.",
+  "medicine": "SABRILEX 500 mg GRANULADO PARA SOLUCION ORAL, 50 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318336.1_ARS202318336_SABRILEX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "743633"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-07-11",
+  "raw": {
+    "document_reference": "ARS/2023/18336",
+    "title": "Retirada lot sabrilex 500 mg"
+  },
+  "reason": "Possible presència de traces de tiaprida.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318336.1_ARS202318336_SABRILEX.pdf",
+  "warnings": []
+}

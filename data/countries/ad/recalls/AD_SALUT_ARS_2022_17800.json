@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-04-22",
+  "expiry_dates": [
+    "06/2022",
+    "07/2022",
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17800",
+  "local_id": "ARS/2022/17800",
+  "lots": [
+    "1008212",
+    "1008320",
+    "1106001"
+  ],
+  "manufacturer": "ARISTO PHARMA IBERIA, S.L.",
+  "medicine": "Retirada ac alendronico/colecalciferol aristo",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217800.1_ARS202217800_alendronic_colecalciferol.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "720437"
+    },
+    {
+      "system": "CN",
+      "value": "720439"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-22",
+  "raw": {
+    "document_reference": "ARS/2022/17800",
+    "title": "Retirada ac alendronico/colecalciferol aristo"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig de valoració del colecalciferol",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217800.1_ARS202217800_alendronic_colecalciferol.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

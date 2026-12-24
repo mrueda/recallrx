@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-06",
+  "expiry_dates": [
+    "09/2021",
+    "05/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17489",
+  "local_id": "ARS/2021/17489",
+  "lots": [
+    "00019384",
+    "DY1650"
+  ],
+  "manufacturer": "PFIZER",
+  "medicine": "Retirada lots champix comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117489.1_ARS202117489_CHAMPIX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400927332098"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937718448"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-06",
+  "raw": {
+    "document_reference": "ARS/2021/17489",
+    "title": "Retirada lots champix comprimits"
+  },
+  "reason": "Presència d’una impuresa (N-nitroso-vareniclina) a una taxa superior als límits acceptables al medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117489.1_ARS202117489_CHAMPIX.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-11-16",
+  "expiry_dates": [
+    "10/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17256",
+  "local_id": "ARS/2020/17256",
+  "lots": [
+    "6001647"
+  ],
+  "manufacturer": "Laboratoires Servier",
+  "medicine": "LONSURF 15 MG/6,14 MG, 20 comprimits AMM: 34009 300 577 7 3",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017256.1_ARS202017256_LONSURF.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-11-16",
+  "raw": {
+    "document_reference": "ARS/2020/17256",
+    "title": "Retirada lot lonsurf 15 mg/6 - 14 mg - 20 co"
+  },
+  "reason": "Error a la data de caducitat indicada a l’envàs i al blister. La data de caducitat 10/2022 ha esta impresa en lloc de 06/2022.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017256.1_ARS202017256_LONSURF.pdf",
+  "warnings": []
+}

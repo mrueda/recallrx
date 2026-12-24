@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-10-12",
+  "expiry_dates": [
+    "04/2023",
+    "06/2023",
+    "08/2023",
+    "10/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_18002",
+  "local_id": "ARS/2022/18002",
+  "lots": [
+    "13QDL192",
+    "13QFL293",
+    "13QIL063",
+    "13QLL041"
+  ],
+  "manufacturer": "Fresenius Kabi France",
+  "medicine": "VOLUVEN, solution pour perfusion, poche 500 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218002.1_ARS202218002_VOLUVEN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936740419"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-10-12",
+  "raw": {
+    "document_reference": "ARS/2022/18002",
+    "title": "Retirada lots voluven bossa 500 ml"
+  },
+  "reason": "D’acord amb la decisió de la UE, es procedeix a retirar tots els medicaments amb midó hidroxietílic atès que el balanç benefici risc és desfavorable, per l’augment del risc de dany renal i mort en poblacions de pacients determinades. Els envasos que es trobin en establiments que facin servir aquests medicaments exclusivament per la preparació de teixits i preparats per teràpia cel·lular, no es veuen afectats per aquesta retirada de lots.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218002.1_ARS202218002_VOLUVEN.pdf",
+  "warnings": []
+}

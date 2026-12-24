@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-07",
+  "expiry_dates": [
+    "06/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_17731",
+  "local_id": "ARS/2022/17731",
+  "lots": [
+    "1A326"
+  ],
+  "manufacturer": "Chaix et Du Marais",
+  "medicine": "CHLORURE DE SODIUM HYPERTONIQUE 20 % LAVOISIER, solution à diluer injectable – boite de 10 ampoules en verre de 10 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217731.1_ARS20221773_NaCl_LAVOISIER.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936341364"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-07",
+  "raw": {
+    "document_reference": "ARS/2022/17731",
+    "title": "Retirada lot nacl hipertònic 20 % lavoisier"
+  },
+  "reason": "Risc de presència de fissures a la base de les ampolles de vidre",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217731.1_ARS20221773_NaCl_LAVOISIER.pdf",
+  "warnings": []
+}

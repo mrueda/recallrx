@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-08-06",
+  "expiry_dates": [
+    "28/02/2025",
+    "30/04/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18793",
+  "local_id": "ARS/2024/18793",
+  "lots": [
+    "22106407",
+    "22201405"
+  ],
+  "manufacturer": "B. BRAUN MEDICAL, S.A.",
+  "medicine": "AGUA PARA PREPARACIONES INYECTABLES B.BRAUN DISOLVENTE PARA USO PARENTERAL,500 ampollas de 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418793.ARS202418793_AGUA_INYECTABLE.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "721866"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-08-06",
+  "raw": {
+    "document_reference": "ARS/2024/18793",
+    "title": "Retirada lots agua preparaciones inyectables"
+  },
+  "reason": "Detecció d’una contaminació creuada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418793.ARS202418793_AGUA_INYECTABLE.pdf",
+  "warnings": []
+}

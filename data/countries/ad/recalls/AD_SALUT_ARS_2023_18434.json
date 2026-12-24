@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-10-06",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18434",
+  "local_id": "ARS/2023/18434",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots pantopazole zentiva 40 mg 10 f",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318434.ARS202318434_Pantoprazole.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2023-10-06",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lots pantopazole zentiva 40 mg 10 f"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318434.ARS202318434_Pantoprazole.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-04-21",
+  "expiry_dates": [
+    "10/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17400",
+  "local_id": "ARS/2021/17400",
+  "lots": [
+    "OC309"
+  ],
+  "manufacturer": "HORUS PHARMA",
+  "medicine": "OCUFEN 0,12 mg/ 0,4 ml, collyre en récipient unidose - Boite de 20 unidoses",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117400.1_ARS202117400_OCUFEN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933443498"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-04-21",
+  "raw": {
+    "document_reference": "ARS/2021/17400",
+    "title": "Retirada lot ocufen 0 - 12 mg/ 0 - 4 ml col·l"
+  },
+  "reason": "Detecció de 10 unidosis que contenen una solució de color groc sense menció del número de lot ni de la data de caducitat, en un envàs d’Ocufen. Les unidosis d’Ocufen s’emplenen normalment amb una solució incolora.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117400.1_ARS202117400_OCUFEN.pdf",
+  "warnings": []
+}

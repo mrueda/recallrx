@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-03-25",
+  "expiry_dates": [
+    "04/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19079",
+  "local_id": "ARS/2025/19079",
+  "lots": [
+    "T1859",
+    "T1860"
+  ],
+  "manufacturer": "ARROW GÉNÉRIQUES",
+  "medicine": "FLUCONAZOLE ARROW 10 mg/ml, poudre pour suspension buvable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519079.ARS202519079_FLUCONAZOLE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937807609"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-03-25",
+  "raw": {
+    "document_reference": "ARS/2025/19079",
+    "title": "Retirada lots fluconazole arrow 10mg/ml pols"
+  },
+  "reason": "Detecció d’una no conformitat a l’etiqueta de tots el flascons d’aquests dos lots. Atès que aquesta etiqueta serveix com a referència per la reconstitució de la suspensió, aquesta no conformitat pot conduir a una major dilució de la suspensió.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519079.ARS202519079_FLUCONAZOLE.pdf",
+  "warnings": []
+}

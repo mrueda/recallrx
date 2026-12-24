@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-26",
+  "expiry_dates": [
+    "30/06/2023",
+    "30/12/2024",
+    "30/03/2025",
+    "30/09/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18111",
+  "local_id": "ARS/2023/18111",
+  "lots": [
+    "S001A",
+    "S002A",
+    "S003A",
+    "S004A",
+    "T001A",
+    "V001B",
+    "V002A",
+    "V003A",
+    "V008A"
+  ],
+  "manufacturer": "LABORATORIOS ALTER, S.A.",
+  "medicine": "AZITROMICINA ALTER 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 3 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318111.1_ARS202318111_AZITROMICINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "653192"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-26",
+  "raw": {
+    "document_reference": "ARS/2023/18111",
+    "title": "Retirada lots azitromicina alter 500 mg"
+  },
+  "reason": "Detecció de diferents errors en el prospecte inclòs en els esmentats lots. Podeu consultar el prospecte correcte a la web del CIMA: Centro de información de medicamentós de la AEMPS (https://cima.aemps.es/cima/publico/home.html)",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318111.1_ARS202318111_AZITROMICINA.pdf",
+  "warnings": []
+}

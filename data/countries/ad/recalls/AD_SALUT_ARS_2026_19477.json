@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-03-05",
+  "expiry_dates": [
+    "12/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19477",
+  "local_id": "ARS/2026/19477",
+  "lots": [
+    "4T92E"
+  ],
+  "manufacturer": "SANTEN PHARMACEUTICAL SPAIN, S.L.",
+  "medicine": "IKERVIS 1 mg/ml colirio en emulsion 30 envases unidosis de 0,3 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619477.ARS202619477_IKERVIS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "707966"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-05",
+  "raw": {
+    "document_reference": "ARS/2026/19477",
+    "title": "Retirada lot ikervis"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions en l’assaig de contingut del principi actiu.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619477.ARS202619477_IKERVIS.pdf",
+  "warnings": []
+}

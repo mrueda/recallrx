@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-07-04",
+  "expiry_dates": [
+    "09/2024",
+    "10/2024",
+    "01/2025",
+    "02/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18752",
+  "local_id": "ARS/2024/18752",
+  "lots": [
+    "NN4021003A",
+    "OLASD22018D",
+    "OLASD23001A",
+    "OLASD23002A",
+    "OLASC22010A",
+    "OLASC23003A",
+    "OLASB22016E",
+    "OLASB23004F"
+  ],
+  "manufacturer": "Laboratoire Arrow",
+  "medicine": "Retirada lots genèrics arrow",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418752.ARS202418752_ARROW.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930222133"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-04",
+  "raw": {
+    "document_reference": "ARS/2024/18752",
+    "title": "Retirada lots genèrics arrow"
+  },
+  "reason": "Decisió de suspensió de l’autorització de comercialització d’aquesta especialitat, a causa d’una reavaluació europea que va concloure l’absència de demostració de bioequivalència entre aquesta especialitat genèrica i la de referència",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418752.ARS202418752_ARROW.pdf",
+  "warnings": []
+}

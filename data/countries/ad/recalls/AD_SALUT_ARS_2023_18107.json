@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-24",
+  "expiry_dates": [
+    "10/2023",
+    "06/2024",
+    "07/2024",
+    "02/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18107",
+  "local_id": "ARS/2023/18107",
+  "lots": [
+    "G204048",
+    "G214928",
+    "G215360",
+    "G215361",
+    "G226006",
+    "G226007"
+  ],
+  "manufacturer": "BAYER HEALTHCARE",
+  "medicine": "LAROSCORBINE 1 G/5 ML, solution injectable I.V. en ampoule - Boite de 6 ampoules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318107.1_ARS202318107_LAROSCORBINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934213571"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-24",
+  "raw": {
+    "document_reference": "ARS/2023/18107",
+    "title": "Retirada lots laroscorbine 1 g/5 ml 6 amp."
+  },
+  "reason": "Detecció de partícules en la solució d’algunes ampul·les",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318107.1_ARS202318107_LAROSCORBINE.pdf",
+  "warnings": []
+}

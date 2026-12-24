@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-31",
+  "expiry_dates": [
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17122",
+  "local_id": "ARS/2020/17122",
+  "lots": [
+    "122R"
+  ],
+  "manufacturer": "KERN PHARMA, S.L",
+  "medicine": "TOPIRAMATO KERN PHARMA 100 mg 60 comprimits C.N: 658916",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017122.1_ARS202017122_Topiramato.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "658861"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-07-31",
+  "raw": {
+    "document_reference": "ARS/2020/17122",
+    "title": "Retirada lot topiramato kern pharma 100 mg"
+  },
+  "reason": "Detecció d’una unitat del lot 122R del medicament esmentat identificada al condicionament secundari com a TOPIRAMATO KERN PHARMA 50 mg 60 comprimidos (CN:658861). La dosi indicada al condicionament primari és correcta: 100 mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017122.1_ARS202017122_Topiramato.pdf",
+  "warnings": []
+}

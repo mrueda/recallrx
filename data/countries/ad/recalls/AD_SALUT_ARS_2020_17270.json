@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-11-27",
+  "expiry_dates": [
+    "07/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17270",
+  "local_id": "ARS/2020/17270",
+  "lots": [
+    "160531",
+    "160532"
+  ],
+  "manufacturer": "TEVA SANTE",
+  "medicine": "ACETYLCYSTEINE TEVA CONSEIL 200 mg SANS SUCRE, pols per solució bevible 18 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017270.1_ARS202017270_ACETILCISTEINA_TEVA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400926691387"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-11-27",
+  "raw": {
+    "document_reference": "ARS/2020/17270",
+    "title": "Retirada lot acetylcysteine teva conseil 200"
+  },
+  "reason": "Aquesta retirada es produeix després del descobriment d'una incoherència relacionada amb la població objectiu esmentada en alguns o tots els envasos.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017270.1_ARS202017270_ACETILCISTEINA_TEVA.pdf",
+  "warnings": []
+}

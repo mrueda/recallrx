@@ -1,0 +1,70 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-03-17",
+  "expiry_dates": [
+    "04/2025",
+    "06/2026",
+    "10/2025",
+    "01/2026",
+    "07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19068",
+  "local_id": "ARS/2025/19068",
+  "lots": [
+    "BCTC23001",
+    "BCTC23002",
+    "BCTC24001",
+    "BCTC24002",
+    "ACTC23001",
+    "ACTC24002",
+    "MCTD23001",
+    "MCTD23002",
+    "MCTD23003",
+    "MCTD23004",
+    "MCTD23005",
+    "MCTD23006",
+    "MCTD23007",
+    "MCTD23008",
+    "MCTD23009",
+    "MCTD23010",
+    "MCTD23011",
+    "MCTD23012",
+    "MCTD23013",
+    "MCTD24001",
+    "MCTD24002",
+    "MCTD24004",
+    "MCTD24005"
+  ],
+  "manufacturer": "MABO-FARMA, S.A",
+  "medicine": "Retirada lots cefixima mabo comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519068.ARS202519068_CEFIXIMA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "727482"
+    },
+    {
+      "system": "CN",
+      "value": "727483"
+    },
+    {
+      "system": "CN",
+      "value": "727485"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-03-17",
+  "raw": {
+    "document_reference": "ARS/2025/19068",
+    "title": "Retirada lots cefixima mabo comprimits"
+  },
+  "reason": "Incompliment de les normes de correcta fabricació del fabricant",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519068.ARS202519068_CEFIXIMA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

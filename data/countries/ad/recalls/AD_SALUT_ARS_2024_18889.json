@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-10-07",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18889",
+  "local_id": "ARS/2024/18889",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "JULIETTE CAPSULE LCARNITINE LEPIDIUM cápsulas Juliette_makeup_artiste.oficial",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418889.ARS-202418889_MEDICAMENT_IL%B7LEGAL_JULIETTE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-10-07",
+  "raw": {
+    "document_reference": "ARS/2024/18889",
+    "title": "Medicaments il·legal"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu sibutramina, anorexigen estructuralment relacionat amb l’amfetamina. Proporciona sensació de sacietat i té efecte termogènic. La presència d’aquest principi actiu confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquest producte es presenta com a producte natural, ocultant al consumidor la seva veritable composició i donant informació enganyosa sobre seguretat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418889.ARS-202418889_MEDICAMENT_IL%B7LEGAL_JULIETTE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

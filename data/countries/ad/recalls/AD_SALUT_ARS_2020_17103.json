@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-16",
+  "expiry_dates": [
+    "31/12/2020",
+    "30/06/2021",
+    "31/08/2021",
+    "30/06/2022",
+    "31/12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17103",
+  "local_id": "ARS/2020/17103",
+  "lots": [
+    "N17445C",
+    "P13212F",
+    "P13756M",
+    "R13648C",
+    "R17378E"
+  ],
+  "manufacturer": "FERRING, S.A.U.",
+  "medicine": "OCTOSTIM 1,5 mg/ml SOLUCIÓN PARA PULVERIZACIÓN NASAL, 1 flascó de 2,5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017103.1_signat_ARS202017103_OCTOSTIM.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "840686"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-07-16",
+  "raw": {
+    "document_reference": "ARS/2020/17103",
+    "title": "Retirada lots octostim 1 - 5 mg/ml solución"
+  },
+  "reason": "Detecció de resultats fora de les especificacions pel que fa al contingut de principi actiu i de l’excipient Clorur de benzalconi.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017103.1_signat_ARS202017103_OCTOSTIM.pdf",
+  "warnings": []
+}

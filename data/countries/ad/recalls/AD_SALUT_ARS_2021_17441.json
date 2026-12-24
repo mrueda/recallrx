@@ -1,0 +1,59 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-05-28",
+  "expiry_dates": [
+    "11/2023",
+    "04/2023",
+    "03/2023",
+    "01/2023",
+    "10/2022",
+    "07/2022",
+    "04/2022",
+    "11/2021",
+    "09/2021",
+    "08/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17441",
+  "local_id": "ARS/2021/17441",
+  "lots": [
+    "N0165B01",
+    "N0149B05",
+    "N0148B01",
+    "N0146B06",
+    "N0145B05",
+    "N0141B06",
+    "N0139B02",
+    "N0138B01",
+    "N0137B06",
+    "N0136B03",
+    "N0131B02",
+    "N0125B01",
+    "N0118B03",
+    "N0117B04",
+    "N0114B03",
+    "N0111B05",
+    "N0110B04"
+  ],
+  "manufacturer": "ROCHE",
+  "medicine": "ROVALCYTE 50 MG/ML, poudre pour solution buvable, 12 g de poudre pour solution buvable en flacon (verre brun) + 2 seringues pour administration orale",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117441.1_ARS202117437_ROVALCYTE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938673371"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-05-28",
+  "raw": {
+    "document_reference": "ARS/2021/17441",
+    "title": "Retirada lots rovalcyte 50 mg/ml solució"
+  },
+  "reason": "Modificació de la graduació de la nova xeringa per administració oral del medicament (de mg a ml). L’antiga xeringa graduada en mg amb èmbol verd ha estat substituïda per una xeringa graduada en ml amb èmbol transparent. El pacient ha de llançar totes les xeringues amb èmbol verd, una vegada acabi l’envàs que està fent servir.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117441.1_ARS202117437_ROVALCYTE.pdf",
+  "warnings": []
+}

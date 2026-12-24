@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-08-07",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17137",
+  "local_id": "ARS/2020/17137",
+  "lots": [],
+  "manufacturer": "SANDOZ",
+  "medicine": "VALPROATE DE SODIUM SANDOZ L.P. 500 mg, envàs de 30 comprimits AMM: 34009 398 485 32",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017137.1_ARS202017137_valproat_sandoz.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-08-07",
+  "raw": {
+    "document_reference": "ARS/2020/17137",
+    "title": "Retirada lots valproate de sodium sandoz l.p."
+  },
+  "reason": "S’ha detectat que aquest lot té l’envàs antic.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017137.1_ARS202017137_valproat_sandoz.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

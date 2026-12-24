@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-10-03",
+  "expiry_dates": [
+    "01/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19305",
+  "local_id": "ARS/2025/19305",
+  "lots": [
+    "230314",
+    "230198"
+  ],
+  "manufacturer": "TOWA PHARMACEUTICAL, S.A",
+  "medicine": "Retirada lots duloxetina pensa pharma 60 mg c",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519305.ARS202519305_DULOXETINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "704751"
+    },
+    {
+      "system": "CN",
+      "value": "706553"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-03",
+  "raw": {
+    "document_reference": "ARS/2025/19305",
+    "title": "Retirada lots duloxetina pensa pharma 60 mg c"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519305.ARS202519305_DULOXETINA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

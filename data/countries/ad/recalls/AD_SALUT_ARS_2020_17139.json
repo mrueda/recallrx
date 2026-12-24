@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-08-11",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17139",
+  "local_id": "ARS/2020/17139",
+  "lots": [],
+  "manufacturer": "LE VET B.V.",
+  "medicine": "FLOXABACTIN 15 MG COMPRIMIDOS PARA GATOS Y PERROS",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017139.1_ARS202017139_FLOXABACTIN_VET.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-08-11",
+  "raw": {
+    "document_reference": "ARS/2020/17139",
+    "title": "Retirada lots floxabactin 15mg perros y gatos"
+  },
+  "reason": "Error en el prospecte a l’apartat de Posología para cada especie, modo y vía de administración que pot tenir com a conseqüència una infradosificació dels animals tractats i un risc més gran de desenvolupar resistències als antibiòtics",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017139.1_ARS202017139_FLOXABACTIN_VET.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

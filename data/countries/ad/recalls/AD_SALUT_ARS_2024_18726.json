@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-06-17",
+  "expiry_dates": [
+    "09/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18726",
+  "local_id": "ARS/2024/18726",
+  "lots": [
+    "M343A9423",
+    "M343A9426"
+  ],
+  "manufacturer": "LABORATOIRE OCTAPHARMA",
+  "medicine": "OCTAPLASLG, poudre et solvant pour solution pour perfusion – Poudre en flacon (verre) et 190 mL de solvant en poche. Groupe sanguin AB.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418726.ARS202418726_OCTAPLASLG.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400955094197"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-06-17",
+  "raw": {
+    "document_reference": "ARS/2024/18726",
+    "title": "Retirada lots octaplaslg solució perfusió"
+  },
+  "reason": "Resultat no conforme en un estudi d’estabilitat d’aquests lots.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418726.ARS202418726_OCTAPLASLG.pdf",
+  "warnings": []
+}

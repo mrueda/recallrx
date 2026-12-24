@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-19",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17652",
+  "local_id": "ARS/2021/17652",
+  "lots": [],
+  "manufacturer": "GIFRER BARBEZAT",
+  "medicine": "Retirada lots amukine 0 - 06%",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117652.1_ARS202017652_AMUKINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933683443"
+    },
+    {
+      "system": "CIP",
+      "value": "3400935515513"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-19",
+  "raw": {
+    "document_reference": "ARS/2021/17652",
+    "title": "Retirada lots amukine 0 - 06%"
+  },
+  "reason": "Resultat fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117652.1_ARS202017652_AMUKINE.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

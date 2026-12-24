@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-06-28",
+  "expiry_dates": [
+    "01/2027"
+  ],
+  "id": "AD_SALUT_ARS_2024_18742",
+  "local_id": "ARS/2024/18742",
+  "lots": [
+    "0003605"
+  ],
+  "manufacturer": "Laboratoire Centre Lab",
+  "medicine": "Bicarbonate de sodium 500 mg T1 ivoire gélules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418742.ARS202418742_BICARBONATE_SODIUM.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-06-28",
+  "raw": {
+    "document_reference": "ARS/2024/18742",
+    "title": "Retirada lots bicarbonate sodium 500 mg"
+  },
+  "reason": "Error d’inscripció del número de lot a un dels alvèols del blister. Consta inscrit el lot 0003635 en lloc del lot 0003605",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418742.ARS202418742_BICARBONATE_SODIUM.pdf",
+  "warnings": []
+}

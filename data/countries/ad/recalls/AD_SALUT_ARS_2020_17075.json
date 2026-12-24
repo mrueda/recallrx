@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-06-22",
+  "expiry_dates": [
+    "02/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17075",
+  "local_id": "ARS/2020/17075",
+  "lots": [
+    "20105",
+    "20106"
+  ],
+  "manufacturer": "Laboratoire P&G Health France.",
+  "medicine": "ANGI-SPRAY MAL DE GORGE CHLORHEXIDINE/LIDOCAÏNE, col·lutori. AMM: 3400930425657",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017075.1_signat_ARS202017075_ANGI-SPRAY.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-06-22",
+  "raw": {
+    "document_reference": "ARS/2020/17075",
+    "title": "Retirada lots angi-spray mal de gorge"
+  },
+  "reason": "S’ha detectat la presència de cristalls de clorhexidina.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017075.1_signat_ARS202017075_ANGI-SPRAY.pdf",
+  "warnings": []
+}

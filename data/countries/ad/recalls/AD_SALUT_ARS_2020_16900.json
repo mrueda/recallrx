@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-02-10",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16900",
+  "local_id": "ARS/2020/16900",
+  "lots": [],
+  "manufacturer": "Fórmules magistrals de la Farmàcia Aquilino Corral Aragón",
+  "medicine": "FÓRMULES MAGISTRALS ESTÈRILS, tant les de preparació asèptica com les d’esterilització terminal.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016900.1_signat_ARS202016883_FM_ampliacio_%281%29.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-02-10",
+  "raw": {
+    "document_reference": "ARS/2020/16900",
+    "title": "Ampliació retirada fórmules magistrals"
+  },
+  "reason": "D'acord amb les deficiències trobades en les successives visites d'inspecció realitzades per la Conselleria de Sanitat de la Comunitat de Madrid a l'esmentada oficina de farmàcia, no es pot garantir l'esterilitat dels medicaments elaborats a les seves instal·lacions.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016900.1_signat_ARS202016883_FM_ampliacio_%281%29.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

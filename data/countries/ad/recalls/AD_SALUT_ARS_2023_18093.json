@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-11",
+  "expiry_dates": [
+    "12/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18093",
+  "local_id": "ARS/2023/18093",
+  "lots": [
+    "2109298"
+  ],
+  "manufacturer": "LABORATOIRE AGUETTANT",
+  "medicine": "Glucose 5 % Proamp, solution injectable - en boite de 50 ampoules de 10 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318093.1_ARS202318093_GLUCOSE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937173599"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-11",
+  "raw": {
+    "document_reference": "ARS/2023/18093",
+    "title": "Retirada lot glucose 5%"
+  },
+  "reason": "Detecció de la presència, en una capsa de “Glucose 5% Pramp, solution injectable” d’aquest lot, un prospecte de l’especialitat “Glucose 30% Proamp, solution injectable”. L’anomalia es limita únicament al condicionament secundari. El contingut de les ampolles correspon a l’etiquetat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318093.1_ARS202318093_GLUCOSE.pdf",
+  "warnings": []
+}

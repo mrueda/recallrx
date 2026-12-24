@@ -1,0 +1,49 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-07-30",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18788",
+  "local_id": "ARS/2024/18788",
+  "lots": [],
+  "manufacturer": "LABORATORIOS CINFA, S.A.",
+  "medicine": "Retirada lots atomoxetina cinfa",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418788.ARS202418788_ATOMOXETINA_CINFA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "719099"
+    },
+    {
+      "system": "CN",
+      "value": "719098"
+    },
+    {
+      "system": "CN",
+      "value": "719110"
+    },
+    {
+      "system": "CN",
+      "value": "719111"
+    },
+    {
+      "system": "CN",
+      "value": "719119"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-30",
+  "raw": {
+    "document_reference": "ARS/2024/18788",
+    "title": "Retirada lots atomoxetina cinfa"
+  },
+  "reason": "Resultats fora d’especificacions en un o més paràmetres, com ara el contingut.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418788.ARS202418788_ATOMOXETINA_CINFA.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

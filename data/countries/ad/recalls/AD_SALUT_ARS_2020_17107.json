@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-17",
+  "expiry_dates": [
+    "12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17107",
+  "local_id": "ARS/2020/17107",
+  "lots": [
+    "201611",
+    "201612"
+  ],
+  "manufacturer": "Laboratoire Biogaran",
+  "medicine": "DUTASTERIDE/TAMSULOSINE BIOGARAN 0,5 mg/0,4 mg, CÀPSULES AMM: 34009 301 887 3 6",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017107.1_signat_ARS202017107_DUTASTERIDE-TAMSULOSINE_BIOGARAN.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-17",
+  "raw": {
+    "document_reference": "ARS/2020/17107",
+    "title": "Retirada lots dutasteride/tamsulosine biogara"
+  },
+  "reason": "S’ha detectat que no apareix el número de lot ni la data de caducitat en alguns blísters.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017107.1_signat_ARS202017107_DUTASTERIDE-TAMSULOSINE_BIOGARAN.pdf",
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-02-10",
+  "expiry_dates": [
+    "12/2023",
+    "01/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18139",
+  "local_id": "ARS/2023/18139",
+  "lots": [
+    "220657",
+    "220752",
+    "220658",
+    "220753",
+    "220755",
+    "220662"
+  ],
+  "manufacturer": "INSTITUTO BIOQUÍMICO IBERICO IBSA, S.L.",
+  "medicine": "Retirada lots solsint solució oral",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318139.1_ARS202318139_SOLSINT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "729906"
+    },
+    {
+      "system": "CN",
+      "value": "729908"
+    },
+    {
+      "system": "CN",
+      "value": "729889"
+    },
+    {
+      "system": "CN",
+      "value": "729893"
+    },
+    {
+      "system": "CN",
+      "value": "729895"
+    },
+    {
+      "system": "CN",
+      "value": "729901"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-02-10",
+  "raw": {
+    "document_reference": "ARS/2023/18139",
+    "title": "Retirada lots solsint solució oral"
+  },
+  "reason": "Resultat fora d’especificacions en el contingut en principi actiu",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318139.1_ARS202318139_SOLSINT.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

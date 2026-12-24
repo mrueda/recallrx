@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-02-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19049",
+  "local_id": "ARS/2025/19049",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "BIKINI FORTE cápsulas",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519049.ARS202519049_MEDICAMENT_IL%B7LEGAL_BIKINI_FORTE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-02-28",
+  "raw": {
+    "document_reference": "ARS/2025/19049",
+    "title": "Retirada medicament il·legal bikini forte càp"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu sibutramina, anorexigen relacionat estructuralment amb l’amfetamina, que actua inhibint la recaptació de noradrenalina, de serotonina i en menor mesura de dopamina. Proporciona sensació de sacietat i produeix efecte termogènic. La presència d’aquests principi actiu li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519049.ARS202519049_MEDICAMENT_IL%B7LEGAL_BIKINI_FORTE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

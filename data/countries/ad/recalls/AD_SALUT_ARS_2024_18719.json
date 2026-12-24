@@ -1,0 +1,39 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-06-14",
+  "expiry_dates": [
+    "02/2026",
+    "03/2026",
+    "10/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18719",
+  "local_id": "ARS/2024/18719",
+  "lots": [
+    "L230097",
+    "L230094",
+    "L230194",
+    "L230801"
+  ],
+  "manufacturer": "LABORATOIRE BIOGARAN",
+  "medicine": "Ibuprofène Biogaran Conseil 400 mg, capsule molle",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418719.ARS202418719_IBUPROFENE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930258613"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-06-14",
+  "raw": {
+    "document_reference": "ARS/2024/18719",
+    "title": "Retirada lots ibuprofène biogaran 400 mg"
+  },
+  "reason": "Decisió de suspensió de l’autorització de comercialització d’aquesta especialitat. A causa d’una reavaluació europea que va concloure l’absència de demostració de bioequivalència entre aquesta especialitat genèrica i la de referència.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418719.ARS202418719_IBUPROFENE.pdf",
+  "warnings": []
+}

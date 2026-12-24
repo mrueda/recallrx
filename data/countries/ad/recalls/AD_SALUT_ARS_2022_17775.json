@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-04-01",
+  "expiry_dates": [
+    "07/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17775",
+  "local_id": "ARS/2022/17775",
+  "lots": [
+    "110122"
+  ],
+  "manufacturer": "NEURAXPHARM SPAIN, S.L.U.",
+  "medicine": "SEMONIC 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA 30 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217775.1_ARS202217775_SEMONIC.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "725946"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-01",
+  "raw": {
+    "document_reference": "ARS/2022/17775",
+    "title": "Retirada lot semonic 200 mg 30 comprimits"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions als estudis d’estabilitat en un altre lot procedent del mateix granel",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217775.1_ARS202217775_SEMONIC.pdf",
+  "warnings": []
+}

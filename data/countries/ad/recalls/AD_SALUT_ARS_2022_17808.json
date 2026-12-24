@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-04-26",
+  "expiry_dates": [
+    "10/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17808",
+  "local_id": "ARS/2022/17808",
+  "lots": [
+    "FS4S"
+  ],
+  "manufacturer": "GLAXOSMITHKLINE, S.A.",
+  "medicine": "ZINNAT 250 mg GRANULADO PARA SUSPENSION ORAL, 10 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217808.1_ARS202217808_ZINNAT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "695631"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-04-26",
+  "raw": {
+    "document_reference": "ARS/2022/17808",
+    "title": "Retirada lot zinnat 250 mg granulat 10 sobres"
+  },
+  "reason": "Resultat fora d’especificacions a l’assaig d’estabilitat als assaigs d’aparença, humitat i impuresa",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217808.1_ARS202217808_ZINNAT.pdf",
+  "warnings": []
+}

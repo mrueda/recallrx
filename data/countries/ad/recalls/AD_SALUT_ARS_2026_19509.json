@@ -1,0 +1,39 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-03-27",
+  "expiry_dates": [
+    "10/2028",
+    "11/2028",
+    "08/2028",
+    "07/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19509",
+  "local_id": "ARS/2026/19509",
+  "lots": [
+    "17324090",
+    "17361386",
+    "17364400",
+    "17364401",
+    "17264301",
+    "17264302",
+    "17302277",
+    "17323156"
+  ],
+  "manufacturer": "Laboratoire GE Healthcare SAS",
+  "medicine": "Retirada lots omnipaque i visipaque fr",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619509.ARS202619509_OMNIPAQUE_FR.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-03-27",
+  "raw": {
+    "document_reference": "ARS/2026/19509",
+    "title": "Retirada lots omnipaque i visipaque fr"
+  },
+  "reason": "Detecció de partícules adherides a la paret interna d’uns vials. Si aquestes partícules es desprenen i no es detecten abans de la injecció, podrien suposar un risc per a la seguretat del pacient.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619509.ARS202619509_OMNIPAQUE_FR.pdf",
+  "warnings": []
+}

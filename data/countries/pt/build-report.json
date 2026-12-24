@@ -1,8 +1,8 @@
 {
   "reports": [
     {
-      "accepted": 17,
-      "candidates": 26,
+      "accepted": 19,
+      "candidates": 27,
       "country": "pt",
       "discovery": "recent_alerts",
       "fallback_records": 0,
@@ -11,13 +11,8 @@
       "rejected": [
         {
           "reason": "not_human_medicine_recall",
-          "title": "Recolha voluntária de lote do medicamento Duloxetina toLife (60mg, cápsula gastrorresistente)",
-          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13906863"
-        },
-        {
-          "reason": "not_human_medicine_recall",
-          "title": "Recolha voluntária de lotes do medicamento Mynzepli, Aflibercept 40 mg-ml (Solução injetável)",
-          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13881064"
+          "title": "Recolha voluntária do mercado de lote de Blossity Whitening Spray",
+          "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/13959627"
         },
         {
           "reason": "not_human_medicine_recall",
@@ -55,9 +50,9 @@
           "url": "https://www.infarmed.pt/web/infarmed/alertas/-/journal_content/56/15786/12249535"
         }
       ],
-      "semantic_retries": 0,
+      "semantic_retries": 1,
       "source": "pt_infarmed",
-      "stored_after": 107,
+      "stored_after": 109,
       "stored_before": 107,
       "warnings": []
     }

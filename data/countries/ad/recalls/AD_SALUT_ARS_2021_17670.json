@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-12-07",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17670",
+  "local_id": "ARS/2021/17670",
+  "lots": [],
+  "manufacturer": "Glaxosmithklane consumer Healthcare, S.A",
+  "medicine": "MULTICENTRUM INMUNO C 14 sobres C.N: 202019.1 MULTICENTRUM INMUNO C 28 sobres C.N: 202020.7 (complement alimentari)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117670.1_ARS202017670_MULTICENTRUM.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-12-07",
+  "raw": {
+    "document_reference": "ARS/2021/17670",
+    "title": "Retirada lots multicentrum inmuno c"
+  },
+  "reason": "Detecció de la substància òxid d’etilè al carbonat de calci utilitzat en aquest complement alimentari",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117670.1_ARS202017670_MULTICENTRUM.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

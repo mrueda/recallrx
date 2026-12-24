@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-02-10",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2026_19452",
+  "local_id": "ARS/2026/19452",
+  "lots": [],
+  "manufacturer": "Laboratoire Fagron",
+  "medicine": "Retirada lots erythromicine fagron de formula",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619452.ARS202519452_ERYTHROMYCINE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-02-10",
+  "raw": {
+    "document_reference": "ARS/2026/19452",
+    "title": "Retirada lots erythromicine fagron de formula"
+  },
+  "reason": "Detecció d’una declaració de no conformitat en les Bones pràctiques de fabricació de la planta de fabricació Sm Biomed.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619452.ARS202519452_ERYTHROMYCINE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

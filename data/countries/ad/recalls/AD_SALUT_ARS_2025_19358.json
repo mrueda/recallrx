@@ -1,0 +1,62 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-11-24",
+  "expiry_dates": [
+    "02/2027",
+    "06/2027",
+    "11/2026",
+    "01/2026",
+    "02/2026",
+    "05/2026",
+    "07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19358",
+  "local_id": "ARS/2025/19358",
+  "lots": [
+    "A25A1",
+    "A25C1",
+    "A2581",
+    "A2591",
+    "A27X1",
+    "A2801",
+    "A6MK2",
+    "A6ML1",
+    "A6MM1",
+    "A6MN1",
+    "XCKU1",
+    "XCKV1",
+    "XCKX1",
+    "X0RA1",
+    "X0R91",
+    "X1HX1",
+    "X5UF1",
+    "X60J1",
+    "X61X1",
+    "X86M1",
+    "X86N1",
+    "X86P1",
+    "X86R1"
+  ],
+  "manufacturer": "LABORATORIOS NORMON, S.A",
+  "medicine": "SITAGLIPTINA/METFORMINA NORMON 50 MG/1.000 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519358.ARS202519358_SITAGLIPTINA_METFORMINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "732411"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-11-24",
+  "raw": {
+    "document_reference": "ARS/2025/19358",
+    "title": "Retirada lots sitagliptina/metformina normon"
+  },
+  "reason": "Detecció d’impureses per sobre del límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519358.ARS202519358_SITAGLIPTINA_METFORMINA.pdf",
+  "warnings": []
+}

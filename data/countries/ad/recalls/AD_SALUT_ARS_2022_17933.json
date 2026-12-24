@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-08-02",
+  "expiry_dates": [
+    "12/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17933",
+  "local_id": "ARS/2022/17933",
+  "lots": [
+    "2109532"
+  ],
+  "manufacturer": "AGUETTANT",
+  "medicine": "CHLORURE DE SODIUM PROAMP 0,0585 g/ml (5,85%), solution à diluer pour perfusion, (en boite de 20 ampoules de 20 ml)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217933.1_ARS202217933_CHLORURE_SODIUM_PROAMP.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936694651"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-08-02",
+  "raw": {
+    "document_reference": "ARS/2022/17933",
+    "title": "Retirada lot chlorure de sodium proamp 5 - 85"
+  },
+  "reason": "Detecció d’algunes ampolles d’aquest lot condicionades en estoigs destinats a l’especialitat Chlorure de sodium Proamp 0,20 g/ml (20 %), solution à diluer pour perfusion (en boite de 20 ampoules de 20 ml). El defecte de qualitat només afecta l’estoig. Les ampolles, el prospecte i les dades variables (lot, caducitat, codi datamatrix) impreses a cada estoig, són conformes.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217933.1_ARS202217933_CHLORURE_SODIUM_PROAMP.pdf",
+  "warnings": []
+}

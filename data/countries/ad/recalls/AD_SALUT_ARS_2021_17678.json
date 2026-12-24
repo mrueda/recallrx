@@ -1,0 +1,39 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-12-15",
+  "expiry_dates": [
+    "31/03/2023",
+    "30/04/2023",
+    "31/07/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17678",
+  "local_id": "ARS/2021/17678",
+  "lots": [
+    "0139",
+    "0146",
+    "0196",
+    "1242"
+  ],
+  "manufacturer": "LABORATORIOS VICKS, S.L.",
+  "medicine": "INHALVICKS 396,7 MG/ML + 396,7 MG/ML BARRA NASAL , 1 aplicador",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117678.1_ARS202117678_INHALVICKS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "772178"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-12-15",
+  "raw": {
+    "document_reference": "ARS/2021/17678",
+    "title": "Retirada lot inhalvicks 396 - 7 mg/ml + barra"
+  },
+  "reason": "Algunes unitats han estat distribuïdes sense prospecte ni condicionament secundari. En concret, es tracta d’unitats dels lots esmentats incloses en els expositors amb número de lot 0139297900, 0146297900, 0196297900, 015029790A i 00902979B1. La resta d’unitats dels lots esmentats del medicament que no es troben en aquests expositors, s’han distribuït amb el prospecte i el condicionament secundari, pel que aquestes unitats etiquetades correctament no són objecte d’aquesta retirada i poden continuar en el mercat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117678.1_ARS202117678_INHALVICKS.pdf",
+  "warnings": []
+}

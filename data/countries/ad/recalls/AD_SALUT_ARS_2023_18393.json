@@ -1,0 +1,38 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-08-30",
+  "expiry_dates": [
+    "31/08/2023",
+    "28/02/2024",
+    "31/03/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18393",
+  "local_id": "ARS/2023/18393",
+  "lots": [
+    "21J004",
+    "22C049",
+    "22D022"
+  ],
+  "manufacturer": "BRILL PHARMA, S.L.",
+  "medicine": "KETOBRILL 0,25 mg/ml COLIRIO EN SOLUCIÓN EN ENVASE UNIDOSIS, 20 envases unidosis con 0,4 ml de colirio (CN: 697080)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318393.ARS202318393_KETOBRILL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "697080"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-08-30",
+  "raw": {
+    "document_reference": "ARS/2023/18393",
+    "title": "Retirada lots ketobrill"
+  },
+  "reason": "Detecció de la reutilització dels filtres estèrils en la seva fabricació sense que l’esmentada reutilització es trobés validada.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318393.ARS202318393_KETOBRILL.pdf",
+  "warnings": []
+}

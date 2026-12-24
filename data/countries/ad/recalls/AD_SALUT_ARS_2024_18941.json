@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-11-21",
+  "expiry_dates": [
+    "07/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18941",
+  "local_id": "ARS/2024/18941",
+  "lots": [
+    "JBM2300810F"
+  ],
+  "manufacturer": "Arrow Génériques",
+  "medicine": "Atorvastatine Arrow Génériques 10 mg – Flacon de 30 comprimés pelliculés",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418941.ARS202418941_ATORVASTATINE_ARROW.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930035320"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-11-21",
+  "raw": {
+    "document_reference": "ARS/2024/18941",
+    "title": "Retirada lot atorvastatine arrow"
+  },
+  "reason": "Aquesta retirada es duu a terme com a mesura de precaució després de la detecció d’un comprimit de Glicazide 30 mg LP (comprimit blanc oblong biconvex, gravat amb G30 només en una cara) en un blister de comprimits d’atorvastina d’aquest lot. Aquest error de condicionament, en el moment d’emissió de l’alerta, només ha estat reportat en un sol blister d’Atorvastatine Arrow Génériques 10 mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418941.ARS202418941_ATORVASTATINE_ARROW.pdf",
+  "warnings": []
+}

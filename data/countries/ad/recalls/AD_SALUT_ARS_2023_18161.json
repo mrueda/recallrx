@@ -1,0 +1,28 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-02-27",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2023_18161",
+  "local_id": "ARS/2023/18161",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retira lot tutukon",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2023-02-27",
+  "raw": {
+    "document_reference": "ARS/2023/18155",
+    "title": "Retira lot tutukon"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2023-02-27&data2=2023-02-27&_pagi_pg=1#ARS/2023/18161",
+  "warnings": [
+    "reference_mismatch",
+    "listing_only"
+  ]
+}

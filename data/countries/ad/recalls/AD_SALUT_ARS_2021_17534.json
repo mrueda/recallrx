@@ -1,0 +1,58 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-08-05",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17534",
+  "local_id": "ARS/2021/17534",
+  "lots": [],
+  "manufacturer": "LABORATORIO STADA, S.L",
+  "medicine": "Retirada lots medicaments stada",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117534.1_ARS202017534_IRBESARTAN_VALSARTAN_STADA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "724509"
+    },
+    {
+      "system": "CN",
+      "value": "724507"
+    },
+    {
+      "system": "CN",
+      "value": "679369"
+    },
+    {
+      "system": "CN",
+      "value": "679380"
+    },
+    {
+      "system": "CN",
+      "value": "672639"
+    },
+    {
+      "system": "CN",
+      "value": "687184"
+    },
+    {
+      "system": "CN",
+      "value": "687189"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-08-05",
+  "raw": {
+    "document_reference": "ARS/2020/17534",
+    "title": "Retirada lots medicaments stada"
+  },
+  "reason": "Presència d’una impuresa als principis actius irbesartan i valsartan en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117534.1_ARS202017534_IRBESARTAN_VALSARTAN_STADA.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-04-16",
+  "expiry_dates": [
+    "31/08/2026",
+    "31/10/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18644",
+  "local_id": "ARS/2024/18644",
+  "lots": [
+    "23I14",
+    "23K16",
+    "23K17"
+  ],
+  "manufacturer": "UCB PHARMA, S.A",
+  "medicine": "KEPPRA 100 mg/ml SOLUCION ORAL, 1 frasco de 150 ml con jeringa oral de 3 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418644.ARS202418644_KEPPRA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "663871"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-04-16",
+  "raw": {
+    "document_reference": "ARS/2024/18644",
+    "title": "Retirada lots keppra"
+  },
+  "reason": "Detecció de despreniment de la tinta vermella que marca la graduació de la xeringa dosificadora.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418644.ARS202418644_KEPPRA.pdf",
+  "warnings": []
+}

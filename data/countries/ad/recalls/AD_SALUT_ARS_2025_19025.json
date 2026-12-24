@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-02-13",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19025",
+  "local_id": "ARS/2025/19025",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot diaralia",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-02-13",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot diaralia"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2025-02-13&data2=2025-02-13&_pagi_pg=1#ARS/2025/19025",
+  "warnings": [
+    "listing_only"
+  ]
+}

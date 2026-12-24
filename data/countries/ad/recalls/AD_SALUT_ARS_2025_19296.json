@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-09-24",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_19296",
+  "local_id": "ARS/2025/19296",
+  "lots": [],
+  "manufacturer": "desconegut",
+  "medicine": "Cremes LEMON, PROAEGIS i DERMASA",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519296.ARS-202519296_MEDICAMENT_IL%B7LEGAL_.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-09-24",
+  "raw": {
+    "document_reference": "ARS/2025/19296",
+    "title": "Retirada medicaments il·legals"
+  },
+  "reason": "Aquests productes tenen en la seva composició els principis actius lidocaïna, prilocaïna, tetracaïna i àcid salicílic, que actuen com anestèsics locals bloquejant la transmissió dels impulsos nerviosos i disminuint la sensació de dolor. La presència d’aquests principis actius els hi confereixen la condició de medicaments segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No han estat avaluats, ni autoritzats com a medicaments i per tant la seva presència en el mercat és il·legal. L’absorció dels principis actius per la pell o les mucoses quan aquestes estan danyades, com passa en els procediments de tatuatges o maquillatge permanent (micropigmentació de llavis, disseny de celles, microblading...), pot comportar una major concentració en sang i un risc més alt d’efectes adversos.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519296.ARS-202519296_MEDICAMENT_IL%B7LEGAL_.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

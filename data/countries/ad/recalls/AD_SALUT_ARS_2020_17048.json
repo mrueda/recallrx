@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-05-29",
+  "expiry_dates": [
+    "10/2022",
+    "12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17048",
+  "local_id": "ARS/2020/17048",
+  "lots": [
+    "N705",
+    "N706",
+    "N713"
+  ],
+  "manufacturer": "LABORATORIOS SALVAT, S.A.",
+  "medicine": "CRISTALMINA 10 mg/ml SOLUCIÓN PARA PULVERIZACIÓN CUTÁNEA, 1 envàs de 25 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017048.1_signat_ARS202017048_cristalmina.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "661250"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-05-29",
+  "raw": {
+    "document_reference": "ARS/2020/17048",
+    "title": "Retirada lots cristalmina solució"
+  },
+  "reason": "Potencial contaminació microbiològica degut a que s’ha utilitzat per la seva fabricació un lot del principio actiu clorhexidina digluconat afectat per l’alerta ARS/2020/17036 enviada el 8/05/2020",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017048.1_signat_ARS202017048_cristalmina.pdf",
+  "warnings": []
+}

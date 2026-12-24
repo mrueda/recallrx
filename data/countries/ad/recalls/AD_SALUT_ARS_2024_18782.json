@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-07-26",
+  "expiry_dates": [
+    "04/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18782",
+  "local_id": "ARS/2024/18782",
+  "lots": [
+    "4N4RH"
+  ],
+  "manufacturer": "PIERRE FABRE MÉDICAMENT",
+  "medicine": "Retirada lot nicopass",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418782.ARS202418782_NICOPASS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937680554"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938730715"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-26",
+  "raw": {
+    "document_reference": "ARS/2024/18782",
+    "title": "Retirada lot nicopass"
+  },
+  "reason": "Utilització per error d’envasos de Nicopass 1.5 mg sans sucre eucalyptus 96 pastilles pel condicionament de blísters de Nicopass menthe fraîcheur 2,5 mg. La presència d’oli de soja a l’aroma de les pastilles de Nicopass 2,5 mg menthe fraicheur, exposa el pacient a un risc al·lèrgic.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418782.ARS202418782_NICOPASS.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

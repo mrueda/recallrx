@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-01-16",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2026_19421",
+  "local_id": "ARS/2026/19421",
+  "lots": [],
+  "manufacturer": "ADVANZ PHARMA SPAIN SL",
+  "medicine": "Retirada lots palmeux suspensió injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619421.ARS202619421_PALMEUX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "733736"
+    },
+    {
+      "system": "CN",
+      "value": "733735"
+    },
+    {
+      "system": "CN",
+      "value": "733734"
+    },
+    {
+      "system": "CN",
+      "value": "733737"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-01-16",
+  "raw": {
+    "document_reference": "ARS/2026/19421",
+    "title": "Retirada lots palmeux suspensió injectable"
+  },
+  "reason": "Deficiències detectades a la inspecció de normes de correcta fabricació del fabricant dels medicaments",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619421.ARS202619421_PALMEUX.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-02-05",
+  "expiry_dates": [
+    "04/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17347",
+  "local_id": "ARS/2021/17347",
+  "lots": [
+    "1104191",
+    "1104192"
+  ],
+  "manufacturer": "Laboratorios Gebro Pharma, S.A.",
+  "medicine": "UROCIN 10 mg, pols per solució injectable, perfusió i per solució intravesical",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117347.1_ARS202017347_UROCIN.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-02-05",
+  "raw": {
+    "document_reference": "ARS/2021/17347",
+    "title": "Retirada lots urocin 10 mg pols per solució"
+  },
+  "reason": "Resultats fora d’especificacions pel paràmetre partícules visibles, als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117347.1_ARS202017347_UROCIN.pdf",
+  "warnings": []
+}

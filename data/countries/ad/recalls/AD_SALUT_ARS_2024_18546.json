@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-01-23",
+  "expiry_dates": [
+    "03/2026",
+    "05/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18546",
+  "local_id": "ARS/2024/18546",
+  "lots": [
+    "23501V",
+    "23502V",
+    "23503V"
+  ],
+  "manufacturer": "LABORATORIO REIG JOFRÉ, S.A.",
+  "medicine": "SUGAMMADEX ORION 100 MG/ML SOLUCION INYECTABLE EFG, 10 viales de 5 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418546.ARS202418546_SUGAMMADEX%20ORION.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "762459"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-01-23",
+  "raw": {
+    "document_reference": "ARS/2024/18546",
+    "title": "Retirada lots sugammadex orion"
+  },
+  "reason": "Resultat fora d’especificacions en la determinació de partícules visibles en dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418546.ARS202418546_SUGAMMADEX%20ORION.pdf",
+  "warnings": []
+}

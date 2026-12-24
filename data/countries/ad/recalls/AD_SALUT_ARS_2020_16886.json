@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-01-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16886",
+  "local_id": "ARS/2020/16886",
+  "lots": [],
+  "manufacturer": "Laboratoires LEO",
+  "medicine": "PICATO 150 micrograms/gram, gel PICATO 500 micrograms/gram, gel",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016886.1_ARS202016886_PICATO.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-01-28",
+  "raw": {
+    "document_reference": "ARS/2020/16886",
+    "title": "Retirada picato gel"
+  },
+  "reason": "Decisió de l‘Agència Europea dels Medicaments de suspendre a tota Europa, com a mesura de precaució, les autoritzacions de comercialització del medicament Picato a l’espera de les conclusions de la reavaluació del balanç benefici/risc del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016886.1_ARS202016886_PICATO.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

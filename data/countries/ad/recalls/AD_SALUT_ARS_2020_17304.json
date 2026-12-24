@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-12-22",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17304",
+  "local_id": "ARS/2020/17304",
+  "lots": [],
+  "manufacturer": "BIOGARAN",
+  "medicine": "DESLORATADINE BIOGARAN 0,5 MG/ML solució bevible flascó de 150 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017304.1_ARS202017304_DESLORATADINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400941963940"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-22",
+  "raw": {
+    "document_reference": "ARS/2020/17304",
+    "title": "Retirada lot desloratadine biogaran 0 - 5 mg/"
+  },
+  "reason": "Error d’etiquetatge al flascó que conté una solució placebo",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017304.1_ARS202017304_DESLORATADINE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -49,6 +49,7 @@ const rows = [
   ['Spain', 'AEMPS'],
   ['Portugal', 'INFARMED'],
   ['France', 'ANSM'],
+  ['Andorra', 'Ministeri de Salut'],
 ];
 
 export default function Home() {
@@ -66,7 +67,7 @@ export default function Home() {
               <h1>Find medicine recall notices from official sources.</h1>
               <p className={styles.lede}>
                 RecallRx brings together public recall notices from medicines
-                authorities in Spain, Portugal, and France. It updates each day
+                authorities in Spain, Portugal, France and Andorra. It updates each day
                 and links every result to the original source.
               </p>
               <div className={styles.actions}>

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-01-22",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2025_18999",
+  "local_id": "ARS/2025/18999",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots pomalidomida viatris càpsules",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-01-22",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lots pomalidomida viatris càpsules"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2025-01-22&data2=2025-01-22&_pagi_pg=1#ARS/2025/18999",
+  "warnings": [
+    "listing_only"
+  ]
+}

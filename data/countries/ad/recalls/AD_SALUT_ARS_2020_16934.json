@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-03-03",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16934",
+  "local_id": "ARS/2020/16934",
+  "lots": [],
+  "manufacturer": "LABORATOIRE MAJORELLE i LABORATOIRE MYLAN",
+  "medicine": "Retirada lots sistemes de difusió vaginal",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016934.1_signat_ARS202016934_etonorgestrel.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930142165"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930142172"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930118948"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930118962"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-03-03",
+  "raw": {
+    "document_reference": "ARS/2020/16934",
+    "title": "Retirada lots sistemes de difusió vaginal"
+  },
+  "reason": "S’ha detectat un augment de la detecció de ruptures dels anells vaginals.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016934.1_signat_ARS202016934_etonorgestrel.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

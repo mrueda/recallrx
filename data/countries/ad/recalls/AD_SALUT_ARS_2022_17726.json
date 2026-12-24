@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-02-04",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17726",
+  "local_id": "ARS/2022/17726",
+  "lots": [],
+  "manufacturer": "KERN PHARMA, S.L.",
+  "medicine": "Retirada lots diosmina kern i flebikern",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217726.1_ARS202217726_DIOSMINA_FLEBIKERN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "688724"
+    },
+    {
+      "system": "CN",
+      "value": "688725"
+    },
+    {
+      "system": "CN",
+      "value": "697683"
+    },
+    {
+      "system": "CN",
+      "value": "697682"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-04",
+  "raw": {
+    "document_reference": "ARS/2022/17726",
+    "title": "Retirada lots diosmina kern i flebikern"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217726.1_ARS202217726_DIOSMINA_FLEBIKERN.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

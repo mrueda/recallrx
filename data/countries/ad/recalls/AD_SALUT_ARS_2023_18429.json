@@ -1,0 +1,61 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-10-03",
+  "expiry_dates": [
+    "30/11/2023",
+    "31/03/2024",
+    "30/04/2024",
+    "30/06/2024",
+    "31/08/2024",
+    "31/10/2024",
+    "30/11/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18429",
+  "local_id": "ARS/2023/18429",
+  "lots": [
+    "Y0225B3A",
+    "Y0225B4A",
+    "Z0100B2C",
+    "Z0100B2F",
+    "Z0100B4C",
+    "Z0111B3A",
+    "Z0141B3A",
+    "Z0153B4A",
+    "Z0198B1A",
+    "Y0225C1B",
+    "Y0225C5A",
+    "Z0091C2B",
+    "Z0100C1A",
+    "Z0111C1C",
+    "Z0111C6B",
+    "Z0236C3B"
+  ],
+  "manufacturer": "Laboratoire Chauvin France",
+  "medicine": "Retirada lots emerade",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318429.ARS202318429_EMERADE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930027271"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930038918"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-10-03",
+  "raw": {
+    "document_reference": "ARS/2023/18429",
+    "title": "Retirada lots emerade"
+  },
+  "reason": "Detecció d’un risc potencial de mal funcionament d’alguns bolígrafs autoinjectors després d’una caiguda, fet que pot impedir que el bolígraf s’activi correctament. A omplir pel destinatari: Disposa del/s lot/s de producte Data recepció Signatura titular Si  No  __/__/__ Conserveu la relació d’alertes 1 | 2 . Alerta farmacèutica",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318429.ARS202318429_EMERADE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

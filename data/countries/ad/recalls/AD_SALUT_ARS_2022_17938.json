@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-08-09",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17938",
+  "local_id": "ARS/2022/17938",
+  "lots": [],
+  "manufacturer": "BAXTER FAÇONNAGE",
+  "medicine": "Poches de nutrition parentérale (préparation magistrale)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217938.1_ARS202217938_POCHES_NUTRITION_PARENTERALE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-08-09",
+  "raw": {
+    "document_reference": "ARS/2022/17938",
+    "title": "Retirada de lots"
+  },
+  "reason": "Detecció de resultats no conformes en els controls ambientals de rutina realitzats sobre els aïllants utilitzats en la fabricació d’aquestes bosses.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217938.1_ARS202217938_POCHES_NUTRITION_PARENTERALE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

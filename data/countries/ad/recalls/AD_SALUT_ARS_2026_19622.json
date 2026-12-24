@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-07-10",
+  "expiry_dates": [
+    "12/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19622",
+  "local_id": "ARS/2026/19622",
+  "lots": [
+    "5344684"
+  ],
+  "manufacturer": "BECTON DICKINSON FRANCE",
+  "medicine": "CHLORAPREP INCOLORO 20 MG/ML + 0,70 ML/ML SOLUCION CUTANEA,60 aplicadores de 1 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619622.ARS202619622_CHLORAPREP.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "727708"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-10",
+  "raw": {
+    "document_reference": "ARS/2026/19622",
+    "title": "Retirada lot chloraprep incoloro 20 mg/ml + 0"
+  },
+  "reason": "Risc de pèrdua d’esterilitat per possible segellat defectuós de l’aplicador",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619622.ARS202619622_CHLORAPREP.pdf",
+  "warnings": []
+}

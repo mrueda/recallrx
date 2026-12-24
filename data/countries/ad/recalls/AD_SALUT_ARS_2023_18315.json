@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-06-30",
+  "expiry_dates": [
+    "02/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18315",
+  "local_id": "ARS/2023/18315",
+  "lots": [
+    "3S78"
+  ],
+  "manufacturer": "THÉA PHARMA",
+  "medicine": "Vitabact 0,05 pour cent, collyre - flacon de 10mL",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318315.1_ARS202318315_VITABACT.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932279807"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-06-30",
+  "raw": {
+    "document_reference": "ARS/2023/18315",
+    "title": "Retirada lot vitabact"
+  },
+  "reason": "Detecció d’una possible pèrdua d’integritat d’un nombre limitat de flascons.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318315.1_ARS202318315_VITABACT.pdf",
+  "warnings": []
+}

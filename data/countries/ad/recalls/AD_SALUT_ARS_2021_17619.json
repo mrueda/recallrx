@@ -1,0 +1,101 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-02",
+  "expiry_dates": [
+    "03/2022",
+    "03/2024",
+    "02/2022",
+    "08/2022",
+    "09/2023",
+    "11/2021",
+    "07/2022",
+    "11/2023",
+    "02/2024",
+    "01/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17619",
+  "local_id": "ARS/2021/17619",
+  "lots": [
+    "LC46459",
+    "LC46817",
+    "LC46818",
+    "LC60291",
+    "LC60292",
+    "LC46462",
+    "LC46813",
+    "LC60372",
+    "LC60373",
+    "LC60374",
+    "LC46086",
+    "LC46304",
+    "LC48932",
+    "LC48933",
+    "LC56995",
+    "LC44606",
+    "LC60269",
+    "LC60270",
+    "LC47553",
+    "LC48317",
+    "LC58673",
+    "LC45850",
+    "LC46388",
+    "LC56812",
+    "LC59628",
+    "LC60618",
+    "LC61316",
+    "LC45837",
+    "LC59601",
+    "LC60357",
+    "LC46383",
+    "8100904",
+    "8100930"
+  ],
+  "manufacturer": "Mylan SAS (Viatris Santé)",
+  "medicine": "Retirada lots losartan mylan",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117619.1_ARS202117619_LOSARTAN_MYLAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938355505"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938356045"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939521787"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939522500"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939559520"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921643497"
+    },
+    {
+      "system": "CIP",
+      "value": "3400921644098"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-02",
+  "raw": {
+    "document_reference": "ARS/2021/17619",
+    "title": "Retirada lots losartan mylan"
+  },
+  "reason": "Detecció d’una impuresa a nivells superiors als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117619.1_ARS202117619_LOSARTAN_MYLAN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

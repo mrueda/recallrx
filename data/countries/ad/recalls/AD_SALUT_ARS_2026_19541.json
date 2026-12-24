@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-04-29",
+  "expiry_dates": [
+    "06/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19541",
+  "local_id": "ARS/2026/19541",
+  "lots": [
+    "2X27"
+  ],
+  "manufacturer": "Laboratoires Europhta",
+  "medicine": "ATROPINE FAURE 1 %, collyre en solution en récipient unidose - 100 récipients unidose",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619541.ARS202619541_ATROPINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932276325"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-04-29",
+  "raw": {
+    "document_reference": "ARS/2026/19541",
+    "title": "Retirada lot atropine 1%"
+  },
+  "reason": "Detecció d’un risc potencial de contaminació microbiana del lot després de la descoberta d’un resultat no conforme durant la revalidació de la línia de producció.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619541.ARS202619541_ATROPINE.pdf",
+  "warnings": []
+}

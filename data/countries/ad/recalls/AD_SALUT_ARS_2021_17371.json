@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-03-16",
+  "expiry_dates": [
+    "05/2022",
+    "08/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17371",
+  "local_id": "ARS/2021/17371",
+  "lots": [
+    "M197864",
+    "M208693"
+  ],
+  "manufacturer": "SANOFI-AVENTIS FRANCE",
+  "medicine": "LARGACTIL 100 mg, comprimé pelliculé sécable – boîte de 30 comprimés",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117371.1_ARS202017371_LARGACTIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930571248"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-03-16",
+  "raw": {
+    "document_reference": "ARS/2021/17371",
+    "title": "Retirada lots largactil 100 mg 30 comprimits"
+  },
+  "reason": "Defecte de segellat dels blisters.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117371.1_ARS202017371_LARGACTIL.pdf",
+  "warnings": []
+}

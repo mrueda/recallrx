@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-07-08",
+  "expiry_dates": [
+    "31/05/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17908",
+  "local_id": "ARS/2022/17908",
+  "lots": [
+    "J0143"
+  ],
+  "manufacturer": "SANOFI AVENTIS, S.A.",
+  "medicine": "HIDROQUINIDINA SERECOR 300 MG CAPSULAS DURAS DE LIBERACION PROLONGADA , 60 cápsulas",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217908.1_ARS202217908_HIDROQUINIDINA_signat.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "706808"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-07-08",
+  "raw": {
+    "document_reference": "ARS/2022/17908",
+    "title": "Retirada lot hidroquinidina"
+  },
+  "reason": "En els estudis d’estabilitat s’han detectat resultats fora de les especificacions en l’assaig de dissolució.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217908.1_ARS202217908_HIDROQUINIDINA_signat.pdf",
+  "warnings": []
+}

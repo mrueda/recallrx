@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-05-10",
+  "expiry_dates": [
+    "31/01/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18678",
+  "local_id": "ARS/2024/18678",
+  "lots": [
+    "070V002C"
+  ],
+  "manufacturer": "LABORATORIO ALDO-UNIÓN, S.L.",
+  "medicine": "BUDESONIDA ALDO UNION 200 microgramos/pulsación SUSPENSIÓN PARA INHALACIÓN EN ENVASE A PRESIÓN , 1 inhalador de 200 dosis",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418678.ARS202418678_BUDESONIDA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "799015"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-05-10",
+  "raw": {
+    "document_reference": "ARS/2024/18678",
+    "title": "Retirada lot budesonida aldo union"
+  },
+  "reason": "Detecció d’una errada en la data de caducitat indicada en l’estoig.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418678.ARS202418678_BUDESONIDA.pdf",
+  "warnings": []
+}

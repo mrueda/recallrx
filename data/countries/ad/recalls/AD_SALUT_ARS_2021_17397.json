@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-04-19",
+  "expiry_dates": [
+    "12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17397",
+  "local_id": "ARS/2021/17397",
+  "lots": [
+    "AE3214"
+  ],
+  "manufacturer": "GIFRER BARBEZAT",
+  "medicine": "GLUCONATE DE CHLORHEXIDINE ALCOOLIQUE A 0,5 % INCOLORE GIFRER, solution pour application cutanée",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117397.1_ARS202117397_CHLOREXIDINE_GIFRER.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936018235"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-04-19",
+  "raw": {
+    "document_reference": "ARS/2021/17397",
+    "title": "Retirada lot gluconate chlorhexidine gifrer"
+  },
+  "reason": "Els flascons de GLUCONATE DE CHLORHEXIDINE ALCOOLIQUE A 0,5 % INCOLORE GIFRER han estat envasats en envasos de GLUCONATE DE CHLORHEXIDINE ALCOOLIQUE GIFRER A 0,5 % AVEC COLORANT. El codi CIP que apareix als envasos és el 3400936018235, corresponent a GLUCONATE DE CHLORHEXIDINE ALCOOLIQUE A 0,5 % INCOLORE GIFRER.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117397.1_ARS202117397_CHLOREXIDINE_GIFRER.pdf",
+  "warnings": []
+}

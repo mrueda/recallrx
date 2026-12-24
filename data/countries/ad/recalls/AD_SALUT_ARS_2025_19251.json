@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-08-07",
+  "expiry_dates": [
+    "06/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19251",
+  "local_id": "ARS/2025/19251",
+  "lots": [
+    "24005T"
+  ],
+  "manufacturer": "TEOFARMA",
+  "medicine": "Retirada lots natispray 0 - 15mg/dosi - solu",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519251.ARS202519251_NATISPRAY.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400932936984"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-08-07",
+  "raw": {
+    "document_reference": "ARS/2025/19251",
+    "title": "Retirada lots natispray 0 - 15mg/dosi - solu"
+  },
+  "reason": "Possible defecte de segellat de certs flascons que poden, per tant, presentar fuites o fins i tot estar buits.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519251.ARS202519251_NATISPRAY.pdf",
+  "warnings": []
+}

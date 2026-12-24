@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-07-08",
+  "expiry_dates": [
+    "11/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_17907",
+  "local_id": "ARS/2022/17907",
+  "lots": [
+    "G20078",
+    "G20079"
+  ],
+  "manufacturer": "LABORATOIRE PIERRE FABRE MÉDICAMENT",
+  "medicine": "STRUCTUM 500 mg, gélule (CIP 34009 354 643 2 3)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217907.1_ARS202217907_STRUCTUM_signat.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400935464323"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-07-08",
+  "raw": {
+    "document_reference": "ARS/2022/17907",
+    "title": "Retirada lots structum"
+  },
+  "reason": "Detecció de resultats fora d’especificacions pel paràmetre de Recompte Total de Gèrmens Aeròbics.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217907.1_ARS202217907_STRUCTUM_signat.pdf",
+  "warnings": []
+}

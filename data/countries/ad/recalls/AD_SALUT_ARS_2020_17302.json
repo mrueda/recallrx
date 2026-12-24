@@ -1,0 +1,54 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-12-22",
+  "expiry_dates": [
+    "12/2021",
+    "02/2022",
+    "04/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17302",
+  "local_id": "ARS/2020/17302",
+  "lots": [
+    "S034816",
+    "S034824",
+    "S036247",
+    "S036622",
+    "S040088",
+    "S040220",
+    "S041253",
+    "T000407",
+    "T003355",
+    "T005027",
+    "T008769",
+    "T008770",
+    "T010880",
+    "T010881",
+    "T015243",
+    "T017318",
+    "T017319",
+    "T018089",
+    "T018165"
+  ],
+  "manufacturer": "MERCK SHARP & DOHME DE ESPAÑA, S.A",
+  "medicine": "ZERBAXA 1 G/0,5 G POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION 10 vials",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017302.1_ARS202017302_ZERBAXA_ESP.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "708026"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-12-22",
+  "raw": {
+    "document_reference": "ARS/2020/17302",
+    "title": "Retirada lots zerbaxa 1 g/0 - 5 g sol. 10 via"
+  },
+  "reason": "Resultat fora d’especificacions als tests d’esterilitat en lots no alliberats al mercat, però que podria afectar potencialment a tots els lots",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017302.1_ARS202017302_ZERBAXA_ESP.pdf",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-07-04",
+  "expiry_dates": [
+    "31/07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18750",
+  "local_id": "ARS/2024/18750",
+  "lots": [
+    "1169337A"
+  ],
+  "manufacturer": "LABORATORIO AMGEN EUROPE B.V.",
+  "medicine": "KYPROLIS 60 MG POLVO PARA SOLUCION PARA PERFUSION 1 vial",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418750.ARS202418750_KYPROLIS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "709152"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-04",
+  "raw": {
+    "document_reference": "ARS/2024/18750",
+    "title": "Retirada lot kyprolis"
+  },
+  "reason": "Detecció d’alguns vials amb el tap mal segellat podent comprometre l’esterilitat del vial.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418750.ARS202418750_KYPROLIS.pdf",
+  "warnings": []
+}

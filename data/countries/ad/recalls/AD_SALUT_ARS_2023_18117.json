@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-01-30",
+  "expiry_dates": [
+    "08/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18117",
+  "local_id": "ARS/2023/18117",
+  "lots": [
+    "BAXC"
+  ],
+  "manufacturer": "LABORATOIRES GRÜNENTHAL",
+  "medicine": "Inexium 10 mg, granulés gastro-résistants pour suspension buvable en sachett, boite de 28",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318117.1_ARS202318117_INEXIUM.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938673081"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-01-30",
+  "raw": {
+    "document_reference": "ARS/2023/18117",
+    "title": "Retirada lot inexium 10 mg"
+  },
+  "reason": "Detecció d’una menor quantitat d’excipients en els sobres.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318117.1_ARS202318117_INEXIUM.pdf",
+  "warnings": []
+}

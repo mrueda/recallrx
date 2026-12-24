@@ -1,0 +1,39 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-03-02",
+  "expiry_dates": [
+    "30/04/2021",
+    "31/10/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_16932",
+  "local_id": "ARS/2020/16932",
+  "lots": [
+    "M004",
+    "M006",
+    "M010",
+    "M011",
+    "M012"
+  ],
+  "manufacturer": "URIACH CONSUMER HEALTHCARE, S.L.",
+  "medicine": "NICO-HEPATOCYN COMPRIMIDOS RECUBIERTOS , 60 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016932.1_signat_ARS202016932_neo.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "794560"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-03-02",
+  "raw": {
+    "document_reference": "ARS/2020/16932",
+    "title": "Retirada lots nico-hepatocyn comprimits"
+  },
+  "reason": "Resultats fora de les especificacions pel que fa als resultats dels estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016932.1_signat_ARS202016932_neo.pdf",
+  "warnings": []
+}

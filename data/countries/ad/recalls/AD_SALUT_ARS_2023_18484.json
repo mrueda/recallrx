@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-11-15",
+  "expiry_dates": [
+    "02/2025"
+  ],
+  "id": "AD_SALUT_ARS_2023_18484",
+  "local_id": "ARS/2023/18484",
+  "lots": [
+    "ME7893"
+  ],
+  "manufacturer": "Novartis Pharma S.A.S",
+  "medicine": "VOTRIENT 400MG, comprimé pelliculé - flacon de 60 comprimés",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318484.ARS202318484_VOTRIENT.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400949131631"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-11-15",
+  "raw": {
+    "document_reference": "ARS/2023/18484",
+    "title": "Retirada lot votrient 400 mg 60 comprimits"
+  },
+  "reason": "Resultat fora d’especificacions pel paràmetre de dissolució als assaigs d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318484.ARS202318484_VOTRIENT.pdf",
+  "warnings": []
+}

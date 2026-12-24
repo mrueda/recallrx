@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-26",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17661",
+  "local_id": "ARS/2021/17661",
+  "lots": [],
+  "manufacturer": "EVOLUPHARM",
+  "medicine": "Retirada lots losartan evolugen comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117661.1_ARS202117661_LOSARTAN_EVOLUGEN.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-11-26",
+  "raw": {
+    "document_reference": "ARS/2021/17661",
+    "title": "Retirada lots losartan evolugen comprimits"
+  },
+  "reason": "Presència d’una impuresa a nivells superiors als acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117661.1_ARS202117661_LOSARTAN_EVOLUGEN.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

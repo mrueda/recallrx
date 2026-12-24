@@ -1,0 +1,43 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-11-18",
+  "expiry_dates": [
+    "05/2022",
+    "09/2022",
+    "10/2022",
+    "11/2022",
+    "05/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17648",
+  "local_id": "ARS/2021/17648",
+  "lots": [
+    "1L14R",
+    "4L41E",
+    "6L03C",
+    "8L28D",
+    "8L29F",
+    "4N78D"
+  ],
+  "manufacturer": "SANTEN",
+  "medicine": "IKERVIS 1 mg/ml, collyre en émulsion (0,3 ml en récipient unidose (PEBD), boîte de 30 récipients unidoses)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117648.1_ARS202017648_IKERVIS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930010648"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-18",
+  "raw": {
+    "document_reference": "ARS/2021/17648",
+    "title": "Retirada lots ikervis 1 mg/ml col·liri (fr)"
+  },
+  "reason": "Aparició de micropartícules de principi actiu al col·liri",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117648.1_ARS202017648_IKERVIS.pdf",
+  "warnings": []
+}

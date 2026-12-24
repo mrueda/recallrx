@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-02-03",
+  "expiry_dates": [
+    "09/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19443",
+  "local_id": "ARS/2026/19443",
+  "lots": [
+    "D46686"
+  ],
+  "manufacturer": "Laboratoires Leo",
+  "medicine": "Innohep 2 500 UI anti‑Xa/0,25 ml, solution injectable en seringue préremplie - boîte de 10 seringues",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619443.ARS202519443_INNOHEP.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933433154"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-02-03",
+  "raw": {
+    "document_reference": "ARS/2025/19443",
+    "title": "Retirada lot innohep 2500ui anti-xa/0 - 25ml"
+  },
+  "reason": "Detecció d’una xeringa d’Innohep 3 500 UI anti-Xa/0,35 ml en un envàs d’Innohep 2 500 UI anti-Xa/0,25 ml.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619443.ARS202519443_INNOHEP.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

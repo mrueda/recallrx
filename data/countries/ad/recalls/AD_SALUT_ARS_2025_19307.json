@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-10-08",
+  "expiry_dates": [
+    "09/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19307",
+  "local_id": "ARS/2025/19307",
+  "lots": [
+    "M312059",
+    "M312060"
+  ],
+  "manufacturer": "Zydus France",
+  "medicine": "TERBINAFINE ZYDUS 250 mg, comprimé sécable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519307.ARS202519307_TERBINAFINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938029123"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-08",
+  "raw": {
+    "document_reference": "ARS/2025/19307",
+    "title": "Retirada lots terbinafine zydus 250 mg comp."
+  },
+  "reason": "Detecció en els estudis d’estabilitat de la presència d’una impuresa a nivells que superen els estàndards establerts en el producte acabat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519307.ARS202519307_TERBINAFINE.pdf",
+  "warnings": []
+}

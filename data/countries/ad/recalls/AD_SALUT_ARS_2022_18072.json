@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-12-22",
+  "expiry_dates": [
+    "30/11/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_18072",
+  "local_id": "ARS/2022/18072",
+  "lots": [
+    "T002",
+    "T003"
+  ],
+  "manufacturer": "J. URIACH Y COMPAÑIA, S.A.",
+  "medicine": "RASAGILINA PENSA 1 MG COMPRIMIDOS EFG, 30 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218072.1_ARS202218072_RASAGILINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "708338"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-12-22",
+  "raw": {
+    "document_reference": "ARS/2022/18072",
+    "title": "Retirada lots rasagilina pensa 1 mg"
+  },
+  "reason": "Detecció d’una impuresa per sobre del seu límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202218072.1_ARS202218072_RASAGILINA.pdf",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-10-16",
+  "expiry_dates": [
+    "31/10/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17209",
+  "local_id": "ARS/2020/17209",
+  "lots": [
+    "AA9167A"
+  ],
+  "manufacturer": "BOEHRINGER INGELHEIM ESPAÑA, S.A",
+  "medicine": "TRAJENTA 5 mg comprimits recoberts amb pel·lícula, 30 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017209.1_ARS202017209_TRAJENTA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "684047"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-16",
+  "raw": {
+    "document_reference": "ARS/2020/17209",
+    "title": "Retirada lot trajenta 5 mg 30 comprimits"
+  },
+  "reason": "Algunes unitats del lot esmentat presenten la solapa superior del cartonatge desenganxada.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017209.1_ARS202017209_TRAJENTA.pdf",
+  "warnings": []
+}

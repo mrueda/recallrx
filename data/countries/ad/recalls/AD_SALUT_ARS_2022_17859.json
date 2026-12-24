@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-06-09",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17859",
+  "local_id": "ARS/2022/17859",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lot simvastatina cinfa 40 mg 28 cpr",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217859.1_ARS2020217859_SIMVASTATINA_-_ARS2020217859_SIMVASTATINA.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2022-06-09",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lot simvastatina cinfa 40 mg 28 cpr"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217859.1_ARS2020217859_SIMVASTATINA_-_ARS2020217859_SIMVASTATINA.pdf",
+  "warnings": [
+    "listing_only"
+  ]
+}

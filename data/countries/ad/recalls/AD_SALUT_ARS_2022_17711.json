@@ -1,0 +1,134 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-01-21",
+  "expiry_dates": [
+    "07/2023",
+    "12/2023",
+    "06/2023",
+    "01/2024",
+    "10/2022",
+    "09/2023",
+    "10/2023",
+    "11/2023",
+    "08/2023",
+    "07/2022",
+    "11/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17711",
+  "local_id": "ARS/2022/17711",
+  "lots": [
+    "M009655",
+    "M100032",
+    "M009653",
+    "M009654",
+    "M100034",
+    "M100402",
+    "M916079",
+    "M916078",
+    "M010083",
+    "M916080",
+    "M009660",
+    "M009659",
+    "M010084",
+    "M916087",
+    "M916088",
+    "M916086",
+    "M916089",
+    "M916090",
+    "M009673",
+    "M009672",
+    "M013398",
+    "M012155",
+    "M012156",
+    "M011550",
+    "M015990",
+    "M015991",
+    "M015992",
+    "M009641",
+    "M009642",
+    "M009640",
+    "M015501",
+    "M009644",
+    "M009645",
+    "M009643",
+    "M015503",
+    "M015505",
+    "M015502",
+    "M100038",
+    "M100036",
+    "M010088",
+    "M015996",
+    "M010089",
+    "M009649",
+    "M015998"
+  ],
+  "manufacturer": "ZYDUS France",
+  "medicine": "Retirada lots irbesartan/hctz zydus",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217711.1_ARS202217711_IRBESARTAN_HYDROCHLOROTHIAZIDE_ZYDUS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400939904344"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939904634"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939909608"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939914749"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939914169"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939914459"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949657117"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949657407"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949666911"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949667390"
+    },
+    {
+      "system": "CIP",
+      "value": "3400922487441"
+    },
+    {
+      "system": "CIP",
+      "value": "3400922487670"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-01-21",
+  "raw": {
+    "document_reference": "ARS/2020/17711",
+    "title": "Retirada lots irbesartan/hctz zydus"
+  },
+  "reason": "Presència d’una impuresa (tetrazole) en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217711.1_ARS202217711_IRBESARTAN_HYDROCHLOROTHIAZIDE_ZYDUS.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

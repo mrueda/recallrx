@@ -1,0 +1,117 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-08",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17495",
+  "local_id": "ARS/2021/17495",
+  "lots": [],
+  "manufacturer": "EUROGENERICS",
+  "medicine": "Retirada lots medicaments eurogenerics",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117495.1_ARS202117495_IRBESARTAN_VALSARTAN_EUROGENERICS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938621914"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938632040"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938679007"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938681185"
+    },
+    {
+      "system": "CIP",
+      "value": "3400941967382"
+    },
+    {
+      "system": "CIP",
+      "value": "3400941967733"
+    },
+    {
+      "system": "CIP",
+      "value": "3400941971464"
+    },
+    {
+      "system": "CIP",
+      "value": "3400941971983"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930177983"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930178027"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930178249"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930178454"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949105496"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949105786"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949106097"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949106387"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949106677"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949107049"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949819348"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949819638"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949820528"
+    },
+    {
+      "system": "CIP",
+      "value": "3400949820818"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-08",
+  "raw": {
+    "document_reference": "ARS/2021/17495",
+    "title": "Retirada lots medicaments eurogenerics"
+  },
+  "reason": "Presència d’una impuresa (tetrazole) en una concentració superior als límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117495.1_ARS202117495_IRBESARTAN_VALSARTAN_EUROGENERICS.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-06-11",
+  "expiry_dates": [
+    "03/2027",
+    "04/2027",
+    "07/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19592",
+  "local_id": "ARS/2026/19592",
+  "lots": [
+    "MA00039A",
+    "MA00766A",
+    "M411293"
+  ],
+  "manufacturer": "LABORATORIOS COMBIX, S.L.U.",
+  "medicine": "CLOPIDOGREL PHARMA COMBIX 75 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 28 Comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619592.ARS202619592_CLOPIDOGREL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "696134"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-06-11",
+  "raw": {
+    "document_reference": "ARS/2026/19592",
+    "title": "Retirada lot clopidogrel pharma combix 75 mg"
+  },
+  "reason": "Defecte en el segellat d’alguns blísters que afecta el compliment de les especificacions",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619592.ARS202619592_CLOPIDOGREL.pdf",
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-04-05",
+  "expiry_dates": [
+    "28/02/2028"
+  ],
+  "id": "AD_SALUT_ARS_2024_18631",
+  "local_id": "ARS/2024/18631",
+  "lots": [
+    "23001023004",
+    "23001023001"
+  ],
+  "manufacturer": "Laboratoire Inresa",
+  "medicine": "Tétracaïne chlorhydrate 10g (referància Inresa : 13647-10) Tétracaïne chlorhydrate 100g (référence Inresa : 13647-100) (Matèries primeres)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418631.ARS202418631_TETRACAINE_INRESA.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-04-05",
+  "raw": {
+    "document_reference": "ARS/2024/18631",
+    "title": "Retirada lots tétracaïne chlorhydrate inresa."
+  },
+  "reason": "Resultat fora d’especificacions (aspecte de la solució) en un control analític del producte.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418631.ARS202418631_TETRACAINE_INRESA.pdf",
+  "warnings": []
+}

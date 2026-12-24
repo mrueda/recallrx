@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-02-05",
+  "expiry_dates": [
+    "12/2026",
+    "03/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19447",
+  "local_id": "ARS/2026/19447",
+  "lots": [
+    "HC3919",
+    "LD6832",
+    "GY4755",
+    "HW1299",
+    "GY4704"
+  ],
+  "manufacturer": "INRESA",
+  "medicine": "Zeldox 20mg, gélule (boîte de 100 gélules) Zeldox 40mg, gélule (boîte de 100 gélules) Zeldox 60mg, gélule (boîte de 100 gélules)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619447.ARS202519447_ZELDOX.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-02-05",
+  "raw": {
+    "document_reference": "ARS/2026/19447",
+    "title": "Retirada lots zeldox 20 mg - 40 mg i 60 mg -"
+  },
+  "reason": "Resultat fora d’especificacions pel principi actiu utilitzat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619447.ARS202519447_ZELDOX.pdf",
+  "warnings": []
+}

@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-01-23",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_16883",
+  "local_id": "ARS/2020/16883",
+  "lots": [],
+  "manufacturer": "Fórmules magistrals de la Farmàcia Aquilino Corral Aragón",
+  "medicine": "Vegeu annex",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016883.1_ARS202016883_FM.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-01-23",
+  "raw": {
+    "document_reference": "ARS/2020/16883",
+    "title": "Retirada formules magistrals f."
+  },
+  "reason": "S’han detectat deficiències en la inspecció de la oficina de farmàcia que comprometen la esterilitat dels medicaments elaborats.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016883.1_ARS202016883_FM.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-01-26",
+  "expiry_dates": [
+    "05/2024"
+  ],
+  "id": "AD_SALUT_ARS_2022_17715",
+  "local_id": "ARS/2022/17715",
+  "lots": [
+    "363777"
+  ],
+  "manufacturer": "MEDA PHARMA, S.L",
+  "medicine": "PYRALVEX SOLUCION, 1 frasco de 10 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217715.1_ARS202217715_PYRALVEX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "813642"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-01-26",
+  "raw": {
+    "document_reference": "ARS/2022/17715",
+    "title": "Retirada lot pyralvex solució 10 ml"
+  },
+  "reason": "Algunes de les unitats del lot indicat es troben etiquetades en neerlandès.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217715.1_ARS202217715_PYRALVEX.pdf",
+  "warnings": []
+}

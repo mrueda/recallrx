@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-10-01",
+  "expiry_dates": [
+    "01/2025",
+    "01/2026",
+    "09/2026",
+    "01/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19300",
+  "local_id": "ARS/2025/19300",
+  "lots": [
+    "M300493",
+    "M300495",
+    "M312979",
+    "M400996"
+  ],
+  "manufacturer": "Zydus France",
+  "medicine": "Spiramycine /Métronidazole Zydus 1,5 M.U.I./250 mg, comprimé pelliculé",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519300.ARS202519300_SPIRAMYCINE_METRONIDAZOLE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937103923"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-10-01",
+  "raw": {
+    "document_reference": "ARS/2025/19300",
+    "title": "Retirada lots spiramycine/metronidazole"
+  },
+  "reason": "Detecció en els estudis d’estabilitat de la presència d’una impuresa a nivells que superen els estàndards establerts en el producte acabat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519300.ARS202519300_SPIRAMYCINE_METRONIDAZOLE.pdf",
+  "warnings": []
+}

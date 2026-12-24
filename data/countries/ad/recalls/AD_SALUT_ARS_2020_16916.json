@@ -1,0 +1,39 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-02-25",
+  "expiry_dates": [
+    "05/2020",
+    "09/2020"
+  ],
+  "id": "AD_SALUT_ARS_2020_16916",
+  "local_id": "ARS/2020/16916",
+  "lots": [
+    "18D04",
+    "18D06",
+    "18D07",
+    "18I01",
+    "18I02"
+  ],
+  "manufacturer": "Therabel Lucien Pharma",
+  "medicine": "FOLINORAL 5 mg, gélule",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016916.1_signat_ARS201916916_FOLINORAL_5_MG.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933073770"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-02-25",
+  "raw": {
+    "document_reference": "ARS/2020/16916",
+    "title": "Retirada lots folinoral 5 mg"
+  },
+  "reason": "Resultats fora de les especificacions.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016916.1_signat_ARS201916916_FOLINORAL_5_MG.pdf",
+  "warnings": []
+}

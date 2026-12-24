@@ -1,0 +1,53 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-07-29",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18786",
+  "local_id": "ARS/2024/18786",
+  "lots": [],
+  "manufacturer": "LABORATORIOS RUBIÓ, S.A",
+  "medicine": "Retirada lots atamax cápsulas duras efg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418786.ARS202418786_ATAMAX.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "718812"
+    },
+    {
+      "system": "CN",
+      "value": "718811"
+    },
+    {
+      "system": "CN",
+      "value": "718816"
+    },
+    {
+      "system": "CN",
+      "value": "718815"
+    },
+    {
+      "system": "CN",
+      "value": "718818"
+    },
+    {
+      "system": "CN",
+      "value": "718820"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-29",
+  "raw": {
+    "document_reference": "ARS/2024/18786",
+    "title": "Retirada lots atamax cápsulas duras efg"
+  },
+  "reason": "Resultats fora d’especificacions en un o més paràmetres, com ara el contingut.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418786.ARS202418786_ATAMAX.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

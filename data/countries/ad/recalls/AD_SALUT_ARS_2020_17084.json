@@ -1,0 +1,37 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-06-29",
+  "expiry_dates": [
+    "10/2022",
+    "12/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17084",
+  "local_id": "ARS/2020/17084",
+  "lots": [
+    "N705",
+    "N706",
+    "N713"
+  ],
+  "manufacturer": "LABORATORIOS SALVAT, S.A.",
+  "medicine": "CRISTALMINA 10 mg/ml SOLUCIÓN PARA PULVERIZACIÓN CUTÁNEA, 1 envàs de 25 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017084.1_signat_ARS202017073_cristalmina_REVOCACIO.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "661250"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-06-29",
+  "raw": {
+    "document_reference": "ARS/2020/17084",
+    "title": "Revocació alerta ars/2020/17048"
+  },
+  "reason": "L'alerta farmacèutica ARS/2020/17048 del passat 29 de maig, ordenava la retirada del mercat dels lots N705, N706 i N713 del medicament CRISTALMINA 10 mg / ml SOLUCIÓ PER PULVERITZACIÓ CUTÀNIA, 1 pot de 25 ml (CN: 661250) a causa de la detecció per part dels Laboratoris Salvat SA que aquests lots havien estat fabricats amb principi actiu potencialment contaminat. No obstant això, en l'actualitat els Laboratoris Salvat, S.A han comunicat que no estaven afectats per la contaminació.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017084.1_signat_ARS202017073_cristalmina_REVOCACIO.pdf",
+  "warnings": []
+}

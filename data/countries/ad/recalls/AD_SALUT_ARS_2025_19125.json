@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-05-06",
+  "expiry_dates": [
+    "01/2026",
+    "03/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19125",
+  "local_id": "ARS/2025/19125",
+  "lots": [
+    "8172295",
+    "8189879",
+    "8172296",
+    "8192737"
+  ],
+  "manufacturer": "Viatris Santé",
+  "medicine": "Retirada lots lisinopril viatris",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519125.ARS202519125_LISINOPRIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937445405"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937445863"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-05-06",
+  "raw": {
+    "document_reference": "ARS/2025/19125",
+    "title": "Retirada lots lisinopril viatris"
+  },
+  "reason": "Detecció d’un error d’impressió en l’alumini dels blísters que pot provocar una confusió en la posologia. Els dies de la setmana impresos no corresponen a les osques dels comprimits i poden incitar als pacients a prendre diversos comprimits alguns dies.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519125.ARS202519125_LISINOPRIL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

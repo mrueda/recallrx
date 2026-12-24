@@ -1,0 +1,50 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-01-15",
+  "expiry_dates": [
+    "12/2026",
+    "06/2026",
+    "08/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19420",
+  "local_id": "ARS/2026/19420",
+  "lots": [
+    "4401638",
+    "4400111",
+    "4400866",
+    "4400520",
+    "4400521"
+  ],
+  "manufacturer": "TÉVA SANTÉ",
+  "medicine": "Retirada lots octreotide i risperidone teva",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619420.ARS202619420_OCTREOTIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930180518"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930218006"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930218037"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-01-15",
+  "raw": {
+    "document_reference": "ARS/2026/19420",
+    "title": "Retirada lots octreotide i risperidone teva"
+  },
+  "reason": "Detecció d’un risc potencial de no conformitat dels medicaments, relacionat amb deficiències en el procés de fabricació .",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619420.ARS202619420_OCTREOTIDE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

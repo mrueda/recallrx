@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-07-02",
+  "expiry_dates": [
+    "09/2026",
+    "01/2028",
+    "12/2028",
+    "02/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19615",
+  "local_id": "ARS/2026/19615",
+  "lots": [
+    "21003",
+    "23001",
+    "23005",
+    "24001"
+  ],
+  "manufacturer": "LABORATORIOS MENARINI S.A.",
+  "medicine": "ALERLISIN 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA, 20 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619615.ARS202619615_ALERLISIN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "991885"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-07-02",
+  "raw": {
+    "document_reference": "ARS/2026/19615",
+    "title": "Retirada lots alerlisin 10 mg 20 comprimits"
+  },
+  "reason": "Resultats fora d’especificacions al paràmetre de dissolució detectats en estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619615.ARS202619615_ALERLISIN.pdf",
+  "warnings": []
+}

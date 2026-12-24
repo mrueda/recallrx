@@ -27,10 +27,8 @@ that can be searched from a static website. The generated app can be hosted on
 GitHub Pages without a backend, database server, account system, or cloud
 runtime.
 
-The active datasets are currently **Spain / AEMPS**, **Portugal / INFARMED**,
-and **France / ANSM**. The app, schema, record IDs, and data paths are
-country-aware, and the live interface already exposes a planned country slot for
-**Andorra / Ministeri de Salut**. Additional authorities are added through
+The active datasets cover **Spain / AEMPS**, **Portugal / INFARMED**,
+**France / ANSM** and **Andorra / Ministeri de Salut**. Additional authorities are added through
 separate source adapters without changing the browser search contract.
 
 RecallRx is not a safety certification system. A missing search result
@@ -163,6 +161,11 @@ The current France / ANSM source flow is:
 - Parse publication dates, medicine names, manufacturers, CIP codes, lots,
   expiry dates, reasons, and recall-level text from the detail page.
 - Write parser warnings and rejected candidates to `build-report.json`.
+
+For Andorra, `ad_salut` reads the [ministry archive](https://webapps.govern.ad/alertes/alertes.php)
+under `MEDICAMENTS - Retirada`. It searches the newest page daily and follows
+all pages in full mode. The linked PDFs can provide Spanish CN or French CIP
+codes. Scanned or missing documents may only have a title and ARS reference.
 
 Daily GitHub Pages deployments collect recent entries, merge them into retained
 history, validate the result, and publish the static app. Substantive record

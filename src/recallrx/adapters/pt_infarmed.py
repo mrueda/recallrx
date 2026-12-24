@@ -75,7 +75,8 @@ class InfarmedPortugalAdapter:
             try:
                 html = self.http.get_text(candidate.url)
                 record = self.parse_html(html, candidate.url, candidate.title)
-                if record is None and self.mode == "full":
+                medicine_title = bool(re.search(r"\bmedicamentos?\b", fold(candidate.title)))
+                if record is None and (self.mode == "full" or medicine_title):
                     self.semantic_retries += 1
                     time.sleep(self.request_delay_seconds)
                     html = self.http.get_text(candidate.url)
@@ -85,9 +86,10 @@ class InfarmedPortugalAdapter:
                     if record is not None:
                         self.fallback_records += 1
                 if record is None:
-                    self.rejected.append(
-                        {"url": candidate.url, "title": candidate.title, "reason": "not_human_medicine_recall"}
-                    )
+                    reason = "unparsed_medicine_notice" if medicine_title else "not_human_medicine_recall"
+                    if medicine_title:
+                        self.warnings.append(f"{reason} url={candidate.url}")
+                    self.rejected.append({"url": candidate.url, "title": candidate.title, "reason": reason})
                     continue
                 if record.id in seen_records:
                     self.warnings.append(
@@ -438,7 +440,7 @@ class InfarmedPortugalAdapter:
         value = title
         patterns = [
             r"^Recolha voluntária de lotes dos medicamentos?\s+",
-            r"^Recolha voluntária de lotes do medicamento\s+",
+            r"^Recolha voluntária de lotes? do medicamento\s+",
             r"^Recolha voluntária de medicamentos?\s*\|\s*",
             r"^Recolha voluntária de lotes?\s*\|\s*",
             r"^Recolha voluntária do medicamento\s+",

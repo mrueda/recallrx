@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-09-10",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17162",
+  "local_id": "ARS/2020/17162",
+  "lots": [],
+  "manufacturer": "RLC Labs, Inc.",
+  "medicine": "NATURE-THROID® WP THYROID®",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017162.1_ARS202017162_NATURE_THROID.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-09-10",
+  "raw": {
+    "document_reference": "ARS/2020/17162",
+    "title": "Retirada nature throid i wp thyroid"
+  },
+  "reason": "Les anàlisis realitzades per la U.S Food and Drug Administration (FDA) en sis lots van mostrar una potència inferior a l’esperada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017162.1_ARS202017162_NATURE_THROID.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

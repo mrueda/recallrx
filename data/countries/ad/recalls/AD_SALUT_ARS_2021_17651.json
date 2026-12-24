@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-11-19",
+  "expiry_dates": [
+    "05/2022",
+    "05/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17651",
+  "local_id": "ARS/2021/17651",
+  "lots": [
+    "1L14T",
+    "4N78C"
+  ],
+  "manufacturer": "Santen Pharmaceutical Spain, S.L",
+  "medicine": "IKERVIS 1 mg/ml colirio en emulsión 30 envases unidosis de 0,3ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117651.1_ARS202017651_IKERVIS.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "707966"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-19",
+  "raw": {
+    "document_reference": "ARS/2021/17651",
+    "title": "Retirada lot ikervis 1 mg/ml col·liri (es)"
+  },
+  "reason": "Aparició de micropartícules de principi actiu al col·liri i obtenció d’un resultat fora d’especificacions a l’assaig de valoració",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117651.1_ARS202017651_IKERVIS.pdf",
+  "warnings": []
+}

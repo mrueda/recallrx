@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-11-27",
+  "expiry_dates": [
+    "31/05/2026"
+  ],
+  "id": "AD_SALUT_ARS_2024_18946",
+  "local_id": "ARS/2024/18946",
+  "lots": [
+    "LC83989",
+    "LC84020",
+    "LC84022"
+  ],
+  "manufacturer": "LABORATORIO STADA, S.L.",
+  "medicine": "Retirada lots itraconazol",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418946.ARS202418946_ITRACONAZOL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "697583"
+    },
+    {
+      "system": "CN",
+      "value": "697584"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-11-27",
+  "raw": {
+    "document_reference": "ARS/2024/18946",
+    "title": "Retirada lots itraconazol"
+  },
+  "reason": "Detecció d’un errada en el prospecte, s’indica el doble de la dosis recomanada per la indicació del tractament continu d’infeccions d’ungles dels peus. On posa 2 càpsules dos vegades al dia, hauria de dir 2 càpsules un cop al dia.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418946.ARS202418946_ITRACONAZOL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

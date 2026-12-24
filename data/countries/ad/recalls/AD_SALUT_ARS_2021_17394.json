@@ -1,0 +1,49 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-04-16",
+  "expiry_dates": [
+    "12/2021",
+    "01/2022",
+    "04/2022",
+    "11/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17394",
+  "local_id": "ARS/2021/17394",
+  "lots": [
+    "G213306",
+    "G213492",
+    "G213673",
+    "G213937",
+    "G215732",
+    "G215862",
+    "G216348"
+  ],
+  "manufacturer": "GILBERT",
+  "medicine": "Retirada lots dentinéa solució bevible",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117394.1_ARS202117394_DENTINEA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930191477"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930191484"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-04-16",
+  "raw": {
+    "document_reference": "ARS/2021/17394",
+    "title": "Retirada lots dentinéa solució bevible"
+  },
+  "reason": "No conformitat reglamentària d’un dels components del medicament",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117394.1_ARS202117394_DENTINEA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

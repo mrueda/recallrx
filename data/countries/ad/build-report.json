@@ -1,3 +1,21 @@
 {
-  "reports": []
+  "reports": [
+    {
+      "accepted": 15,
+      "candidates": 15,
+      "country": "ad",
+      "mode": "incremental",
+      "rejected": [],
+      "source": "ad_salut",
+      "stored_after": 462,
+      "stored_before": 462,
+      "warnings": [
+        "ARS/2026/19754",
+        "ARS/2026/19750",
+        "ARS/2026/19712",
+        "ARS/2026/19709",
+        "ARS/2026/19696"
+      ]
+    }
+  ]
 }

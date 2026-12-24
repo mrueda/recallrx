@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-05-08",
+  "expiry_dates": [
+    "11/2026"
+  ],
+  "id": "AD_SALUT_ARS_2025_19130",
+  "local_id": "ARS/2025/19130",
+  "lots": [
+    "240803"
+  ],
+  "manufacturer": "TOWA PHARMACEUTICAL, S.A.",
+  "medicine": "DULOXETINA PENSA PHARMA 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG, 28 cápsulas",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519130.ARS202519130_DULOXETINA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "704749"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-05-08",
+  "raw": {
+    "document_reference": "ARS/2025/19130",
+    "title": "Retirada lot duloxetina pensa"
+  },
+  "reason": "Detecció d’una impuresa per sobre dels límits establerts.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519130.ARS202519130_DULOXETINA.pdf",
+  "warnings": []
+}

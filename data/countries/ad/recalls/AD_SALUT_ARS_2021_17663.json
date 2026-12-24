@@ -1,0 +1,31 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-11-26",
+  "expiry_dates": [
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17663",
+  "local_id": "ARS/2021/17663",
+  "lots": [
+    "20GD087A01",
+    "20GD087A04",
+    "20GD087B03"
+  ],
+  "manufacturer": "GUERBET FRANCE",
+  "medicine": "DOTAREM 0,5 mmol/ml, solution injectable, flacon en verre de 10 ml.",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117663.1_ARS202017663_DOTAREM.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-11-26",
+  "raw": {
+    "document_reference": "ARS/2021/17663",
+    "title": "Retirada lots dotarem 0 - 5 mmol/ml 10 ml"
+  },
+  "reason": "Detecció de flascons defectuosos, el que pot comprometre la seva esterilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117663.1_ARS202017663_DOTAREM.pdf",
+  "warnings": []
+}

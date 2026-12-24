@@ -1,0 +1,50 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2025-11-26",
+  "expiry_dates": [
+    "12/2025",
+    "10/2026",
+    "11/2026",
+    "11/2025",
+    "04/2027"
+  ],
+  "id": "AD_SALUT_ARS_2025_19362",
+  "local_id": "ARS/2025/19362",
+  "lots": [
+    "M301023",
+    "M314845",
+    "M212498",
+    "M213790",
+    "M213791",
+    "M301020",
+    "M405428"
+  ],
+  "manufacturer": "Laboratoire Zydus France",
+  "medicine": "Retirada lots duloxetine",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519362.ARS202519362_DULOXETINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930176344"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930176351"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-11-26",
+  "raw": {
+    "document_reference": "ARS/2025/19362",
+    "title": "Retirada lots duloxetine"
+  },
+  "reason": "Detecció, en els estudis d’estabilitat, de la presència d’una impuresa a una taxa superior als límits acceptables en el producte acabat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519362.ARS202519362_DULOXETINE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

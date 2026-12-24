@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-07-28",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17116",
+  "local_id": "ARS/2020/17116",
+  "lots": [],
+  "manufacturer": "Laboratoire FERRING",
+  "medicine": "MINIRIN Spray 10 µg/dosis solució endonasal en flascó polvoritzador AMM: 34009 330 550 4 2",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017116.1_ARS202017116_MINIRIN.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-28",
+  "raw": {
+    "document_reference": "ARS/2020/17116",
+    "title": "Retirada lots minirin spray 10mcg/dosi"
+  },
+  "reason": "Detecció d’alguns flascons que contenen un volum de producte inferior a les especificacions, el que resulta en un contingut en desmopressina per polvorització superior a les especificacions.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017116.1_ARS202017116_MINIRIN.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-05-27",
+  "expiry_dates": [
+    "09/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17437",
+  "local_id": "ARS/2021/17437",
+  "lots": [
+    "340048"
+  ],
+  "manufacturer": "BIOGARAN",
+  "medicine": "AMLODIPINE BIOGARAN 10 mg, gélule - flacon de 30 gélules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117437.1_ARS202117437_AMLODIPINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930050514"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-05-27",
+  "raw": {
+    "document_reference": "ARS/2021/17437",
+    "title": "Retirada lot amlodipine biogaran 10 mg"
+  },
+  "reason": "Presència de càpsules de venlafaxina 75 mg en un envàs etiquetat com Amlodipine Biogaran 10 mg",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117437.1_ARS202117437_AMLODIPINE.pdf",
+  "warnings": []
+}

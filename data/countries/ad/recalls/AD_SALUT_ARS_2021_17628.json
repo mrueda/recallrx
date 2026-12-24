@@ -1,0 +1,111 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-11-04",
+  "expiry_dates": [
+    "12/2021",
+    "05/2022",
+    "10/2022",
+    "01/2023",
+    "01/2022",
+    "08/2022",
+    "06/2022",
+    "03/2022",
+    "02/2023",
+    "01/2024",
+    "02/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17628",
+  "local_id": "ARS/2021/17628",
+  "lots": [
+    "2320120",
+    "2340620",
+    "2381120",
+    "2310120",
+    "2310221",
+    "2320221",
+    "2330220",
+    "2350620",
+    "2360920",
+    "2370920",
+    "2390620",
+    "2400920",
+    "2630120",
+    "2670720",
+    "2701120",
+    "2720720",
+    "2650120",
+    "2660420",
+    "2680720",
+    "2690420",
+    "2711120",
+    "2020321",
+    "2080920",
+    "2090920",
+    "2070920",
+    "AR167F",
+    "AR167E",
+    "AR1698",
+    "CR1699",
+    "CR169C"
+  ],
+  "manufacturer": "Zentiva France",
+  "medicine": "Retirada lots losartan zentiva lab",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117628.1_ARS202117628_LOSARTAN_ZENTIVA.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930146309"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146323"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146262"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146286"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146347"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930146361"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939093956"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930219447"
+    },
+    {
+      "system": "CIP",
+      "value": "3400939092546"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930219492"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-04",
+  "raw": {
+    "document_reference": "ARS/2021/17628",
+    "title": "Retirada lots losartan zentiva lab"
+  },
+  "reason": "Presència d’una impuresa per sobre dels límits acceptables",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117628.1_ARS202117628_LOSARTAN_ZENTIVA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

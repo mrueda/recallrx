@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-08-12",
+  "expiry_dates": [
+    "05/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17142",
+  "local_id": "ARS/2020/17142",
+  "lots": [
+    "OS0818009B"
+  ],
+  "manufacturer": "ARISTO PHARMA IBERIA, S.L",
+  "medicine": "ONDANSETRON ARISTO 8 mg 15 comprimits C.N: 662256",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017142.1_ARS202017142_ondansetron.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-08-12",
+  "raw": {
+    "document_reference": "ARS/2020/17142",
+    "title": "Retirada lot ondansetron aristo 8 mg 15 cpr"
+  },
+  "reason": "La informació de seguretat que conté el prospecte no es troba actualitzada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017142.1_ARS202017142_ondansetron.pdf",
+  "warnings": []
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-06-25",
+  "expiry_dates": [
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17474",
+  "local_id": "ARS/2021/17474",
+  "lots": [
+    "CG4K"
+  ],
+  "manufacturer": "NOVARTIS FARMACÉUTICA, S.A.",
+  "medicine": "LAMISIL 10 MG/G CREMA , 1 tub de 30 g",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117474.1_ARS202017474_LAMISIL.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "901207"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-06-25",
+  "raw": {
+    "document_reference": "ARS/2021/17474",
+    "title": "Retirada lot lamisil 10 mg/g crema tub 30 g"
+  },
+  "reason": "Distribució d’algunes unitats del lot CG4K amb materials de condicionament (tub, prospecte i estoig) corresponents al mercat canadenc, etiquetades en anglès i francès. Altres unitats del mateix lot estan etiquetades correctament en castellà.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117474.1_ARS202017474_LAMISIL.pdf",
+  "warnings": []
+}

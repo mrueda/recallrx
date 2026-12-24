@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-02-07",
+  "expiry_dates": [
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17730",
+  "local_id": "ARS/2022/17730",
+  "lots": [
+    "P2103477"
+  ],
+  "manufacturer": "Accord Healthcare France",
+  "medicine": "TEMOZOLOMIDE ACCORD 5 mg, gélule, en boite de 5 sachets de 1 gélule",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217730.1_ARS202217730_TEMOZOLOMIDE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930023952"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-02-07",
+  "raw": {
+    "document_reference": "ARS/2022/17730",
+    "title": "Retirada lot temozolomide accord 5 mg"
+  },
+  "reason": "Detecció d’una càpsula de temozolomide 20 mg en un sobre unitari de temozolomide 5 mg del lot esmentat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217730.1_ARS202217730_TEMOZOLOMIDE.pdf",
+  "warnings": []
+}

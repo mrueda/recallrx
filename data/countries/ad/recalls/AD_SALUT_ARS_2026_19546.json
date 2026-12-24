@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-05-04",
+  "expiry_dates": [
+    "05/2028"
+  ],
+  "id": "AD_SALUT_ARS_2026_19546",
+  "local_id": "ARS/2026/19546",
+  "lots": [
+    "2X25",
+    "2X26"
+  ],
+  "manufacturer": "Laboratoire Teofarma",
+  "medicine": "Larmes artificielles Martinet 5,6 mg/0,4 ml, collyre en solution en récipient unidose - 20 récipients unidose",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619546.ARS202619546_LAGRIMES.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936908154"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-05-04",
+  "raw": {
+    "document_reference": "ARS/2026/19546",
+    "title": "Retirada lots larmes artificielles"
+  },
+  "reason": "Detecció d’un risc potencial de contaminació microbiana del lot després de la descoberta d’un resultat no conforme durant la revalidació de la línia de producció.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619546.ARS202619546_LAGRIMES.pdf",
+  "warnings": []
+}

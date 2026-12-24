@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-06-07",
+  "expiry_dates": [
+    "05/2022",
+    "05/2023",
+    "07/2022"
+  ],
+  "id": "AD_SALUT_ARS_2022_17857",
+  "local_id": "ARS/2022/17857",
+  "lots": [
+    "DA4G",
+    "8A7N",
+    "JX2G",
+    "KP5S"
+  ],
+  "manufacturer": "CRISTERS",
+  "medicine": "Retirada lots zinnat suspensió bevible 125/5",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217857.1_ARS202217857_ZINNAT.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933403287"
+    },
+    {
+      "system": "CIP",
+      "value": "3400933403577"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-06-07",
+  "raw": {
+    "document_reference": "ARS/2022/17857",
+    "title": "Retirada lots zinnat suspensió bevible 125/5"
+  },
+  "reason": "Canvi en la xeringa dosificadora del medicament. Aquesta xeringa passa d’estar graduada en Kg a estar graduada en ml.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217857.1_ARS202217857_ZINNAT.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-10-23",
+  "expiry_dates": [
+    "10/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17225",
+  "local_id": "ARS/2020/17225",
+  "lots": [
+    "191102",
+    "191102A"
+  ],
+  "manufacturer": "Urgo Healthcare",
+  "medicine": "DICLOFENAC URGO 140 mg, pegats médicamentosos 5 pegats",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017225.1_ARS202017225_DICLOFENAC_URGO.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930176030"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-23",
+  "raw": {
+    "document_reference": "ARS/2020/17225",
+    "title": "Retirada lots diclofenac urgo 140 mg 5 pegats"
+  },
+  "reason": "A l’envàs del medicament apareix un pictograma d’embaràs no conforme amb la normativa, ja que indica” DICLOFENAC URGO + GROSSESSE = DANGER\" en lloc de \"DICLOFENAC URGO + GROSSESSE = INTERDIT.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017225.1_ARS202017225_DICLOFENAC_URGO.pdf",
+  "warnings": []
+}

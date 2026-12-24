@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-11-19",
+  "expiry_dates": [
+    "01/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17653",
+  "local_id": "ARS/2021/17653",
+  "lots": [
+    "08002"
+  ],
+  "manufacturer": "Menarini France",
+  "medicine": "ADENURIC 120 mg, comprimé pelliculé boite de 28",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117653.1_ARS202017653_ADENURIC.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938572506"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-11-19",
+  "raw": {
+    "document_reference": "ARS/2021/17653",
+    "title": "Retirada lot adenuric 120 mg 28 comprimits"
+  },
+  "reason": "Detecció al mercat francès d’envasos d’Adenuric 120 mg destinats al mercat espanyol",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117653.1_ARS202017653_ADENURIC.pdf",
+  "warnings": []
+}

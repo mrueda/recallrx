@@ -1,0 +1,50 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2026-03-23",
+  "expiry_dates": [
+    "30/04/2028",
+    "31/05/2028",
+    "31/08/2028",
+    "30/11/2028",
+    "31/12/2028",
+    "31/03/2028",
+    "31/03/2029",
+    "31/05/2029"
+  ],
+  "id": "AD_SALUT_ARS_2026_19497",
+  "local_id": "ARS/2026/19497",
+  "lots": [
+    "MA04JJB",
+    "MA04K7U",
+    "MA04M6U",
+    "MA04NDN",
+    "MA04NK3",
+    "MA04P3N",
+    "MA04REH",
+    "MA04SVF",
+    "MA04TDB",
+    "MA04TDC"
+  ],
+  "manufacturer": "BAYER HISPANIA, S.L.",
+  "medicine": "GASTROGRAFIN 370 MG IODO/ML SOLUCIÓN ORAL Y RECTAL, 1 frasco de 100 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619497.ARS202619497_GASTROGRAFIN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "909622"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-03-23",
+  "raw": {
+    "document_reference": "ARS/2026/19497",
+    "title": "Retirada lots gastrografin"
+  },
+  "reason": "Detecció d’una impuresa per sobre del límit establert.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619497.ARS202619497_GASTROGRAFIN.pdf",
+  "warnings": []
+}

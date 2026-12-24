@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-04-16",
+  "expiry_dates": [
+    "06/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17395",
+  "local_id": "ARS/2021/17395",
+  "lots": [
+    "F1001F01"
+  ],
+  "manufacturer": "PROVEPHARM",
+  "medicine": "QUITAXON 50 mg, comprimé pelliculé sécable- boite de 20 comprimés CIP (34009 333 293 2 7)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117395.1_ARS202117395_QUITAXON.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-04-16",
+  "raw": {
+    "document_reference": "ARS/2021/17395",
+    "title": "Retirada lot quitaxon 50 mg 20 comprimits"
+  },
+  "reason": "Error al prospecte a nivell de la quantitat de principi actiu que es menciona al capítol 6: Contenu de l’emballage et autres informations. L’error afecta únicament el prospecte. Els comprimits estan dosificats correctament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117395.1_ARS202117395_QUITAXON.pdf",
+  "warnings": []
+}

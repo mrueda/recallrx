@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-07-29",
+  "expiry_dates": [
+    "05/2021",
+    "11/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17119",
+  "local_id": "ARS/2020/17119",
+  "lots": [
+    "1910040053",
+    "1912120008",
+    "2003110049"
+  ],
+  "manufacturer": "Laboratoire SANDOZ",
+  "medicine": "BINOCRIT 20.000 UI/0,5 ML solució injectable en xeringa precarregada AMM: 34009 498 183 96 BINOCRIT 30.000 UI/0,75 ML solució injectable en xeringa precarregada AMM: 34009 498 185 18",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017119.1_ARS202017119_BINOCRIT.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-07-29",
+  "raw": {
+    "document_reference": "ARS/2020/17119",
+    "title": "Retirada lots binocrit solució injectable"
+  },
+  "reason": "Resultats fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017119.1_ARS202017119_BINOCRIT.pdf",
+  "warnings": []
+}

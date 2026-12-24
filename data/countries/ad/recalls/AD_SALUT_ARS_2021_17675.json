@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-12-10",
+  "expiry_dates": [
+    "01/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17675",
+  "local_id": "ARS/2021/17675",
+  "lots": [
+    "21B15IB"
+  ],
+  "manufacturer": "Eumedica",
+  "medicine": "LUCENTIS, solution injectable en seringue préremplie",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117675.1_ARS202117675_LUCENTIS.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400927671197"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-12-10",
+  "raw": {
+    "document_reference": "ARS/2020/17675",
+    "title": "Retirada lot lucentis solució injectable"
+  },
+  "reason": "Dificultat per accionar el pistó d’algunes xeringues",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117675.1_ARS202117675_LUCENTIS.pdf",
+  "warnings": [
+    "reference_mismatch"
+  ]
+}

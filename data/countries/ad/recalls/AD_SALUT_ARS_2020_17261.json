@@ -1,0 +1,44 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-11-19",
+  "expiry_dates": [
+    "05/2023",
+    "06/2023"
+  ],
+  "id": "AD_SALUT_ARS_2020_17261",
+  "local_id": "ARS/2020/17261",
+  "lots": [
+    "T1670",
+    "T1671",
+    "T2452",
+    "T2453"
+  ],
+  "manufacturer": "U-LABS",
+  "medicine": "Retirada lots fluocaril bi-fluoré 250 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017261.1_ARS202017261_FLUOCARIL.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936256118"
+    },
+    {
+      "system": "CIP",
+      "value": "3400936256286"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-11-19",
+  "raw": {
+    "document_reference": "ARS/2020/17261",
+    "title": "Retirada lots fluocaril bi-fluoré 250 mg"
+  },
+  "reason": "Presència a l’envàs d’aquests productes del prospecte del producte en forma de pasta dentífrica en lloc del prospecte corresponent al gel dentífric.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017261.1_ARS202017261_FLUOCARIL.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-02-12",
+  "expiry_dates": [
+    "03/2024"
+  ],
+  "id": "AD_SALUT_ARS_2021_17352",
+  "local_id": "ARS/2021/17352",
+  "lots": [
+    "N-01"
+  ],
+  "manufacturer": "SERRA PAMIES, S.A",
+  "medicine": "TUSELIN DESCONGESTIVO 2 mg/ml + 1 mg/ ml JARABE, 200 ml",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117352.1_ARS202017352_TUSELIN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "757146"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-02-12",
+  "raw": {
+    "document_reference": "ARS/2021/17352",
+    "title": "Retirada lot tuselin descongestivo 200 ml"
+  },
+  "reason": "Resultats fora d’especificacions en el contingut de dextrometorfan hidrobromur, fenilefrina hidroclorur i àcid sòrbic (consrvant), als estudis d’estabilitat a 20 mesos.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117352.1_ARS202017352_TUSELIN.pdf",
+  "warnings": []
+}

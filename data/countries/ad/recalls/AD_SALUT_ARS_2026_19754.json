@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-10-29",
+  "expiry_dates": [
+    "09/2027",
+    "06/2027"
+  ],
+  "id": "AD_SALUT_ARS_2026_19754",
+  "local_id": "ARS/2026/19754",
+  "lots": [
+    "2461572",
+    "2393229"
+  ],
+  "manufacturer": "Biogaran i Advanz Pharma",
+  "medicine": "Retirada lots afiveg i mynzepli 40 mg/ml solu",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619754.ARS202619754_AFIVEG%20I%20MYNZEPLI.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930323632"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930325957"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-10-29",
+  "raw": {
+    "document_reference": "ARS/2026/19754",
+    "title": "Retirada lots afiveg i mynzepli 40 mg/ml solu"
+  },
+  "reason": "Detecció d’una anomalia a nivell del component de la xeringa que serveix per recolzar els dits, que podria causar que s’afluixi o es desprengui durant l’administració del medicament.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619754.ARS202619754_AFIVEG%20I%20MYNZEPLI.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

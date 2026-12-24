@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2023-11-03",
+  "expiry_dates": [
+    "31/07/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18471",
+  "local_id": "ARS/2023/18471",
+  "lots": [
+    "HAD3165D"
+  ],
+  "manufacturer": "SUN PHARMACEUTICAL INDUSTRIES EUROPE B.V.",
+  "medicine": "Temozolomida SUN 5 mg capsulas duras EFG, 5 cápsulas (CN: 696525)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318471.1_ARS202318471_TEMOZOLOMIDA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "696525"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-11-03",
+  "raw": {
+    "document_reference": "ARS/2023/18471",
+    "title": "Retirada lot temozolomida"
+  },
+  "reason": "Detecció de resultats fora de les especificacions en el test de contingut durant les anàlisis de les mostres en estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318471.1_ARS202318471_TEMOZOLOMIDA.pdf",
+  "warnings": []
+}

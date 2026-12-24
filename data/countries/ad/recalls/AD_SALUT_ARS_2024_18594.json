@@ -1,0 +1,35 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-02-26",
+  "expiry_dates": [
+    "03/2025"
+  ],
+  "id": "AD_SALUT_ARS_2024_18594",
+  "local_id": "ARS/2024/18594",
+  "lots": [
+    "SX2295",
+    "SX2297"
+  ],
+  "manufacturer": "Laboratoire Bayer Healthcare SAS",
+  "medicine": "Euphytose, comprimé enrobé (boite de 180)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418594.ARS202418594_EUPHYTOSE_.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400930088340"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-02-26",
+  "raw": {
+    "document_reference": "ARS/2024/18594",
+    "title": "Retirada lots euphytose"
+  },
+  "reason": "Com a mesura de precaució, després de la retirada del lot SX2298 (ARS/2024/18588), el laboratori procedeix a la retirada de dos lots més.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418594.ARS202418594_EUPHYTOSE_.pdf",
+  "warnings": []
+}

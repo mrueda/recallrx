@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-08-19",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18811",
+  "local_id": "ARS/2024/18811",
+  "lots": [],
+  "manufacturer": "Soraya Turquia",
+  "medicine": "LIPO SOLUCIÓN",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418811.ARS-202418811_MEDICAMENT_IL%B7LEGAL_LIPO_SOLUCION.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-08-19",
+  "raw": {
+    "document_reference": "ARS/2024/18811",
+    "title": "Retirada medicament il·legal lipo solucion"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu sibutramina, anorexigen relacionat estructuralment amb l’amfetamina, que actua inhibint la recaptació de noradrenalina, de serotonina i en menor mesura de dopamina. Proporciona sensació de sacietat i produeix efecte termogènic. La presència d’aquests principi actiu li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418811.ARS-202418811_MEDICAMENT_IL%B7LEGAL_LIPO_SOLUCION.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

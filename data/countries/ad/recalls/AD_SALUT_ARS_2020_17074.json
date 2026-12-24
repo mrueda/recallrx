@@ -1,0 +1,28 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-06-19",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17074",
+  "local_id": "ARS/2020/17074",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots baclocur 10mg - 20mg - 40mg",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-06-19",
+  "raw": {
+    "document_reference": "ARS/2020/17034",
+    "title": "Retirada lots baclocur 10mg - 20mg - 40mg"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2020-06-19&data2=2020-06-19&_pagi_pg=1#ARS/2020/17074",
+  "warnings": [
+    "reference_mismatch",
+    "listing_only"
+  ]
+}

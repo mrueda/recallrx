@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2022-06-28",
+  "expiry_dates": [
+    "30/09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17882",
+  "local_id": "ARS/2022/17882",
+  "lots": [
+    "N014"
+  ],
+  "manufacturer": "RATIOPHARM ESPAÑA, S.A.",
+  "medicine": "ALPRAZOLAM RATIOPHARM 1 mg COMPRIMIDOS EFG, 30 comprimidos",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217882.1_ARS202217882_ALPRAZOLAM_RATIOPHARM.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "999725"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-06-28",
+  "raw": {
+    "document_reference": "ARS/2022/17882",
+    "title": "Alprazolam ratiopharm 1 mg"
+  },
+  "reason": "En els estudis d’estabilitat s’han detectat resultats fora de les especificacions en contingut.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217882.1_ARS202217882_ALPRAZOLAM_RATIOPHARM.pdf",
+  "warnings": []
+}

@@ -1,0 +1,60 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-10-29",
+  "expiry_dates": [
+    "10/2020",
+    "12/2020",
+    "01/2021",
+    "02/2021",
+    "03/2021",
+    "04/2021",
+    "05/2021",
+    "06/2021",
+    "08/2021",
+    "09/2021",
+    "01/2022"
+  ],
+  "id": "AD_SALUT_ARS_2020_17232",
+  "local_id": "ARS/2020/17232",
+  "lots": [
+    "147000A",
+    "147010A",
+    "154160A",
+    "156040A",
+    "157870A",
+    "157880A",
+    "160570A",
+    "164580A",
+    "169011A",
+    "169012A",
+    "169020A",
+    "173380A",
+    "177210A",
+    "182410A",
+    "182600A",
+    "182610A",
+    "190630A"
+  ],
+  "manufacturer": "sanofi-aventis France",
+  "medicine": "PROTAMINE CHOAY 1000 U.A.H/ml, solució injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017232.1_ARS202017232_PROTAMINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400931011736"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-29",
+  "raw": {
+    "document_reference": "ARS/2020/17232",
+    "title": "Retirada lots protamine choay 1000 u.a.h/ml"
+  },
+  "reason": "Activitat de neutralització anticoagulant reduïda en un 25% en relació a l’activitat esperada.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017232.1_ARS202017232_PROTAMINE.pdf",
+  "warnings": []
+}

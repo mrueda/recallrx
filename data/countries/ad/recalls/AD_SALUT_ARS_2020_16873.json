@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2020-01-16",
+  "expiry_dates": [
+    "31/11/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_16873",
+  "local_id": "ARS/2020/16873",
+  "lots": [
+    "P2-05"
+  ],
+  "manufacturer": "PANPHARMA",
+  "medicine": "CÉFÉPIME PANPHARMA 2 g, poudre pour solution injectable (iv), envàs de 10 flascons AMM: 34009 494 761 8 3",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016873.1_signat_ARS202016873_CEFEPIMA.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2020-01-16",
+  "raw": {
+    "document_reference": "ARS/2020/16873",
+    "title": "Retirada lots cefepime panpharma 2 g"
+  },
+  "reason": "S’ha detectat la presència d’un tros de vidre dins un flascó.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202016873.1_signat_ARS202016873_CEFEPIMA.pdf",
+  "warnings": []
+}

@@ -1,0 +1,36 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-01-08",
+  "expiry_dates": [
+    "09/2025"
+  ],
+  "id": "AD_SALUT_ARS_2025_18983",
+  "local_id": "ARS/2025/18983",
+  "lots": [
+    "31271",
+    "31272",
+    "31273"
+  ],
+  "manufacturer": "OPELLA HEALTHCARE FRANCE",
+  "medicine": "MAXILASE maux de gorge alpha-amylase 3000 U. CEIP, comprimé enrobé",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202518983.ARS202518983_MAXILASE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400934778896"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2025-01-08",
+  "raw": {
+    "document_reference": "ARS/2025/18983",
+    "title": "Retirada lot maxilase maux de gorge - compri"
+  },
+  "reason": "Detecció d’un resultat per sota de les especificacions pel que fa al contingut d'alfa amilasa observat durant els estudis d'estabilitat d'aquests lots.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202518983.ARS202518983_MAXILASE.pdf",
+  "warnings": []
+}

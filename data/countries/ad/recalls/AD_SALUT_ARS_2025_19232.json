@@ -1,0 +1,30 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2025-07-22",
+  "expiry_dates": [
+    "31/10/2025"
+  ],
+  "id": "AD_SALUT_ARS_2025_19232",
+  "local_id": "ARS/2025/19232",
+  "lots": [
+    "G2212047-02",
+    "G2212047-03"
+  ],
+  "manufacturer": "ALLERGOPHARMA ESPAÑA SLU",
+  "medicine": "Retirada lots allergovit",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519232.ARS202519232_ALLERGOVIT.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2025-07-22",
+  "raw": {
+    "document_reference": "ARS/2025/19232",
+    "title": "Retirada lots allergovit"
+  },
+  "reason": "Detecció de resultats fora d’especificacions en el paràmetre d’activitat residual al·lergògena detectats en estudis d’estabilitat.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202519232.ARS202519232_ALLERGOVIT.pdf",
+  "warnings": []
+}

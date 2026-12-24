@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2026-06-15",
+  "expiry_dates": [
+    "31/10/2026"
+  ],
+  "id": "AD_SALUT_ARS_2026_19596",
+  "local_id": "ARS/2026/19596",
+  "lots": [
+    "1128",
+    "1126",
+    "1127"
+  ],
+  "manufacturer": "LAINCO, S.A.",
+  "medicine": "Retirada lots emuliquen",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619596.ARS202619596_EMULIQUEN.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "603035"
+    },
+    {
+      "system": "CN",
+      "value": "821249"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2026-06-15",
+  "raw": {
+    "document_reference": "ARS/2026/19596",
+    "title": "Retirada lots emuliquen"
+  },
+  "reason": "Detecció d’un resultat fora d’especificacions del contingut d’una impuresa, detectat en els estudis d’estabilitat. És una ampliació de l’alerta ARS/2026/19548.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619596.ARS202619596_EMULIQUEN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

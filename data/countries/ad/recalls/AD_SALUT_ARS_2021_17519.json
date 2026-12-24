@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-07-27",
+  "expiry_dates": [
+    "15/03/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17519",
+  "local_id": "ARS/2021/17519",
+  "lots": [
+    "16PC7108"
+  ],
+  "manufacturer": "BAXTER Façonnage",
+  "medicine": "Bosses de nutrició parenteral",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117519.1_ARS202117519_BOSSES_NUTRICIO_II.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-07-27",
+  "raw": {
+    "document_reference": "ARS/2021/17519",
+    "title": "Retirada bosses nutrició parenteral baxter"
+  },
+  "reason": "Canvi de fase de l’emulsió del producte Smoflipid 20mg/ml, 500ml (lot 16PC7108, cad: 15/03/2022) utilitzat per la preparació de les bosses de nutrició parenteral els dies de producció mencionats més a dalt.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117519.1_ARS202117519_BOSSES_NUTRICIO_II.pdf",
+  "warnings": []
+}

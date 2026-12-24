@@ -1,0 +1,34 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2024-07-24",
+  "expiry_dates": [
+    "08/2024"
+  ],
+  "id": "AD_SALUT_ARS_2024_18781",
+  "local_id": "ARS/2024/18781",
+  "lots": [
+    "HAD3087A"
+  ],
+  "manufacturer": "SUN PHARMA FRANCE",
+  "medicine": "ATOSIBAN SUN 6.75mg/0.9ml, solution injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418781.ARS202418781_ATOSIBAN_FR.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400958541322"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2024-07-24",
+  "raw": {
+    "document_reference": "ARS/2024/18781",
+    "title": "Retirada lot atosiban sun 6.75mg/0.9ml - sol"
+  },
+  "reason": "Resultat fora d’especificacions durant la prova de recompte microbià aeròbic total al granel, abans de l'esterilització final.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202418781.ARS202418781_ATOSIBAN_FR.pdf",
+  "warnings": []
+}

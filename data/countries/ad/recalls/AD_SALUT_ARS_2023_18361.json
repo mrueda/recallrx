@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-07-28",
+  "expiry_dates": [
+    "06/2024",
+    "08/2024"
+  ],
+  "id": "AD_SALUT_ARS_2023_18361",
+  "local_id": "ARS/2023/18361",
+  "lots": [
+    "21304412",
+    "21384403"
+  ],
+  "manufacturer": "LABORATORIOS ERN, S.A",
+  "medicine": "Retirada lots sèrum fisiològic vitulia",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318361.1_ARS202318361_SERUM_VITULIA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "999789"
+    },
+    {
+      "system": "CN",
+      "value": "645382"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-07-28",
+  "raw": {
+    "document_reference": "ARS/2023/18361",
+    "title": "Retirada lots sèrum fisiològic vitulia"
+  },
+  "reason": "Contaminació creuada",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318361.1_ARS202318361_SERUM_VITULIA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

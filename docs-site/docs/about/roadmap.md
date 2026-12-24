@@ -2,7 +2,7 @@
 
 ## Available Now
 
-- Recall notices from AEMPS in Spain, INFARMED in Portugal, and ANSM in France.
+- Recall notices from Spain, Portugal, France and Andorra.
 - Search by medicine, product code, lot, alert number, year, and date range.
 - Direct links to official pages and PDFs when available.
 - Daily updates through GitHub Actions.
@@ -14,7 +14,7 @@
 - Check and improve the coverage of older notices.
 - Use CIMA to add useful Spanish medicine details.
 - Decode GS1 DataMatrix codes and use them to look up Spanish CN product codes.
-- Assess reliable public sources for more countries, including Andorra.
+- Improve lot coverage for scanned notices in Andorra.
 
 ## Possible Later Work
 

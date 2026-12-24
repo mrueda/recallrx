@@ -1,0 +1,40 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2023-10-30",
+  "expiry_dates": [
+    "02/2028"
+  ],
+  "id": "AD_SALUT_ARS_2023_18468",
+  "local_id": "ARS/2023/18468",
+  "lots": [
+    "A53014"
+  ],
+  "manufacturer": "LABORATOIRES EG LABO",
+  "medicine": "Retirada lots d'amlodipine",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318468.ARS202318468_AMLODIPINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937944892"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937944953"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2023-10-30",
+  "raw": {
+    "document_reference": "ARS/2023/18468",
+    "title": "Retirada lots d'amlodipine"
+  },
+  "reason": "Detecció d’un error en el condicionament del lot A53014 d’Amlodipine EG 5mg. Diferents blisters d’amlodipine EG 5 mg han estat condicionats en els envasos d’amlodipine EG 10 mg.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202318468.ARS202318468_AMLODIPINE.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

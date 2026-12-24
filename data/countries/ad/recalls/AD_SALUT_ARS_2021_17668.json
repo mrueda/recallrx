@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-12-03",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17668",
+  "local_id": "ARS/2021/17668",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "BIKINI CÁPSULAS Fabricant TRIM FAST",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117668.1_ARS-202117668_MEDICAMENTS_IL%B7LEGAL_BIKINI.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-12-03",
+  "raw": {
+    "document_reference": "ARS/2021/17668",
+    "title": "Retirada producte bikini cápsulas"
+  },
+  "reason": "Aquest producte té en la seva composició el principi actiu sibutramina, substància farmacològicament activa amb propietats anorexígenes i que produeix un augment del consum calòric. La sibutramina produeix un augment de la freqüència cardíaca i la pressió sanguínia, que poden ser clínicament significatives en alguns pacients, amb casos registrats d’arítmies, cardiopaties isquèmiques i accidents vasculars greus relacionats amb el seu consum. Altres efectes adversos que poden presentar-se pel seu consum són, entre altres, sequedat de boca, mal de cap, insomni, estrenyiment, etc. A més, presenta gran quantitat d’interaccions amb altres medicaments. Això li confereix la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117668.1_ARS-202117668_MEDICAMENTS_IL%B7LEGAL_BIKINI.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-07-12",
+  "expiry_dates": [
+    "07/2022"
+  ],
+  "id": "AD_SALUT_ARS_2021_17497",
+  "local_id": "ARS/2021/17497",
+  "lots": [
+    "CRL2P2",
+    "ARL2P0",
+    "DRL2P2"
+  ],
+  "manufacturer": "ZENTIVA France",
+  "medicine": "Retirada lots pantoprazole zentiva 40 mg",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117497.1_ARS202017497_PANTOPRAZOLE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400938782172"
+    },
+    {
+      "system": "CIP",
+      "value": "3400938782462"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-07-12",
+  "raw": {
+    "document_reference": "ARS/2020/17497",
+    "title": "Retirada lots pantoprazole zentiva 40 mg"
+  },
+  "reason": "Resultats fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117497.1_ARS202017497_PANTOPRAZOLE.pdf",
+  "warnings": [
+    "reference_mismatch",
+    "multiple_presentations"
+  ]
+}

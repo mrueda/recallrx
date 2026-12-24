@@ -1,0 +1,29 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.9,
+  "country": "AD",
+  "date": "2021-03-25",
+  "expiry_dates": [
+    "09/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17382",
+  "local_id": "ARS/2021/17382",
+  "lots": [
+    "0599"
+  ],
+  "manufacturer": "HERBOFARM",
+  "medicine": "CHOLKUR ADVANCE 30 comp C.N: 1809971 (complement alimentari)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117382.1_ARS202017382_CHOLKUR_ADVANCE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-03-25",
+  "raw": {
+    "document_reference": "ARS/2021/17382",
+    "title": "Retirada lot cholkur advance 30 comp"
+  },
+  "reason": "Presència d’un al·lergen no declarat (soja) a la composició del producte",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117382.1_ARS202017382_CHOLKUR_ADVANCE.pdf",
+  "warnings": []
+}

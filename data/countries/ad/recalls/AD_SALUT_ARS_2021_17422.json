@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-05-12",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2021_17422",
+  "local_id": "ARS/2021/17422",
+  "lots": [],
+  "manufacturer": "Laboratoire Rosier Davenne",
+  "medicine": "HUILE ESSENTIELLE DE PRUCHE BIOLOGIQUE (matèria primera)",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117422.1_ARS202117422_HUILE_PRUCHE.pdf",
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2021-05-12",
+  "raw": {
+    "document_reference": "ARS/2021/17422",
+    "title": "Retirada lot huile essentielle de pruche"
+  },
+  "reason": "Detecció d’un defecte de qualitat en el lot indicat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117422.1_ARS202117422_HUILE_PRUCHE.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}

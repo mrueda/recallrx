@@ -1,0 +1,66 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-04-23",
+  "expiry_dates": [
+    "07/2021",
+    "01/2022",
+    "06/2022",
+    "12/2022",
+    "03/2023"
+  ],
+  "id": "AD_SALUT_ARS_2021_17403",
+  "local_id": "ARS/2021/17403",
+  "lots": [
+    "C18055",
+    "C18056",
+    "C18057",
+    "C19020",
+    "C19022",
+    "C19028",
+    "C19032",
+    "C19036",
+    "C20004",
+    "C20005",
+    "C20011",
+    "C20012",
+    "C18058",
+    "C18060",
+    "C19002",
+    "C19021",
+    "C19023",
+    "C19024",
+    "C19033",
+    "C19034",
+    "C19035",
+    "C20006",
+    "C20007"
+  ],
+  "manufacturer": "CENTRE SPECIALITES PHARMACEUTIQUES",
+  "medicine": "Retirada lots prodinan 160 mg càpsules",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117403.1_ARS202117403_PRODINAN.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400937531542"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937531832"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-04-23",
+  "raw": {
+    "document_reference": "ARS/2021/17403",
+    "title": "Retirada lots prodinan 160 mg càpsules"
+  },
+  "reason": "Derogació de l’autorització de comercialització a partir del 22/04/2021",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117403.1_ARS202117403_PRODINAN.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

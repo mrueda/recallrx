@@ -1,0 +1,27 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2024-10-09",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2024_18895",
+  "local_id": "ARS/2024/18895",
+  "lots": [],
+  "manufacturer": null,
+  "medicine": "Retirada lots trandolapril",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2024-10-09",
+  "raw": {
+    "document_reference": null,
+    "title": "Retirada lots trandolapril"
+  },
+  "reason": null,
+  "recall_class": null,
+  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2024-10-09&data2=2024-10-09&_pagi_pg=1#ARS/2024/18895",
+  "warnings": [
+    "listing_only"
+  ]
+}

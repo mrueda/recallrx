@@ -1,0 +1,41 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-03-10",
+  "expiry_dates": [
+    "04/2023"
+  ],
+  "id": "AD_SALUT_ARS_2022_17759",
+  "local_id": "ARS/2022/17759",
+  "lots": [
+    "FF8041",
+    "FF2031"
+  ],
+  "manufacturer": "PFIZER",
+  "medicine": "Retirada lots acuilix 20 mg/12 - 5 mg comprim",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217759.1_ARS202217759_ACUILIX.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400933640798"
+    },
+    {
+      "system": "CIP",
+      "value": "3400937243940"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-03-10",
+  "raw": {
+    "document_reference": "ARS/2022/17759",
+    "title": "Retirada lots acuilix 20 mg/12 - 5 mg comprim"
+  },
+  "reason": "Presència d’una impuresa (nitrosamina) a una taxa superior a la dosi diària límit acceptable",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217759.1_ARS202217759_ACUILIX.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

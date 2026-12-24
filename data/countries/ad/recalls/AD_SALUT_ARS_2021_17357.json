@@ -1,0 +1,87 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2021-02-23",
+  "expiry_dates": [
+    "08/2021",
+    "11/2021",
+    "10/2021",
+    "01/2022",
+    "03/2022",
+    "12/2022",
+    "03/2021",
+    "05/2021",
+    "04/2021",
+    "12/2021"
+  ],
+  "id": "AD_SALUT_ARS_2021_17357",
+  "local_id": "ARS/2021/17357",
+  "lots": [
+    "P100043497",
+    "P100079657",
+    "P100079861",
+    "P100060947",
+    "P100043506",
+    "P100060572",
+    "P100061842",
+    "P100124789",
+    "P100123524",
+    "P100255904",
+    "P100204554",
+    "P100122845",
+    "P100139195",
+    "P100159373",
+    "P100176288",
+    "P100199908",
+    "P100225633",
+    "P100204543",
+    "P100140534",
+    "P100170463",
+    "P100212155",
+    "P100225242",
+    "P100283546"
+  ],
+  "manufacturer": "CSL BEHRING",
+  "medicine": "Retirada lots respreeza solució injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117357.1_ARS202017357_RESPREEZA.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "708324"
+    },
+    {
+      "system": "CIP",
+      "value": "3400955012436"
+    },
+    {
+      "system": "CN",
+      "value": "727261"
+    },
+    {
+      "system": "CIP",
+      "value": "3400955057017"
+    },
+    {
+      "system": "CN",
+      "value": "727262"
+    },
+    {
+      "system": "CIP",
+      "value": "3400955057024"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2021-02-23",
+  "raw": {
+    "document_reference": "ARS/2021/17357",
+    "title": "Retirada lots respreeza solució injectable"
+  },
+  "reason": "No es poden garantir el compliment de les condicions asèptiques durant l’etapa d’emplenat de vials",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202117357.1_ARS202017357_RESPREEZA.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

@@ -22,7 +22,7 @@
       "product_code_systems": [
         "AIM"
       ],
-      "records": 107,
+      "records": 109,
       "status": "active"
     },
     {
@@ -43,22 +43,25 @@
       "flag": "🇦🇩",
       "iso2": "AD",
       "name": "Andorra",
-      "product_code_systems": [],
-      "records": 0,
-      "status": "planned"
+      "product_code_systems": [
+        "CN",
+        "CIP"
+      ],
+      "records": 462,
+      "status": "active"
     }
   ],
   "default_country": "es",
-  "generated_at": "2026-12-23T11:30:36+00:00",
-  "record_count": 594,
+  "generated_at": "2026-12-24T11:05:04+00:00",
+  "record_count": 1058,
   "sources": [
     "es_aemps",
     "pt_infarmed",
+    "ad_salut",
     "fr_ansm"
   ],
   "sources_updated": [
-    "es_aemps",
     "pt_infarmed",
-    "fr_ansm"
+    "ad_salut"
   ]
 }

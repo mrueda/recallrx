@@ -1,0 +1,45 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2022-09-09",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2022_17969",
+  "local_id": "ARS/2022/17969",
+  "lots": [],
+  "manufacturer": "Biocodex, Biogaran i Zambon France",
+  "medicine": "Suspensió de comercialització pholcodine",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217969.1_ARS202217969_PHOLCODINE.pdf",
+  "product_codes": [
+    {
+      "system": "CIP",
+      "value": "3400936266513"
+    },
+    {
+      "system": "CIP",
+      "value": "3400930203910"
+    },
+    {
+      "system": "CIP",
+      "value": "3400935845276"
+    },
+    {
+      "system": "CIP",
+      "value": "3400935721518"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2022-09-09",
+  "raw": {
+    "document_reference": "ARS/2022/17969",
+    "title": "Suspensió de comercialització pholcodine"
+  },
+  "reason": "La retirada es realitza per decisió de l’ANSM de suspendre l’autorització de comercialització d’aquestes especialitats degut a una relació benefici / risc considerada desfavorable. En concret, per tornar a avaluar el risc de reacció al·lèrgica creuada amb els curares. Com a mesura de precaució es demana als pacients que deixin de prendre aquestes especialitats i retornin les caixes a l’oficina de farmàcia.",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202217969.1_ARS202217969_PHOLCODINE.pdf",
+  "warnings": [
+    "multiple_presentations",
+    "missing_lot"
+  ]
+}

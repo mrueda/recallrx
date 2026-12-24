@@ -1,0 +1,42 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-08-04",
+  "expiry_dates": [
+    "31/05/2021",
+    "31/01/2021"
+  ],
+  "id": "AD_SALUT_ARS_2020_17124",
+  "local_id": "ARS/2020/17124",
+  "lots": [
+    "1911080047",
+    "1906030090"
+  ],
+  "manufacturer": "SANDOZ FARMACÉUTICA, S.A.",
+  "medicine": "Retirada lots binocrit solució injectable",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017124.1_ARS202017124_BINOCRIT_esp.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "665971"
+    },
+    {
+      "system": "CN",
+      "value": "665972"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-08-04",
+  "raw": {
+    "document_reference": "ARS/2020/17124",
+    "title": "Retirada lots binocrit solució injectable"
+  },
+  "reason": "Resultats fora d’especificacions als estudis d’estabilitat",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017124.1_ARS202017124_BINOCRIT_esp.pdf",
+  "warnings": [
+    "multiple_presentations"
+  ]
+}

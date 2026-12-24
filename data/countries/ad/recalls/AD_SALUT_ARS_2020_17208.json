@@ -1,0 +1,32 @@
+{
+  "actions": null,
+  "authority": "SALUT",
+  "confidence": 0.6,
+  "country": "AD",
+  "date": "2020-10-16",
+  "expiry_dates": [],
+  "id": "AD_SALUT_ARS_2020_17208",
+  "local_id": "ARS/2020/17208",
+  "lots": [],
+  "manufacturer": "FAES FARMA, S.A",
+  "medicine": "PANKREOFLAT 172 mg/80 mg Comprimits recoberts 50 comprimits",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017208.1_ARS202017208_PANKREOFLAT.pdf",
+  "product_codes": [
+    {
+      "system": "CN",
+      "value": "801415"
+    }
+  ],
+  "product_type": "medicine",
+  "publication_date": "2020-10-16",
+  "raw": {
+    "document_reference": "ARS/2020/17208",
+    "title": "Retirada lots pankreoflat 50 comprimits"
+  },
+  "reason": "Vista l’aparició de reaccions adverses en pacients amb historial d’al·lèrgia a la proteïna de la llet, s’actualitzen el prospecte i la fitxa tècnica per incloure les advertències corresponents per aquest tipus de pacients i es proposa la retirada de tots els lots posats en el mercat que no continguin aquests advertiments al seu prospecte (lots anteriors al 3538).",
+  "recall_class": null,
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202017208.1_ARS202017208_PANKREOFLAT.pdf",
+  "warnings": [
+    "missing_lot"
+  ]
+}
