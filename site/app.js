@@ -25,6 +25,10 @@
     exactOnly: document.getElementById("exactOnly"),
     showWarnings: document.getElementById("showWarnings"),
     count: document.getElementById("resultCount"),
+    summary: document.getElementById("resultSummary"),
+    range: document.getElementById("resultRange"),
+    pageSize: document.getElementById("pageSize"),
+    pagination: document.getElementById("pagination"),
     freshness: document.getElementById("freshnessStatus"),
     freshnessLabel: document.getElementById("freshnessLabel"),
     headerLastUpdate: document.getElementById("headerLastUpdate"),
@@ -52,6 +56,7 @@
 
   function bindEvents() {
     els.input.addEventListener("input", render);
+    els.pageSize.addEventListener("change", render);
     els.dateFrom.addEventListener("change", render);
     els.dateTo.addEventListener("change", render);
     els.sortMode.addEventListener("change", render);
@@ -278,9 +283,27 @@
   function render() {
     const query = els.input.value.trim();
     const results = filteredResults(query);
+    renderActiveFilters(query);
+    renderPage(results, 1);
+  }
+
+  function renderPage(results, page) {
+    const size = Number(els.pageSize.value);
+    const start = (page - 1) * size;
+    const end = Math.min(start + size, results.length);
+    const pages = Math.ceil(results.length / size);
+    els.range.textContent = pages > 1 ? `${start + 1}–${end} de ` : "";
     els.count.textContent = String(results.length);
     els.resultLabel.textContent = results.length === 1 ? "resultado" : "resultados";
-    renderActiveFilters(query);
+    els.pagination.replaceChildren();
+    els.pagination.hidden = pages <= 1;
+    if (pages > 1) {
+      renderPagination(page, pages, function (next) {
+        renderPage(results, next);
+        els.summary.focus({ preventScroll: true });
+        els.summary.scrollIntoView({ block: "start" });
+      });
+    }
     els.results.innerHTML = "";
     if (!results.length) {
       const empty = document.createElement("p");
@@ -289,9 +312,38 @@
       els.results.appendChild(empty);
       return;
     }
-    results.slice(0, 100).forEach(function (result) {
+    results.slice(start, end).forEach(function (result) {
       els.results.appendChild(renderRecord(result.record, result.match));
     });
+  }
+
+  function renderPagination(page, pages, goTo) {
+    function addButton(target, text, label) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = text;
+      button.title = label;
+      button.setAttribute("aria-label", label);
+      button.disabled = target < 1 || target > pages;
+      if (target === page) {
+        button.setAttribute("aria-current", "page");
+      } else {
+        button.addEventListener("click", () => goTo(target));
+      }
+      els.pagination.appendChild(button);
+    }
+
+    addButton(page - 1, "←", "Página anterior");
+    const first = Math.max(2, Math.min(page - 1, pages - 3));
+    const visible = new Set([1, first, first + 1, first + 2, pages]);
+    let previous = 0;
+    for (let n = 1; n <= pages; n++) {
+      if (pages > 5 && !visible.has(n)) continue;
+      if (n > previous + 1) els.pagination.append("…");
+      addButton(n, String(n), `Página ${n}`);
+      previous = n;
+    }
+    addButton(page + 1, "→", "Página siguiente");
   }
 
   function renderActiveFilters(query) {

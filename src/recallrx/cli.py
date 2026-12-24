@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import shutil
 import sys
 from pathlib import Path
@@ -59,3 +60,11 @@ def build_dist(site: Path, data: Path, output: Path) -> None:
         shutil.rmtree(output)
     shutil.copytree(site, output)
     shutil.copytree(data, output / "data")
+
+    # Keep the HTML and its assets in sync across cached Pages releases.
+    index = output / "index.html"
+    html = index.read_text(encoding="utf-8")
+    for asset in ("styles.css", "vendor/minisearch.js", "freshness.js", "app.js"):
+        version = hashlib.sha256((output / asset).read_bytes()).hexdigest()[:12]
+        html = html.replace(f'"{asset}"', f'"{asset}?v={version}"')
+    index.write_text(html, encoding="utf-8")

@@ -76,12 +76,18 @@
         <div id="activeFilters" class="active-filters" aria-live="polite"></div>
       </section>
 
-      <section class="summary-strip" aria-live="polite">
-        <span><strong id="resultCount">0</strong> <span id="resultLabel">resultados</span></span>
+      <section class="summary-strip">
+        <span id="resultSummary" tabindex="-1" aria-live="polite" aria-atomic="true"><span id="resultRange"></span><strong id="resultCount">0</strong> <span id="resultLabel">resultados</span></span>
+        <select id="pageSize" aria-label="Resultados por página" title="Resultados por página">
+          <option value="25">25 por página</option>
+          <option value="50">50 por página</option>
+          <option value="100">100 por página</option>
+        </select>
         <strong id="sourceAuthority" title="Fuente oficial">-</strong>
       </section>
 
-      <section id="results" class="results" aria-live="polite"></section>
+      <section id="results" class="results" aria-label="Resultados"></section>
+      <nav id="pagination" class="pagination" aria-label="Páginas de resultados" hidden></nav>
     </main>
 
     <template id="resultTemplate">
