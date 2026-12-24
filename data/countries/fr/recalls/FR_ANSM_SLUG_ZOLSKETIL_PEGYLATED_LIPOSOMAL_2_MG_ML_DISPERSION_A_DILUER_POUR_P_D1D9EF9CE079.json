@@ -1,0 +1,30 @@
+{
+  "actions": "Niveau de rappel : établissements de santé",
+  "authority": "ANSM",
+  "confidence": 0.78,
+  "country": "FR",
+  "date": "2026-12-23",
+  "expiry_dates": [],
+  "id": "FR_ANSM_SLUG_ZOLSKETIL_PEGYLATED_LIPOSOMAL_2_MG_ML_DISPERSION_A_DILUER_POUR_P_D1D9EF9CE079",
+  "local_id": "SLUG_ZOLSKETIL_PEGYLATED_LIPOSOMAL_2_MG_ML_DISPERSION_A_DILUER_POUR_P_D1D9EF9CE079",
+  "lots": [
+    "H2600503",
+    "H2600506"
+  ],
+  "manufacturer": "Laboratoire Accord Healthcare France SAS (MED26/B025)",
+  "medicine": "Zolsketil Pegylated Liposomal 2 mg/mL, dispersion à diluer pour perfusion",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-12-23",
+  "raw": {
+    "source": "fr_ansm",
+    "title": "Zolsketil Pegylated Liposomal 2 mg/mL, dispersion à diluer pour perfusion – Laboratoire Accord Healthcare France SAS (MED26/B025)"
+  },
+  "reason": "Zolsketil Pegylated Liposomal 2 mg/mL, dispersion à diluer pour perfusion – Laboratoire Accord Healthcare France SAS (MED26/B025) RAPPEL DE PRODUIT - Médicaments - PUBLIÉ LE 23/12/2026 A+ A- Niveau de rappel : établissements de santé Le laboratoire Accord Healthcare France SAS procède, en accord avec l'ANSM et par mesure de précaution, au rappel des lots mentionnés ci-dessous de la spécialité pharmaceutique : Zolsketil Pegylated Liposomal 2 mg/mL, dispersion à diluer pour perfusion - boîte de 1 flacon en verre de 25 ml (CIP : 34009 302 530 9 0) Lot H2600503 (EXP 07/2027) Lot H2600506 (EXP 07/2027) Ce rappel fait suite à la mise en évidence d’un résultat hors spécifications en impuretés inconnues lors des études de stabilité.",
+  "recall_class": null,
+  "source_url": "https://ansm.sante.fr/informations-de-securite/zolsketil-pegylated-liposomal-2-mg-ml-dispersion-a-diluer-pour-perfusion-laboratoire-accord-healthcare-france-sas",
+  "warnings": [
+    "missing_cip"
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "reports": [
     {
-      "accepted": 52,
-      "candidates": 52,
+      "accepted": 54,
+      "candidates": 54,
       "country": "fr",
       "mode": "incremental",
       "pages": 3,
       "rejected": [],
       "source": "fr_ansm",
-      "stored_after": 307,
+      "stored_after": 309,
       "stored_before": 307,
       "warnings": []
     }

@@ -1,0 +1,30 @@
+{
+  "actions": "Niveau de rappel : officines, établissements de santé et circuit de distribution pharmaceutique",
+  "authority": "ANSM",
+  "confidence": 0.78,
+  "country": "FR",
+  "date": "2026-12-23",
+  "expiry_dates": [],
+  "id": "FR_ANSM_SLUG_FLUDROCORTISONE_ACETLAB_50_MICROGRAMMES_COMPRIME_SECABLE_LABORAT_61668141C28C",
+  "local_id": "SLUG_FLUDROCORTISONE_ACETLAB_50_MICROGRAMMES_COMPRIME_SECABLE_LABORAT_61668141C28C",
+  "lots": [
+    "M009",
+    "M010"
+  ],
+  "manufacturer": "Laboratoire Mitem Pharma (MED26/A024/B024)",
+  "medicine": "Fludrocortisone Acetlab 50 microgrammes, comprimé sécable",
+  "pdf_url": null,
+  "product_codes": [],
+  "product_type": "medicine",
+  "publication_date": "2026-12-23",
+  "raw": {
+    "source": "fr_ansm",
+    "title": "Fludrocortisone Acetlab 50 microgrammes, comprimé sécable – Laboratoire Mitem Pharma (MED26/A024/B024)"
+  },
+  "reason": "09/2027) Ce rappel fait suite à la mise en évidence d’un défaut d’étanchéité de certains blisters, susceptible d’altérer la qualité des comprimés au cours de leur conservation.",
+  "recall_class": null,
+  "source_url": "https://ansm.sante.fr/informations-de-securite/fludrocortisone-acetlab-50-microgrammes-comprime-secable-laboratoire-mitem-pharma",
+  "warnings": [
+    "missing_cip"
+  ]
+}
