@@ -7,14 +7,14 @@
       "mode": "incremental",
       "rejected": [],
       "source": "ad_salut",
-      "stored_after": 462,
+      "stored_after": 463,
       "stored_before": 462,
       "warnings": [
+        "ARS/2026/19843",
         "ARS/2026/19754",
         "ARS/2026/19750",
         "ARS/2026/19712",
-        "ARS/2026/19709",
-        "ARS/2026/19696"
+        "ARS/2026/19709"
       ]
     }
   ]
