@@ -48,6 +48,10 @@ def render_build_summary(root: Path) -> str:
         f"- Dataset records: **{as_int(metadata.get('record_count'))}**",
         "",
     ]
+    for source, reason in metadata.get("sources_skipped", {}).items():
+        lines.append(f"- Kept previous export for `{source}`: {escape_markdown(reason)}")
+    if metadata.get("sources_skipped"):
+        lines.append("")
     if not rows:
         lines.append("_No source reports were generated._")
         return "\n".join(lines)

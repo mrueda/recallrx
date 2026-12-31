@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal
 
+from recallrx.adapters.ad_salut import PdfHostUnavailable
 from recallrx.adapters.registry import DEFAULT_SOURCES, create_adapter
 from recallrx.http import HttpClient
 from recallrx.models import RecallRecord
@@ -59,15 +60,26 @@ def build_dataset(
     reports_by_country: dict[str, list[dict[str, Any]]] = {}
     collected_by_country: dict[str, list[RecallRecord]] = {}
     selected_countries: set[str] = set()
+    skipped = {}
 
     for source in selected_sources:
         adapter = create_adapter(source, http=http, config=config, mode=mode)
-        records, report = adapter.build()
         country = adapter.country.lower()
+        try:
+            records, report = adapter.build()
+        except PdfHostUnavailable as exc:
+            if mode != "incremental" or not load_country_records(output, country):
+                raise
+            skipped[source] = str(exc)
+            print(f"::warning::{exc}. Keeping the previous Andorra export and timestamp.")
+            continue
         selected_countries.add(country)
         report = {**report, "country": country, "mode": mode}
         reports_by_country.setdefault(country, []).append(report)
         collected_by_country.setdefault(country, []).extend(records)
+
+    if skipped and not selected_countries:
+        raise PdfHostUnavailable(next(iter(skipped.values())))
 
     countries = []
     configured_countries = list(config.get("countries", {}))
@@ -108,7 +120,8 @@ def build_dataset(
         "countries": countries,
         "default_country": config.get("default_country", countries[0]["code"] if countries else None),
         "sources": enabled_sources(config),
-        "sources_updated": selected_sources,
+        "sources_updated": [source for source in selected_sources if source not in skipped],
+        **({"sources_skipped": skipped} if skipped else {}),
         "record_count": sum(item["records"] for item in countries),
     }
     write_json(output / "metadata.json", metadata)

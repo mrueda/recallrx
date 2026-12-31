@@ -1,8 +1,48 @@
 import pytest
 import requests
 
-from recallrx.adapters.ad_salut import PDF_ROOT, Notice, SalutAndorraAdapter, parse_notice
-from recallrx.build import merge_records
+from recallrx.adapters.ad_salut import PDF_ROOT, Notice, PdfHostUnavailable, SalutAndorraAdapter, parse_notice
+from recallrx.build import build_dataset, merge_records, write_country
+from recallrx.report import render_build_summary
+
+
+def test_pdf_host_outage_preserves_previous_country_export(monkeypatch, tmp_path):
+    notice = Notice("ARS/2026/19832", "2026-12-21", "Magnesia", PDF_ROOT + "m.pdf")
+    adapter = SalutAndorraAdapter(None, request_delay_seconds=0)
+    monkeypatch.setattr(adapter, "discover", lambda: [notice])
+
+    class Http:
+        def get_bytes(self, url):
+            raise requests.exceptions.SSLError("certificate verification failed")
+
+    class Other:
+        country = "FR"
+
+        def build(self):
+            return [], {"source": "fr_ansm"}
+
+    adapter.http = Http()
+    monkeypatch.setattr("recallrx.build.create_adapter",
+                        lambda source, **kwargs: adapter if source == "ad_salut" else Other())
+    sources = ["fr_ansm", "ad_salut"]
+    with pytest.raises(PdfHostUnavailable, match="SSLError"):
+        build_dataset(tmp_path, sources)
+
+    record = parse_notice(notice, "ARS/2026/19832\nLot A019 CAD: 06/2027", notice.url)
+    write_country(tmp_path, "ad", [record], [])
+    root = tmp_path / "countries/ad"
+    before = {p: p.stat().st_mtime_ns for p in root.rglob("*.json")}
+    metadata = build_dataset(tmp_path, sources)
+    assert metadata["sources_updated"] == ["fr_ansm"]
+    assert "SSLError" in render_build_summary(tmp_path)
+    assert before == {p: p.stat().st_mtime_ns for p in root.rglob("*.json")}
+    with pytest.raises(PdfHostUnavailable):
+        build_dataset(tmp_path, sources, mode="full")
+    with pytest.raises(PdfHostUnavailable):
+        build_dataset(tmp_path, ["ad_salut"])
+    monkeypatch.setattr(adapter.http, "get_bytes", lambda url: b"<html></html>")
+    with pytest.raises(ValueError, match="No readable"):
+        build_dataset(tmp_path, sources)
 
 
 def test_escaped_pdf_links_and_incremental_updates(monkeypatch):

@@ -20,6 +20,10 @@ PDF_ROOT = "https://www.salut.ad/xmls/alertes/pdf/"
 WITHDRAWAL = "MEDICAMENTS - Retirada"
 
 
+class PdfHostUnavailable(RuntimeError):
+    """Every PDF request failed before a document could be checked."""
+
+
 @dataclass(frozen=True)
 class Notice:
     reference: str
@@ -143,6 +147,7 @@ class SalutAndorraAdapter:
     def build(self) -> tuple[list[RecallRecord], dict]:
         notices = self.discover()
         records, rejected = [], []
+        failures = []
         for notice in notices:
             time.sleep(self.request_delay_seconds)
             # Preserve existing escapes (%20, %C2%B7) and encode raw legacy filenames.
@@ -155,7 +160,8 @@ class SalutAndorraAdapter:
             temporary_failure = False
             try:
                 content = self.http.get_bytes(url)
-            except (requests.Timeout, requests.exceptions.RetryError, requests.ConnectionError):
+            except (requests.Timeout, requests.exceptions.RetryError, requests.ConnectionError) as exc:
+                failures.append(type(exc).__name__)
                 temporary_failure = True
                 content = b""
             except requests.HTTPError as exc:
@@ -163,6 +169,8 @@ class SalutAndorraAdapter:
                 temporary_failure = status in {408, 429, 500, 502, 503, 504}
                 if not temporary_failure and status != 404:
                     raise
+                if temporary_failure:
+                    failures.append(f"HTTP {status}")
                 content = b""
             text = pdf_text(content) if content.startswith(b"%PDF") else ""
             record = parse_notice(notice, text, url if content.startswith(b"%PDF") else None)
@@ -173,6 +181,10 @@ class SalutAndorraAdapter:
                 records.append(record)
             else:
                 rejected.append({"url": url, "title": notice.title, "reason": "not_human_medicine"})
+        if notices and len(failures) == len(notices):
+            raise PdfHostUnavailable(
+                f"All {len(notices)} Andorra PDF downloads failed: {', '.join(sorted(set(failures)))}"
+            )
         if not any("listing_only" not in record.warnings for record in records):
             raise ValueError("No readable Andorra withdrawal notices")
         return records, {
