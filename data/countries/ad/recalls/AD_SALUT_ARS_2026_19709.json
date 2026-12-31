@@ -9,19 +9,19 @@
   "local_id": "ARS/2026/19709",
   "lots": [],
   "manufacturer": null,
-  "medicine": "Retirada medicaments il·legals",
-  "pdf_url": null,
+  "medicine": "ETUMAX ROYAL HONEY MIEL SOUDAN VIP EPIMEDYUMLU MACUM ORGANIC HONEY",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619709.ARS202619709_MEDICAMENT_IL%C2%B7LEGAL.pdf",
   "product_codes": [],
   "product_type": "medicine",
   "publication_date": "2026-10-01",
   "raw": {
-    "document_reference": null,
+    "document_reference": "ARS/2026/19709",
     "title": "Retirada medicaments il·legals"
   },
-  "reason": null,
+  "reason": "Aquests productes tenen en la seva composició el principi actiu sildenafil, que restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). Addicionalment, Etumax Royal Honey conté el principi actiu tadalafil i Organic Honey conté el principi actiu paracetamol. La presència d’aquests principis actius confereix a aquests productes la condició de medicaments segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No han estat avaluats, ni autoritzats com a medicaments i per tant la seva presència en el mercat és il·legal. Aquestes substàncies no es declaren en la seva etiqueta, presentant-se com a productes naturals, ocultant al consumidor la seva veritable composició.",
   "recall_class": null,
-  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-10-01&data2=2026-10-01&_pagi_pg=1#ARS/2026/19709",
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619709.ARS202619709_MEDICAMENT_IL%C2%B7LEGAL.pdf",
   "warnings": [
-    "listing_only"
+    "missing_lot"
   ]
 }

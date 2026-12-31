@@ -1,6 +1,59 @@
 import pytest
+import requests
 
 from recallrx.adapters.ad_salut import PDF_ROOT, Notice, SalutAndorraAdapter, parse_notice
+from recallrx.build import merge_records
+
+
+def test_escaped_pdf_links_and_incremental_updates(monkeypatch):
+    notices = [
+        Notice("ARS/2026/19832", "2026-12-21", "Magnesia", PDF_ROOT + "MAGNESIA%20CINFA.pdf"),
+        Notice("ARS/2026/19807", "2026-12-03", "Vacunes", PDF_ROOT + "AL%C2%B7LERGIA.pdf"),
+        Notice("ARS/2026/19754", "2026-11-01", "Afiveg", PDF_ROOT + "AFIVEG%20I%20MYNZEPLI.pdf"),
+    ]
+    documents = {
+        notices[0].url: b"%PDF ARS/2026/19832\nLot A019 CAD: 06/2027",
+        notices[1].url: b"%PDF ARS/2026/19807\nLot 00027161/k CAD: 11/2027",
+        notices[2].url: b"%PDF ARS/2026/19754\nCIP: 3400930323632",
+    }
+
+    class Http:
+        def get_bytes(self, url):
+            value = documents[url]
+            if isinstance(value, Exception):
+                raise value
+            return value
+
+    adapter = SalutAndorraAdapter(Http(), request_delay_seconds=0)
+    monkeypatch.setattr(adapter, "discover", lambda: notices)
+    monkeypatch.setattr("recallrx.adapters.ad_salut.pdf_text", bytes.decode)
+    records, _ = adapter.build()
+    assert records[0].lots == ["A019"]
+    assert records[1].lots == ["00027161/k"]
+    assert records[2].product_codes[0].value == "3400930323632"
+
+    url = notices[0].url
+    documents[url] = requests.Timeout()
+    failed, _ = adapter.build()
+    assert failed[0].warnings == ["listing_only", "pdf_fetch_failed"]
+    retained = merge_records(records, failed)
+    retained = merge_records(retained, failed)
+    assert retained[0].lots == ["A019"]
+    assert retained[0].warnings == ["previous_pdf_details"]
+    failed[0].raw["title"] = "Corrected listing"
+    assert not merge_records(retained, failed)[0].lots
+
+    response = requests.Response()
+    response.status_code = 404
+    documents[url] = requests.HTTPError(response=response)
+    missing, _ = adapter.build()
+    assert merge_records(retained, missing)[0].warnings == ["listing_only"]
+
+    documents[url] = b"%PDF ARS/2026/19832\nLot A027 CAD: 06/2027"
+    corrected, _ = adapter.build()
+    updated = merge_records(retained, corrected)[0]
+    assert updated.lots == ["A027"]
+    assert not updated.warnings
 
 
 def test_sugammadex_multiple_presentations():

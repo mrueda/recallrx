@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import shutil
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal
@@ -136,6 +137,21 @@ def merge_records(existing: list[RecallRecord], collected: list[RecallRecord]) -
         if record.source_url
     }
     for record in collected:
+        previous = merged.get(record.id)
+        # Only reuse a verified document for an unchanged listing during an outage.
+        if (
+            previous and record.country == "AD" and record.authority == "SALUT"
+            and "pdf_fetch_failed" in record.warnings
+            and previous.pdf_url and previous.pdf_url == record.raw.get("failed_pdf_url")
+            and previous.raw.get("document_reference") == record.local_id
+            and previous.date == record.date
+            and previous.raw.get("title") == record.raw.get("title")
+        ):
+            record = replace(
+                previous,
+                warnings=list(dict.fromkeys([*previous.warnings, "previous_pdf_details"])),
+                confidence=min(previous.confidence, record.confidence),
+            )
         source_key = record.source_url.rstrip("/")
         previous_id = ids_by_source.get(source_key)
         if previous_id and previous_id != record.id:

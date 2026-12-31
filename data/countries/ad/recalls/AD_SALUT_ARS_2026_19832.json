@@ -1,27 +1,32 @@
 {
   "actions": null,
   "authority": "SALUT",
-  "confidence": 0.6,
+  "confidence": 0.9,
   "country": "AD",
   "date": "2026-12-21",
-  "expiry_dates": [],
+  "expiry_dates": [
+    "31/05/2028",
+    "31/08/2028"
+  ],
   "id": "AD_SALUT_ARS_2026_19832",
   "local_id": "ARS/2026/19832",
-  "lots": [],
-  "manufacturer": null,
-  "medicine": "Retirada lots magnesia cinfa",
-  "pdf_url": null,
+  "lots": [
+    "A019",
+    "A027",
+    "A028"
+  ],
+  "manufacturer": "LABORATORIOS CINFA, S.A.",
+  "medicine": "MAGNESIA CINFA 2,4 g SUSPENSION ORAL, 14 sobres",
+  "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619832.ARS202619832_MAGNESIA%20CINFA.pdf",
   "product_codes": [],
   "product_type": "medicine",
   "publication_date": "2026-12-21",
   "raw": {
-    "document_reference": null,
+    "document_reference": "ARS/2026/19832",
     "title": "Retirada lots magnesia cinfa"
   },
-  "reason": null,
+  "reason": "Detecció de sobres inflats amb sortida a pressió del contingut a l’obrir-los.",
   "recall_class": null,
-  "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-12-21&data2=2026-12-21&_pagi_pg=1#ARS/2026/19832",
-  "warnings": [
-    "listing_only"
-  ]
+  "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619832.ARS202619832_MAGNESIA%20CINFA.pdf",
+  "warnings": []
 }

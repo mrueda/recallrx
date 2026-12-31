@@ -655,6 +655,8 @@
       missing_manufacturer: "Sin laboratorio",
       source_detail_fallback: "Resumen oficial",
       listing_only: "Solo listado",
+      pdf_fetch_failed: "PDF no disponible",
+      previous_pdf_details: "Datos del PDF anterior",
       reference_mismatch: "Referencia distinta",
       multiple_presentations: "Varias presentaciones",
     };
@@ -665,6 +667,8 @@
     const explanations = {
       missing_cn: "Código Nacional no disponible.",
       listing_only: "El listado oficial identifica la alerta. No hay detalles fiables del PDF.",
+      pdf_fetch_failed: "No se pudo descargar el PDF durante la actualización.",
+      previous_pdf_details: "No se pudo volver a descargar el PDF. Los detalles proceden de una descarga anterior.",
       reference_mismatch: "La referencia del PDF difiere de la del listado oficial.",
       multiple_presentations: "El PDF detalla qué lotes corresponden a cada presentación.",
       missing_cip: "Código CIP no disponible.",

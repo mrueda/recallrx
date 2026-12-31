@@ -8,15 +8,15 @@
     "local_id": "ARS/2026/19843",
     "lots": [],
     "manufacturer": null,
-    "medicine": "Medicament il·legal",
-    "pdf_url": null,
+    "medicine": "VITALFER VITALEX GOLD S.A.S. (Colòmbia)",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619843.ARS-202619843_MEDICAMENT_IL%C2%B7LEGAL_VITALFER.pdf",
     "product_codes": [],
     "publication_date": "2026-12-27",
-    "reason": null,
+    "reason": "Aquest producte té en la seva composició el principi actiu sildenafil i tadalafil, que restauren la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). La presència d’aquests principis actius li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquestes substàncies no es declaren en la seva etiqueta, presentant-se com un producte natural i ocultant al consumidor la seva veritable composició.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-12-27&data2=2026-12-27&_pagi_pg=1#ARS/2026/19843",
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619843.ARS-202619843_MEDICAMENT_IL%C2%B7LEGAL_VITALFER.pdf",
     "warnings": [
-      "listing_only"
+      "missing_lot"
     ]
   },
   {
@@ -47,43 +47,77 @@
   },
   {
     "authority": "SALUT",
-    "confidence": 0.6,
+    "confidence": 0.9,
     "country": "AD",
     "date": "2026-12-21",
     "id": "AD_SALUT_ARS_2026_19832",
     "local_id": "ARS/2026/19832",
-    "lots": [],
-    "manufacturer": null,
-    "medicine": "Retirada lots magnesia cinfa",
-    "pdf_url": null,
+    "lots": [
+      "A019",
+      "A027",
+      "A028"
+    ],
+    "manufacturer": "LABORATORIOS CINFA, S.A.",
+    "medicine": "MAGNESIA CINFA 2,4 g SUSPENSION ORAL, 14 sobres",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619832.ARS202619832_MAGNESIA%20CINFA.pdf",
     "product_codes": [],
     "publication_date": "2026-12-21",
-    "reason": null,
+    "reason": "Detecció de sobres inflats amb sortida a pressió del contingut a l’obrir-los.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-12-21&data2=2026-12-21&_pagi_pg=1#ARS/2026/19832",
-    "warnings": [
-      "listing_only"
-    ]
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619832.ARS202619832_MAGNESIA%20CINFA.pdf",
+    "warnings": []
   },
   {
     "authority": "SALUT",
-    "confidence": 0.6,
+    "confidence": 0.9,
     "country": "AD",
     "date": "2026-12-03",
     "id": "AD_SALUT_ARS_2026_19807",
     "local_id": "ARS/2026/19807",
-    "lots": [],
-    "manufacturer": null,
-    "medicine": "Retirada lots vacunes individualitzades d'al·",
-    "pdf_url": null,
+    "lots": [
+      "00027161/k",
+      "00027165/k",
+      "00027180/k",
+      "00027186/k",
+      "00027195/k",
+      "00027208/k",
+      "00027209/k",
+      "00027215/k",
+      "00027218/k",
+      "00027221/k",
+      "00027222/k",
+      "00027225/k",
+      "00027227/k",
+      "00027230/k",
+      "00027234/k",
+      "00027238/k",
+      "00027242/k",
+      "00027245/k",
+      "00027248/k",
+      "00027252/k",
+      "00027257/k",
+      "00027266/k",
+      "00027269/k",
+      "00027277/k",
+      "00027278/k",
+      "00027285/k",
+      "00027293/k",
+      "00027294/k",
+      "00027313/k",
+      "00027326/k",
+      "00027336/k",
+      "00027337/k",
+      "00029272/p"
+    ],
+    "manufacturer": "KENKO BIOTECH S. L",
+    "medicine": "VACUNES INDIVIDUALITZADES D’AL·LÈRGIA",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619807.ARS202619807_VACUNES_AL%C2%B7LERGIA.pdf",
     "product_codes": [],
     "publication_date": "2026-12-03",
-    "reason": null,
+    "reason": "Possible risc de contaminació microbiològica per resultats de monitorització ambiental fora d’especificacions durant la fabricació. Adjuntem llistat amb la relació de lots, composició, denominació completa del medicament i data de caducitat.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-12-03&data2=2026-12-03&_pagi_pg=1#ARS/2026/19807",
-    "warnings": [
-      "listing_only"
-    ]
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619807.ARS202619807_VACUNES_AL%C2%B7LERGIA.pdf",
+    "warnings": []
   },
   {
     "authority": "SALUT",
@@ -193,17 +227,29 @@
     "date": "2026-10-29",
     "id": "AD_SALUT_ARS_2026_19754",
     "local_id": "ARS/2026/19754",
-    "lots": [],
-    "manufacturer": null,
+    "lots": [
+      "2461572",
+      "2393229"
+    ],
+    "manufacturer": "Biogaran i Advanz Pharma",
     "medicine": "Retirada lots afiveg i mynzepli 40 mg/ml solu",
-    "pdf_url": null,
-    "product_codes": [],
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619754.ARS202619754_AFIVEG%20I%20MYNZEPLI.pdf",
+    "product_codes": [
+      {
+        "system": "CIP",
+        "value": "3400930323632"
+      },
+      {
+        "system": "CIP",
+        "value": "3400930325957"
+      }
+    ],
     "publication_date": "2026-10-29",
-    "reason": null,
+    "reason": "Detecció d’una anomalia a nivell del component de la xeringa que serveix per recolzar els dits, que podria causar que s’afluixi o es desprengui durant l’administració del medicament.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-10-29&data2=2026-10-29&_pagi_pg=1#ARS/2026/19754",
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619754.ARS202619754_AFIVEG%20I%20MYNZEPLI.pdf",
     "warnings": [
-      "listing_only"
+      "multiple_presentations"
     ]
   },
   {
@@ -215,15 +261,15 @@
     "local_id": "ARS/2026/19750",
     "lots": [],
     "manufacturer": null,
-    "medicine": "Retirada medicament il·legal enerup premium",
-    "pdf_url": null,
+    "medicine": "ENERUP PREMIUM Pronemed Natural E.I.R.L (Perú)",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619750.ARS-202619750_MEDICAMENT_IL%C2%B7LEGAL_ENERUP-1.pdf",
     "product_codes": [],
     "publication_date": "2026-10-27",
-    "reason": null,
+    "reason": "Aquest producte té en la seva composició el principi actiu sildenafil, que restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). La presència d’aquest principi actiu li confereix al producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquesta substància no es declara en la seva etiqueta, presentant-se com un producte natural i ocultant al consumidor la seva veritable composició.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-10-27&data2=2026-10-27&_pagi_pg=1#ARS/2026/19750",
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619750.ARS-202619750_MEDICAMENT_IL%C2%B7LEGAL_ENERUP-1.pdf",
     "warnings": [
-      "listing_only"
+      "missing_lot"
     ]
   },
   {
@@ -285,15 +331,15 @@
     "local_id": "ARS/2026/19712",
     "lots": [],
     "manufacturer": null,
-    "medicine": "Medicament il·legal",
-    "pdf_url": null,
+    "medicine": "EL TORO",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619712.ARS202619712_MEDICAMENT_IL%C2%B7LEGAL.pdf",
     "product_codes": [],
     "publication_date": "2026-10-06",
-    "reason": null,
+    "reason": "Aquest producte té en la seva composició el principi actiu sildenafil, que restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). La presència d’aquest principi actiu confereix a aquest producte la condició de medicament segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No ha estat avaluat, ni autoritzat com a medicament i per tant la seva presència en el mercat és il·legal. Aquesta substància no es declara en la seva etiqueta, presentant-se com a producte natural, ocultant al consumidor la seva veritable composició.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-10-06&data2=2026-10-06&_pagi_pg=1#ARS/2026/19712",
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619712.ARS202619712_MEDICAMENT_IL%C2%B7LEGAL.pdf",
     "warnings": [
-      "listing_only"
+      "missing_lot"
     ]
   },
   {
@@ -330,15 +376,15 @@
     "local_id": "ARS/2026/19709",
     "lots": [],
     "manufacturer": null,
-    "medicine": "Retirada medicaments il·legals",
-    "pdf_url": null,
+    "medicine": "ETUMAX ROYAL HONEY MIEL SOUDAN VIP EPIMEDYUMLU MACUM ORGANIC HONEY",
+    "pdf_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619709.ARS202619709_MEDICAMENT_IL%C2%B7LEGAL.pdf",
     "product_codes": [],
     "publication_date": "2026-10-01",
-    "reason": null,
+    "reason": "Aquests productes tenen en la seva composició el principi actiu sildenafil, que restaura la funció erèctil deteriorada per inhibició selectiva de la fosfodiesterasa 5 (PDE-5). Addicionalment, Etumax Royal Honey conté el principi actiu tadalafil i Organic Honey conté el principi actiu paracetamol. La presència d’aquests principis actius confereix a aquests productes la condició de medicaments segons l’article 1 del Reglament de Medicaments del 4 d’octubre del 1977. No han estat avaluats, ni autoritzats com a medicaments i per tant la seva presència en el mercat és il·legal. Aquestes substàncies no es declaren en la seva etiqueta, presentant-se com a productes naturals, ocultant al consumidor la seva veritable composició.",
     "recall_class": null,
-    "source_url": "https://webapps.govern.ad/alertes/alertes.php?tipus=MEDICAMENTS+-+Retirada&titol=&data1=2026-10-01&data2=2026-10-01&_pagi_pg=1#ARS/2026/19709",
+    "source_url": "https://www.salut.ad/xmls/alertes/pdf/ARS202619709.ARS202619709_MEDICAMENT_IL%C2%B7LEGAL.pdf",
     "warnings": [
-      "listing_only"
+      "missing_lot"
     ]
   },
   {

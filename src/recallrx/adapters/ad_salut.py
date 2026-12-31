@@ -145,21 +145,31 @@ class SalutAndorraAdapter:
         records, rejected = [], []
         for notice in notices:
             time.sleep(self.request_delay_seconds)
-            # The legacy file server uses Latin-1 escapes, including %B7 for ·.
+            # Preserve existing escapes (%20, %C2%B7) and encode raw legacy filenames.
             filename = notice.url[len(PDF_ROOT):]
+            filename = re.sub(r"%(?![0-9a-fA-F]{2})", "%25", filename)
             try:
-                url = PDF_ROOT + quote(filename, encoding="latin-1")
+                url = PDF_ROOT + quote(filename, safe="/%", encoding="latin-1")
             except UnicodeEncodeError:
-                url = PDF_ROOT + quote(filename)
+                url = PDF_ROOT + quote(filename, safe="/%")
+            temporary_failure = False
             try:
                 content = self.http.get_bytes(url)
+            except (requests.Timeout, requests.exceptions.RetryError, requests.ConnectionError):
+                temporary_failure = True
+                content = b""
             except requests.HTTPError as exc:
-                if exc.response is None or exc.response.status_code != 404:
+                status = exc.response.status_code if exc.response is not None else None
+                temporary_failure = status in {408, 429, 500, 502, 503, 504}
+                if not temporary_failure and status != 404:
                     raise
                 content = b""
             text = pdf_text(content) if content.startswith(b"%PDF") else ""
             record = parse_notice(notice, text, url if content.startswith(b"%PDF") else None)
             if record:
+                if temporary_failure:
+                    record.raw["failed_pdf_url"] = url
+                    record.warnings.append("pdf_fetch_failed")
                 records.append(record)
             else:
                 rejected.append({"url": url, "title": notice.title, "reason": "not_human_medicine"})

@@ -40,6 +40,11 @@ All active adapters support the shared collection mode and
   uses the listing date and ARS reference, which can differ from the PDF.
   It excludes identified veterinary and device notices. Scans, unavailable
   PDFs and conflicting serial numbers get a `listing_only` warning.
+  If a download times out or the server is temporarily unavailable, an incremental
+  update keeps previously verified details only when the reference, title, date
+  and PDF URL still match. These records show `previous_pdf_details`. A new
+  PDF replaces the old details, even if it lists fewer lots. A 404 does not
+  trigger this fallback.
 
 These differences stay inside the adapters. The generated files use the same
 paths and fields for every country.
